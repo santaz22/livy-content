@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 
 import type { CalendarEvent, Content, DecodeWord, FactCard } from './schema';
 import type { Item } from './sources';
+import { claudeModel } from './claude';
 
 export interface Draft {
   action: 'new' | 'skip' | 'update';
@@ -30,7 +31,7 @@ function contextFor(content: Content, today: string) {
 export async function draftWithClaude(item: Item, content: Content, today: string): Promise<Draft> {
   const apiKey = process.env.ANTHROPIC_API_KEY;
   if (!apiKey) throw new Error('ANTHROPIC_API_KEY is not set');
-  const model = process.env.ANTHROPIC_MODEL || 'claude-sonnet-4-5';
+  const model = await claudeModel(apiKey);
 
   const user = [
     contextFor(content, today),

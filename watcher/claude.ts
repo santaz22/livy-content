@@ -1,8 +1,25 @@
+/**
+ * Which Claude model to use: the ANTHROPIC_MODEL variable if set, otherwise the newest Sonnet
+ * the API lists. So a retired model never stops the watcher.
+ */
+let cachedModel: string | undefined;
+export async function claudeModel(apiKey: string): Promise<string> {
+  if (process.env.ANTHROPIC_MODEL) return process.env.ANTHROPIC_MODEL;
+  if (cachedModel) return cachedModel;
+  const res = await fetch('https://api.anthropic.com/v1/models?limit=100', { headers: { 'x-api-key': apiKey, 'anthropic-version': '2023-06-01' } });
+  if (!res.ok) throw new Error(`Claude models list ${res.status}: ${await res.text()}`);
+  const list: { id: string; created_at?: string }[] = (await res.json()).data ?? [];
+  const sonnet = list.filter((m) => /sonnet/i.test(m.id)).sort((a, b) => (b.created_at ?? '').localeCompare(a.created_at ?? ''))[0];
+  if (!sonnet) throw new Error('No Sonnet model listed by the API; set the ANTHROPIC_MODEL variable');
+  cachedModel = sonnet.id;
+  return cachedModel;
+}
+
 /** Small helper for Claude calls that may use web search. Returns the JSON the model wrote. */
 export async function askClaudeJson<T>(system: string, user: string, opts: { webSearch?: { maxUses: number; allowedDomains?: string[] }; maxTokens?: number } = {}): Promise<{ data: T; searchedUrls: string[] }> {
   const apiKey = process.env.ANTHROPIC_API_KEY;
   if (!apiKey) throw new Error('ANTHROPIC_API_KEY is not set');
-  const model = process.env.ANTHROPIC_MODEL || 'claude-sonnet-4-5';
+  const model = await claudeModel(apiKey);
   const tools = opts.webSearch
     ? [{ type: 'web_search_20250305', name: 'web_search', max_uses: opts.webSearch.maxUses, ...(opts.webSearch.allowedDomains ? { allowed_domains: opts.webSearch.allowedDomains } : {}) }]
     : undefined;

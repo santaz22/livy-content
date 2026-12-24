@@ -238,7 +238,7 @@ async function updateEconomy(c: Content) {
     unRow.nowNote = month(un);
     unRow.source = { name: 'Bureau of Labor Statistics', url: 'https://www.bls.gov/news.release/empsit.nr0.htm', tier: 1 };
     ok(`Unemployment: ${unRow.now} (${unRow.nowNote})`);
-  }
+  } else ok(`Unemployment: ${unRow.now} (${unRow.nowNote}), no new release`);
 
   // Inflation = change in CPI-U over the last 12 months, the headline BLS figure.
   const cpi = data.CUUR0000SA0 ?? [];
@@ -254,7 +254,7 @@ async function updateEconomy(c: Content) {
       infRow.nowNote = month(latest);
       infRow.source = { name: 'Bureau of Labor Statistics', url: 'https://www.bls.gov/news.release/cpi.nr0.htm', tier: 1 };
       ok(`Inflation: ${infRow.now} (${infRow.nowNote})`);
-    }
+    } else ok(`Inflation: ${infRow.now} (${infRow.nowNote}), no new release`);
   }
 
   const gas = await eiaGas();
