@@ -1,0 +1,74 @@
+## Dec 24, 2026, 4:17 AM ET
+
+### Executive order: Orders new rules for how states run SNAP food aid.
+Orders recovery of some wrongly paid SNAP food aid from states and proposes tighter checks.
+*President · 2026-12-23* · [White House](https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/)
+- The Agriculture Secretary must start recovering from states the full value of benefits wrongly issued due to state negligence or fraud.
+- A proposed rule due in 90 days must require states to review 1% to at least 10% of SNAP households, depending on error rates.
+- Other rules to be proposed cover yearly exams for state eligibility workers, limits on self-reported information and immigration status checks.
+
+**Why it matters**
+- The federal government has paid the full cost of SNAP benefits, while states run the program and decide who qualifies under federal rules.
+- A proposed rule is not final: the public can comment before the agency adopts, changes or drops it.
+- Under a 2025 law, states with payment error rates of 6% or more must pay 5% to 15% of benefit costs, starting as early as October 2027.
+
+**Decode:** executive-order, snap, proposed-rule
+
+**Calendar:** 2027-03-23 Proposed SNAP rules on state errors, staff standards and verification due; 2027-04-22 Steps due to make states correct improper SNAP payments; 2027-06-21 Proposed SNAP rules on immigration and digital identity checks due
+
+**New Decode words:** SNAP, Proposed rule
+
+### New law: Whole Milk for Healthy Kids Act becomes law.
+S. 222, the Whole Milk for Healthy Kids Act of 2025, becomes law.
+*Congress · 2026-01-14* · [Congress.gov](https://www.congress.gov/bill/119th-congress/senate-bill/222)
+- The bill is S. 222, and the "S." means it started in the Senate.
+- It became Public Law No. 119-69, dated January 14, 2026.
+
+**Why it matters**
+- A bill must pass the House and Senate in the same form before it goes to the President.
+- It can become law with the President's signature, by a veto override, or after 10 days (not counting Sundays) without a signature while Congress is in session.
+- In "Public Law 119-69," 119 refers to the 119th Congress and 69 is the law's number within that Congress.
+
+**Decode:** bill, senate, house-of-representatives, veto-override, congress
+
+⚠️ The source link did not open from the watcher. Check it before merging.
+
+- Calendar: **H.R. 2290: World War II Women's Memorial Location Act** reached the President. Deadline to act: **2027-01-02**.
+
+### New law: Lower Elwha Klallam lands bill becomes law.
+H.R. 2388, the Lower Elwha Klallam Tribe Project Lands Restoration Act, becomes law.
+*Congress · 2026-10-20* · [Congress.gov](https://www.congress.gov/bill/119th-congress/house-bill/2388)
+- The bill is H.R. 2388 in the 119th Congress.
+- It is listed as Public Law No. 119-128.
+
+**Why it matters**
+- The Lower Elwha Klallam Tribe is a federally recognized tribe in Washington State.
+- A bill passed by Congress can become law with the President's signature, without it after 10 days (not counting Sundays) while Congress is in session, or through a veto override.
+- In the number 119-128, "119" refers to the 119th Congress and "128" to the law's place in its sequence of public laws.
+
+**Decode:** bill, congress, veto, veto-override
+
+⚠️ The source link did not open from the watcher. Check it before merging.
+
+### New law: Lifts restrictions on a parcel of land in Paducah, Kentucky.
+Removes restrictions from a parcel of land in Paducah, Kentucky, as H.R. 1276 becomes law.
+*Congress · 2026-09-11* · [Congress.gov](https://www.congress.gov/bill/119th-congress/house-bill/1276)
+- H.R. 1276 became Public Law No. 119-105.
+- The bill's title says it removes restrictions from a parcel of land in Paducah, Kentucky.
+
+**Why it matters**
+- A bill passed by the House and Senate usually becomes law when the President signs it.
+- It can also become law without a signature after 10 days, not counting Sundays, if Congress remains in session, or if Congress overrides a veto.
+
+**Decode:** bill, congress, house-of-representatives, senate, veto
+
+⚠️ The source link did not open from the watcher. Check it before merging.
+
+- Calendar: **H.R. 3187: To require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.** reached the President. Deadline to act: **2027-01-02**.
+
+
+
+<sub>Federal Register could not be read: Error: 400 for https://www.federalregister.gov/api/v1/documents.json?conditions[type][]=PRESDOCU&conditions[president]=donald-trump&order=newest&per_page=20&fields[]=document_number&fields[]=title&fields[]=presidential_document_type&fields[]=executive_order_number&fields[]=signing_date&fields[]=publication_date&fields[]=html_url&fields[]=raw_text_url</sub>
+
+---
+
