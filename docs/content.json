@@ -1,0 +1,815 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T03:00:00Z",
+  "leaders": [
+    { "id": "us", "country": "United States", "title": "President", "name": "Donald J. Trump", "live": true },
+    { "id": "ca", "country": "Canada", "title": "Prime Minister", "live": false },
+    { "id": "mx", "country": "Mexico", "title": "President", "live": false },
+    { "id": "fr", "country": "France", "title": "President", "live": false }
+  ],
+  "cards": [
+    {
+      "id": "2026-12-17-hr185-override",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Veto override",
+      "who": "House and Senate",
+      "what": "Congress overrides the veto of the Epstein Files Transparency Act II. The bill becomes law.",
+      "details": [
+        "House vote: 415 to 5.",
+        "Senate vote: 98 to 1.",
+        "An override needs two-thirds of both chambers."
+      ],
+      "when": "2026-12-17",
+      "source": { "name": "ABC News", "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561", "tier": 2 },
+      "moreSources": [
+        { "name": "Fox News", "url": "https://www.foxnews.com/politics/senate-overrides-trumps-epstein-files-veto-tuberville-casts-lone-no-vote", "tier": 2 },
+        { "name": "PBS NewsHour", "url": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill", "tier": 2 }
+      ],
+      "whyItMatters": [
+        "An override is the only way Congress can make a bill law after the President vetoes it.",
+        "It is rare. Before this vote, Congress had overridden 112 of 2,599 presidential vetoes since 1789, according to the Senate's count.",
+        "It is the first override of Trump's second term. In January 2026 the House voted on his first two vetoes and fell short of two-thirds both times."
+      ],
+      "terms": ["veto-override", "two-thirds-majority", "veto"],
+      "related": { "stat": "vetoes", "cards": ["2026-12-16-hr185-veto"], "events": ["e-2026-12-17-override"] }
+    },
+    {
+      "id": "2026-12-16-hr185-veto",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Veto",
+      "who": "President",
+      "what": "Vetoes the Epstein Files Transparency Act II (H.R. 185).",
+      "details": [
+        "The bill lets victims, state attorneys general and members of Congress sue the Justice Department to force the release of unclassified Epstein records.",
+        "It passed the House 419 to 4 on Dec 1 and the Senate by unanimous consent on Dec 2.",
+        "The veto reached the House minutes before the midnight deadline for the bill to become law without his signature."
+      ],
+      "keyQuote": { "text": "patently UNCONSTITUTIONAL", "attribution": "President Trump, written veto message, Dec 16" },
+      "when": "2026-12-16",
+      "source": { "name": "Veto message (PBS NewsHour)", "url": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill", "tier": 2 },
+      "moreSources": [
+        { "name": "CBS News", "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/", "tier": 2 },
+        { "name": "Axios", "url": "https://www.axios.com/2026/12/17/trump-epstein-veto-statement", "tier": 2 },
+        { "name": "Rep. Steve Womack (House record of votes)", "url": "https://womack.house.gov/news/documentsingle.aspx?DocumentID=411128", "tier": 1 }
+      ],
+      "whyItMatters": [
+        "The Constitution gives the President 10 days, not counting Sundays, to sign or veto a bill. If he does neither while Congress is in session, it becomes law without his signature.",
+        "A veto sends the bill back to Congress, which can override it with a two-thirds vote in both chambers. Congress did so the next day.",
+        "In November 2025 he signed the first Epstein Files Transparency Act, which required the Justice Department to publish its Epstein files."
+      ],
+      "terms": ["veto", "bill", "unanimous-consent", "private-right-of-action"],
+      "related": { "stat": "vetoes", "cards": ["2026-12-17-hr185-override"], "events": ["e-2026-12-16-hr185-deadline"] }
+    },
+    {
+      "id": "2026-12-15-trump-route-accords",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Declaration",
+      "who": "President",
+      "what": "Signs the Trump Route Accords declaration with Armenia, Azerbaijan, Kazakhstan, Uzbekistan and Türkiye.",
+      "details": [
+        "Signed at Doral, Florida.",
+        "Signatories commit to work \"with our best efforts\" to develop the Trump Route and to encourage business, education and cultural exchanges.",
+        "Other countries that share its principles are invited to join."
+      ],
+      "when": "2026-12-15",
+      "source": { "name": "White House", "url": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/", "tier": 1 },
+      "whyItMatters": [
+        "A joint declaration states shared goals and commitments. It is not a treaty, so it does not go to the Senate for approval."
+      ],
+      "terms": ["treaty"]
+    },
+    {
+      "id": "2026-12-15-doral-declaration",
+      "leader": "us",
+      "tag": "action",
+      "kind": "G20 declaration",
+      "who": "President",
+      "what": "Joins G20 leaders in the Doral Declaration at the summit in Doral, Florida.",
+      "details": [
+        "Leaders commit to policies for small and medium-sized businesses and to simplifying regulations.",
+        "They commit to making clean cooking a priority and ask development banks to finance it.",
+        "They ask the IMF to make its analysis of global trade imbalances more consistent. 17 guest countries also endorsed the text."
+      ],
+      "when": "2026-12-15",
+      "source": { "name": "White House", "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/", "tier": 1 },
+      "whyItMatters": [
+        "The G20 is a yearly meeting of the largest economies. Its declarations are political commitments, not binding laws."
+      ],
+      "terms": ["g20"]
+    },
+    {
+      "id": "2026-12-12-hr1520-funding",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Bill signed",
+      "who": "President",
+      "what": "Signs a stopgap funding bill that keeps the government open through March 19, 2027.",
+      "details": [
+        "H.R. 1520. House vote: 344 to 74 on Dec 9. Senate vote: 82 to 14 on Dec 11.",
+        "Government funding had been set to run out on Dec 11.",
+        "It also includes full-year funding for the Legislative Branch and for Military Construction and Veterans Affairs."
+      ],
+      "when": "2026-12-12",
+      "source": { "name": "Congress.gov", "url": "https://www.congress.gov/bill/119th-congress/house-bill/1520/all-actions", "tier": 1 },
+      "moreSources": [
+        { "name": "CRFB Appropriations Watch", "url": "https://www.crfb.org/blogs/appropriations-watch-fy-2027", "tier": 2 },
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown", "tier": 2 }
+      ],
+      "whyItMatters": [
+        "Congress has to pass spending bills every year to fund federal agencies. When it can't agree in time, a continuing resolution extends current funding for a set period.",
+        "If funding runs out, parts of the government shut down.",
+        "The next deadline is March 19, 2027."
+      ],
+      "terms": ["continuing-resolution", "government-shutdown", "appropriations"],
+      "related": { "events": ["e-2026-12-11-funding", "e-2027-03-19-funding"] }
+    },
+    {
+      "id": "2026-12-11-eo-14444",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Executive order",
+      "who": "President",
+      "what": "Orders federal agencies closed on Thursday, December 24.",
+      "details": [
+        "Agency heads can keep offices open for national security, defense or other public need.",
+        "Executive Order 14444."
+      ],
+      "when": "2026-12-11",
+      "source": { "name": "Federal Register", "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on", "tier": 1 },
+      "whyItMatters": [
+        "Christmas Eve is not a federal holiday under law, so closing agencies that day takes a presidential order."
+      ],
+      "terms": ["executive-order"],
+      "related": { "stat": "eos", "events": ["e-2026-12-24-closed"] }
+    },
+    {
+      "id": "2026-12-10-eo-14443",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Executive order",
+      "who": "President",
+      "what": "Creates a National Compact to Defeat Violent Crime for states that choose to join.",
+      "details": [
+        "Directs the Attorney General to draft model state laws within 45 days, including a 30-year mandatory minimum sentence for certain violent crimes and charging minors accused of serious violent crimes as adults.",
+        "Participating states get priority for some federal grants and law enforcement help.",
+        "States are not required to join, and the order does not change any state's penalties by itself."
+      ],
+      "when": "2026-12-10",
+      "source": { "name": "Federal Register", "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime", "tier": 1 },
+      "moreSources": [
+        { "name": "White House fact sheet", "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime/", "tier": 1 },
+        { "name": "Stateline", "url": "https://stateline.org/2026/12/11/trump-pushes-states-to-adopt-tougher-criminal-penalties-prosecute-more-minors-as-adults/", "tier": 2 }
+      ],
+      "whyItMatters": [
+        "Most criminal law in the U.S. is written by states, not the federal government. That is why this order offers incentives to states instead of changing penalties directly.",
+        "The Justice Department's model laws are due 45 days after signing, around January 24, 2027."
+      ],
+      "terms": ["executive-order", "mandatory-minimum", "federalism"],
+      "related": { "stat": "eos", "events": ["e-2027-01-24-crime-model-laws"] }
+    },
+    {
+      "id": "2026-12-10-hr4624-boxing",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Bill signed",
+      "who": "President",
+      "what": "Signs the Muhammad Ali American Boxing Revival Act (H.R. 4624).",
+      "details": [
+        "Creates Unified Boxing Organizations with anti-doping testing and anti-betting rules.",
+        "Sets a minimum payment per round and limits on how long contracts can last.",
+        "Sets industry-wide standards for boxers' medical insurance."
+      ],
+      "when": "2026-12-10",
+      "source": { "name": "White House", "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law/", "tier": 1 },
+      "whyItMatters": [
+        "A bill becomes law when the House and Senate pass the same text and the President signs it."
+      ],
+      "terms": ["bill"]
+    },
+    {
+      "id": "2026-12-09-eo-14442",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Executive order",
+      "who": "President",
+      "what": "Directs consular officers to weigh new factors when deciding on visas.",
+      "details": [
+        "Listed factors include sex crimes against women or children, human trafficking and violence against law enforcement.",
+        "For immigrant visas, officers are to consider whether an applicant bears \"animus towards the citizens, culture, Government\" of the U.S.",
+        "Directs U.S. Citizenship and Immigration Services to update its guidance \"to the extent consistent with applicable law.\" Executive Order 14442, titled Protecting Americans From Foreign Extremism."
+      ],
+      "when": "2026-12-09",
+      "source": { "name": "Federal Register", "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism", "tier": 1 },
+      "whyItMatters": [
+        "Visas are approved or denied by State Department consular officers. An executive order can change what officers are told to weigh, within the limits of immigration laws passed by Congress."
+      ],
+      "terms": ["visa", "executive-order"],
+      "related": { "stat": "eos" }
+    },
+    {
+      "id": "2026-12-09-eo-14441",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Executive order",
+      "who": "President",
+      "what": "Sets the order of who would act as Attorney General if the post is empty.",
+      "details": [
+        "First the Deputy Attorney General, then the Associate Attorney General, then 13 Assistant Attorneys General and the Solicitor General, then three U.S. Attorneys.",
+        "The President keeps the power to name a different acting Attorney General. Executive Order 14441."
+      ],
+      "when": "2026-12-09",
+      "source": { "name": "Federal Register", "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice", "tier": 1 },
+      "whyItMatters": [
+        "Every department has a line of succession so someone can act when the top job is vacant. For the Justice Department, this one is set by executive order."
+      ],
+      "terms": ["executive-order"],
+      "related": { "stat": "eos" }
+    },
+    {
+      "id": "2026-12-04-eo-14440",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Executive order",
+      "who": "President",
+      "what": "Renames California's San Bernardino National Forest as John Wayne National Forest.",
+      "details": [
+        "Directs the Interior Secretary to rename Santiago Peak as John Wayne Peak, following federal naming law.",
+        "Executive Order 14440."
+      ],
+      "when": "2026-12-04",
+      "source": { "name": "Federal Register", "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john", "tier": 1 },
+      "whyItMatters": [
+        "National forests are run by the Forest Service, part of the Agriculture Department. Official place names are kept by the U.S. Board on Geographic Names."
+      ],
+      "terms": ["executive-order"],
+      "related": { "stat": "eos" }
+    },
+    {
+      "id": "2026-12-03-clemency-63",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Clemency",
+      "who": "President",
+      "what": "Grants pardons and commutations to 63 people.",
+      "details": [
+        "The White House did not release a full list or the split between pardons and commutations.",
+        "Named recipients include people convicted of drug offenses and nine people convicted under the Clean Air Act for tampering with vehicle emissions systems."
+      ],
+      "when": "2026-12-03",
+      "source": { "name": "ABC News", "url": "https://abcnews.com/Politics/trump-grants-pardons-commutations-63-individuals/story?id=138646331", "tier": 2 },
+      "moreSources": [
+        { "name": "CBS News", "url": "https://www.cbsnews.com/news/trump-to-announce-new-pardons/", "tier": 2 },
+        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations", "tier": 2 }
+      ],
+      "whyItMatters": [
+        "The Constitution gives the President the power to pardon federal crimes. It does not need approval from Congress or the courts.",
+        "A pardon forgives the crime. A commutation shortens the sentence but leaves the conviction in place."
+      ],
+      "terms": ["pardon", "commutation"]
+    },
+    {
+      "id": "2026-12-03-permitting-law",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Bill signed",
+      "who": "President",
+      "what": "Signs a permitting law, the Bipartisan American Affordability and Jobs Act of 2026.",
+      "details": [
+        "The White House describes it as setting deadlines for federal permitting decisions and narrowing environmental reviews."
+      ],
+      "when": "2026-12-03",
+      "source": { "name": "White House", "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/", "tier": 1 },
+      "moreSources": [
+        { "name": "Akin Gump (law firm summary)", "url": "https://www.akingump.com/en/insights/alerts/bipartisan-permitting-reform-bill-signed-into-law", "tier": 2 }
+      ],
+      "whyItMatters": [
+        "Large projects such as power lines, pipelines and mines often need several federal permits, including environmental reviews under the National Environmental Policy Act. Permitting laws change how long and how deep those reviews go."
+      ],
+      "terms": ["bill"]
+    }
+  ],
+  "words": [
+    {
+      "id": "bill",
+      "term": "Bill",
+      "unit": "basics",
+      "level": 1,
+      "definition": "A proposed law. It becomes law when the House and Senate pass the same text and the President signs it.",
+      "definitionSource": "U.S. Constitution, Article I, Section 7",
+      "whyItExists": "Congress writes federal laws, but the President gets a say. That is why a bill goes to the President after both chambers pass it.",
+      "related": ["veto", "veto-override", "executive-order"],
+      "check": {
+        "question": "What has to happen before a bill goes to the President?",
+        "options": ["The Supreme Court approves it", "The House and Senate pass the same text", "Only the House passes it"],
+        "answer": 1,
+        "explain": "Both chambers have to pass exactly the same text. Then it goes to the President to sign or veto."
+      }
+    },
+    {
+      "id": "veto",
+      "term": "Veto",
+      "unit": "government",
+      "level": 1,
+      "pronunciation": "VEE-toe",
+      "definition": "When the President refuses to sign a bill passed by Congress and sends it back, so it does not become law.",
+      "definitionSource": "U.S. Senate glossary",
+      "whyItExists": "It is a check on Congress. The President has 10 days, not counting Sundays, to sign or veto. Congress can still override a veto with two-thirds of both chambers.",
+      "related": ["veto-override", "pocket-veto", "bill"],
+      "check": {
+        "question": "How can Congress override a veto?",
+        "options": ["A simple majority in the House", "Two-thirds in both chambers", "A Supreme Court ruling"],
+        "answer": 1,
+        "explain": "It takes a two-thirds vote in both the House and the Senate."
+      }
+    },
+    {
+      "id": "veto-override",
+      "term": "Veto override",
+      "unit": "government",
+      "level": 2,
+      "definition": "When Congress makes a vetoed bill law anyway, with a two-thirds vote in both the House and the Senate.",
+      "definitionSource": "U.S. Constitution, Article I, Section 7",
+      "whyItExists": "It stops the President from having the final word on every law. It is hard on purpose: since 1789, about 4% of vetoes have been overridden.",
+      "related": ["veto", "two-thirds-majority"],
+      "check": {
+        "question": "Before December 2026, roughly how many presidential vetoes had Congress overridden since 1789?",
+        "options": ["About half", "About 1 in 4", "About 1 in 25"],
+        "answer": 2,
+        "explain": "112 out of 2,599, about 4%, according to the Senate's count."
+      }
+    },
+    {
+      "id": "two-thirds-majority",
+      "term": "Two-thirds majority",
+      "unit": "government",
+      "level": 2,
+      "definition": "At least two out of every three members voting. In a full House that is 290 of 435; in the Senate, 67 of 100.",
+      "definitionSource": "U.S. Senate glossary",
+      "whyItExists": "The Constitution asks for more than a simple majority for the biggest decisions: overriding a veto, approving a treaty, removing an impeached official, and proposing a constitutional amendment.",
+      "related": ["veto-override", "treaty"],
+      "check": {
+        "question": "How many senators make two-thirds when all 100 vote?",
+        "options": ["51", "60", "67"],
+        "answer": 2,
+        "explain": "67 of 100. 60 is the number needed to end a filibuster, and 51 is a simple majority."
+      }
+    },
+    {
+      "id": "pocket-veto",
+      "term": "Pocket veto",
+      "unit": "government",
+      "level": 3,
+      "definition": "When the President doesn't sign a bill and Congress has adjourned, so the bill can't be sent back. It dies without a vote.",
+      "definitionSource": "U.S. Senate glossary",
+      "whyItExists": "Normally an unsigned bill becomes law after 10 days. But if Congress has adjourned and the President can't return it, it does not become law, and Congress gets no chance to override.",
+      "related": ["veto"],
+      "check": {
+        "question": "Can Congress override a pocket veto?",
+        "options": ["Yes, with two-thirds", "No, it has no chance to vote", "Only the Senate can"],
+        "answer": 1,
+        "explain": "No. The bill was never returned to Congress, so there is nothing to override. Congress would have to pass it again."
+      }
+    },
+    {
+      "id": "unanimous-consent",
+      "term": "Unanimous consent",
+      "unit": "government",
+      "level": 2,
+      "definition": "A way to pass something quickly in the Senate: if no senator objects, it is approved without a recorded vote.",
+      "definitionSource": "U.S. Senate glossary",
+      "whyItExists": "The Senate's rules are slow. Unanimous consent lets it skip steps when everyone agrees. A single senator can block it by objecting.",
+      "related": ["filibuster", "bill"],
+      "check": {
+        "question": "How many senators does it take to block unanimous consent?",
+        "options": ["One", "41", "51"],
+        "answer": 0,
+        "explain": "Just one. Any senator can object, and then the normal process applies."
+      }
+    },
+    {
+      "id": "private-right-of-action",
+      "term": "Private right of action",
+      "unit": "courts",
+      "level": 4,
+      "definition": "A part of a law that lets people or groups sue to enforce it, instead of waiting for the government to act.",
+      "definitionSource": "Legal Information Institute, Cornell Law School",
+      "whyItExists": "Some laws have no way to make officials comply. Letting outsiders sue gives the law teeth. The Epstein Files Transparency Act II uses one to let victims and others sue the Justice Department.",
+      "related": ["bill"],
+      "check": {
+        "question": "What does a private right of action let people do?",
+        "options": ["Vote on the law", "Sue to enforce the law", "Skip the law"],
+        "answer": 1,
+        "explain": "It lets people go to court to make sure the law is followed."
+      }
+    },
+    {
+      "id": "executive-order",
+      "term": "Executive order",
+      "unit": "government",
+      "level": 1,
+      "definition": "A written order from the President telling the federal government how to act. It does not need a vote in Congress.",
+      "definitionSource": "Federal Register",
+      "whyItExists": "The President runs the executive branch, and orders are how instructions are given. Orders are numbered and published in the Federal Register. Courts can block one, and a later President can cancel it.",
+      "related": ["bill", "federalism"],
+      "check": {
+        "question": "Does an executive order need a vote in Congress?",
+        "options": ["Yes, both chambers", "Only the Senate", "No"],
+        "answer": 2,
+        "explain": "No. It is an instruction from the President to the federal government, though courts can block it."
+      }
+    },
+    {
+      "id": "continuing-resolution",
+      "term": "Continuing resolution",
+      "unit": "economy",
+      "level": 2,
+      "definition": "A temporary law that keeps the government funded at current levels until a set date, while Congress keeps negotiating.",
+      "definitionSource": "Congress.gov glossary",
+      "whyItExists": "Congress is supposed to pass yearly spending bills by October 1. When it doesn't, a continuing resolution prevents a shutdown. People often call it a CR or a stopgap.",
+      "related": ["appropriations", "government-shutdown"],
+      "check": {
+        "question": "What does a continuing resolution do?",
+        "options": ["Raises taxes", "Extends current funding for a while", "Ends a shutdown forever"],
+        "answer": 1,
+        "explain": "It keeps money flowing at current levels until a deadline. The current one runs to March 19, 2027."
+      }
+    },
+    {
+      "id": "appropriations",
+      "term": "Appropriations",
+      "unit": "economy",
+      "level": 3,
+      "pronunciation": "uh-proh-pree-AY-shunz",
+      "definition": "Laws that give federal agencies permission to spend money for a year.",
+      "definitionSource": "Congress.gov glossary",
+      "whyItExists": "The Constitution says no money can be spent unless Congress approves it by law. That gives Congress, not the President, the power of the purse.",
+      "related": ["continuing-resolution", "government-shutdown"],
+      "check": {
+        "question": "Who decides how federal money can be spent?",
+        "options": ["The President alone", "Congress, by passing laws", "The Federal Reserve"],
+        "answer": 1,
+        "explain": "Congress, through appropriations laws. The President signs or vetoes them."
+      }
+    },
+    {
+      "id": "government-shutdown",
+      "term": "Government shutdown",
+      "unit": "economy",
+      "level": 2,
+      "definition": "When funding runs out and agencies must stop work that isn't essential. Essential staff keep working, often without pay until it ends.",
+      "definitionSource": "Office of Personnel Management",
+      "whyItExists": "Agencies can't legally spend money Congress hasn't approved. If no funding law passes by the deadline, they have to stop.",
+      "related": ["continuing-resolution", "appropriations"],
+      "check": {
+        "question": "Why does the government shut down?",
+        "options": ["The President orders it", "Funding approved by Congress runs out", "The courts close it"],
+        "answer": 1,
+        "explain": "It happens when Congress hasn't passed funding in time, because agencies can't spend money without it."
+      }
+    },
+    {
+      "id": "mandatory-minimum",
+      "term": "Mandatory minimum",
+      "unit": "courts",
+      "level": 3,
+      "definition": "The lowest sentence a judge is allowed to give for a crime, set by law.",
+      "definitionSource": "U.S. Sentencing Commission",
+      "whyItExists": "Lawmakers use them to make sentences more uniform and tougher for certain crimes. They limit how much a judge can adjust a sentence to the case.",
+      "related": ["federalism"],
+      "check": {
+        "question": "Who sets a mandatory minimum sentence?",
+        "options": ["The judge in each case", "Lawmakers, in the law", "The jury"],
+        "answer": 1,
+        "explain": "It is written into law, and the judge can't go below it."
+      }
+    },
+    {
+      "id": "federalism",
+      "term": "Federalism",
+      "unit": "basics",
+      "level": 2,
+      "definition": "The split of power between the national government and the states.",
+      "definitionSource": "U.S. Constitution, Tenth Amendment",
+      "whyItExists": "The Constitution gives some powers to the federal government and leaves the rest to the states. That is why most crime, school and election rules are state laws.",
+      "related": ["executive-order", "mandatory-minimum"],
+      "check": {
+        "question": "Who writes most criminal laws in the U.S.?",
+        "options": ["The President", "Congress", "The states"],
+        "answer": 2,
+        "explain": "Most criminal law is state law. Federal crimes are a smaller set defined by Congress."
+      }
+    },
+    {
+      "id": "treaty",
+      "term": "Treaty",
+      "unit": "world",
+      "level": 2,
+      "definition": "A formal agreement with other countries that becomes binding only after two-thirds of the Senate approves it.",
+      "definitionSource": "U.S. Constitution, Article II, Section 2",
+      "whyItExists": "The Constitution shares foreign policy: the President negotiates, the Senate approves. Many international deals are made as declarations or executive agreements instead, which skip the Senate vote.",
+      "related": ["two-thirds-majority", "g20"],
+      "check": {
+        "question": "What does a treaty need to take effect for the U.S.?",
+        "options": ["A House vote", "Two-thirds of the Senate", "A Supreme Court ruling"],
+        "answer": 1,
+        "explain": "Two-thirds of senators present must approve it."
+      }
+    },
+    {
+      "id": "g20",
+      "term": "G20",
+      "unit": "world",
+      "level": 1,
+      "definition": "The Group of Twenty: 19 countries plus the European Union and the African Union, whose leaders meet once a year on the world economy.",
+      "definitionSource": "G20",
+      "whyItExists": "It gives the largest economies one table to coordinate on trade, finance and crises. The host rotates every year; the United States hosted in 2026.",
+      "related": ["treaty"],
+      "check": {
+        "question": "Are G20 declarations binding laws?",
+        "options": ["Yes, in every member country", "No, they are political commitments", "Only for the host"],
+        "answer": 1,
+        "explain": "They are commitments. Each country decides how, or whether, to act on them."
+      }
+    },
+    {
+      "id": "visa",
+      "term": "Visa",
+      "unit": "world",
+      "level": 1,
+      "definition": "Permission from the U.S. government for a foreign citizen to travel to the U.S. and ask to enter. Immigrant visas are for moving here permanently.",
+      "definitionSource": "U.S. Department of State",
+      "whyItExists": "Congress sets the rules for who can come in. State Department consular officers apply them, case by case, at embassies abroad.",
+      "related": ["executive-order"],
+      "check": {
+        "question": "Who decides on most visa applications?",
+        "options": ["Congress", "State Department consular officers", "The Supreme Court"],
+        "answer": 1,
+        "explain": "Consular officers at U.S. embassies and consulates, following laws and instructions."
+      }
+    },
+    {
+      "id": "pardon",
+      "term": "Pardon",
+      "unit": "courts",
+      "level": 1,
+      "definition": "The President's forgiveness for a federal crime. It removes the punishment that's left.",
+      "definitionSource": "U.S. Constitution, Article II, Section 2",
+      "whyItExists": "The founders wanted a way to correct unfair sentences and show mercy. It covers federal crimes only, not state crimes or impeachment, and needs no approval from anyone.",
+      "related": ["commutation"],
+      "check": {
+        "question": "Can a President pardon a state crime?",
+        "options": ["Yes", "No, only federal crimes", "Only with Senate approval"],
+        "answer": 1,
+        "explain": "No. The pardon power covers federal crimes. Governors handle state pardons."
+      }
+    },
+    {
+      "id": "commutation",
+      "term": "Commutation",
+      "unit": "courts",
+      "level": 2,
+      "definition": "When the President shortens a federal sentence but the conviction stays on the record.",
+      "definitionSource": "U.S. Department of Justice, Office of the Pardon Attorney",
+      "whyItExists": "It is a lighter form of clemency than a pardon. It cuts the punishment without forgiving the crime.",
+      "related": ["pardon"],
+      "check": {
+        "question": "After a commutation, is the person still convicted?",
+        "options": ["Yes", "No"],
+        "answer": 0,
+        "explain": "Yes. Only the sentence changes. A pardon is what forgives the crime."
+      }
+    },
+    {
+      "id": "filibuster",
+      "term": "Filibuster",
+      "unit": "government",
+      "level": 2,
+      "pronunciation": "FIL-ih-bus-ter",
+      "definition": "A way to delay or block a vote in the Senate by keeping the debate going.",
+      "definitionSource": "U.S. Senate glossary",
+      "whyItExists": "Senate rules allow long debate on most bills, which gives the minority a way to slow things down. Ending a debate is called cloture, and it takes 60 of the 100 senators.",
+      "related": ["cloture", "unanimous-consent"],
+      "check": {
+        "question": "How many senators does it take to end a filibuster?",
+        "options": ["51, a simple majority", "60, three-fifths of the Senate", "67, two-thirds of the Senate"],
+        "answer": 1,
+        "explain": "Ending debate takes 60 votes, a step called cloture. The bill itself can then pass with a simple majority."
+      }
+    },
+    {
+      "id": "cloture",
+      "term": "Cloture",
+      "unit": "government",
+      "level": 2,
+      "pronunciation": "KLOH-cher",
+      "definition": "A Senate vote to end debate on a bill so it can move to a final vote.",
+      "definitionSource": "U.S. Senate glossary",
+      "whyItExists": "It is the tool the Senate uses to stop a filibuster. Most cloture votes need 60 senators.",
+      "related": ["filibuster"],
+      "check": {
+        "question": "What does a cloture vote do?",
+        "options": ["Passes the bill", "Ends the debate", "Sends the bill to the President"],
+        "answer": 1,
+        "explain": "Cloture ends the debate. The bill still needs its own final vote afterwards."
+      }
+    },
+    {
+      "id": "estate-tax",
+      "term": "Estate tax",
+      "unit": "economy",
+      "level": 4,
+      "definition": "A federal tax on the money and property a person leaves behind when they die, charged only above a set amount.",
+      "definitionSource": "Internal Revenue Service",
+      "whyItExists": "It taxes very large inheritances. The name in the tax law is \"estate tax\"; each party tends to use its own name.",
+      "related": [],
+      "twoNames": {
+        "lawName": "Estate tax",
+        "sides": [
+          { "party": "Republicans", "name": "Death tax", "argument": "It taxes savings a second time and can force families to sell farms or businesses." },
+          { "party": "Democrats", "name": "Estate tax", "argument": "Only the largest estates pay it, and it raises money from the wealthiest families." }
+        ]
+      },
+      "check": {
+        "question": "Who pays the federal estate tax?",
+        "options": ["Everyone who inherits money", "Only estates above a set amount", "Only businesses"],
+        "answer": 1,
+        "explain": "Only estates above a set amount pay it, so most families never do."
+      }
+    }
+  ],
+  "stats": {
+    "asOf": "2026-12-17",
+    "tiles": [
+      {
+        "id": "eos",
+        "label": "Executive orders",
+        "value": "298",
+        "sub": "This term: EO 14147 (Jan 20, 2025) to EO 14444 (Dec 11, 2026). 225 in 2025, 73 in 2026.",
+        "source": { "name": "Federal Register", "url": "https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump/2026", "tier": 1 }
+      },
+      {
+        "id": "vetoes",
+        "label": "Vetoes",
+        "value": "3",
+        "sub": "This term. 1 overridden by Congress (Dec 17, 2026). 2 upheld (Jan 8, 2026).",
+        "source": { "name": "U.S. Senate", "url": "https://www.senate.gov/legislative/vetoes/TrumpDJ2.htm", "tier": 1 }
+      }
+    ],
+    "comparisons": [
+      {
+        "id": "vetoes-by-president",
+        "title": "Vetoes by president",
+        "unit": "vetoes",
+        "highlight": "trump-2",
+        "rows": [
+          { "id": "trump-2", "name": "Trump (2nd term)", "years": "2025–", "value": 3, "extra": "1 overridden" },
+          { "id": "biden", "name": "Biden", "years": "2021–25", "value": 13, "extra": "0 overridden" },
+          { "id": "trump-1", "name": "Trump (1st term)", "years": "2017–21", "value": 10, "extra": "1 overridden" },
+          { "id": "obama", "name": "Obama", "years": "2009–17", "value": 12, "extra": "1 overridden" },
+          { "id": "bush-43", "name": "G.W. Bush", "years": "2001–09", "value": 12, "extra": "4 overridden" },
+          { "id": "clinton", "name": "Clinton", "years": "1993–2001", "value": 37, "extra": "2 overridden" },
+          { "id": "bush-41", "name": "G.H.W. Bush", "years": "1989–93", "value": 44, "extra": "1 overridden" },
+          { "id": "reagan", "name": "Reagan", "years": "1981–89", "value": 78, "extra": "9 overridden" },
+          { "id": "carter", "name": "Carter", "years": "1977–81", "value": 31, "extra": "2 overridden" },
+          { "id": "ford", "name": "Ford", "years": "1974–77", "value": 66, "extra": "12 overridden" },
+          { "id": "nixon", "name": "Nixon", "years": "1969–74", "value": 43, "extra": "7 overridden" },
+          { "id": "johnson", "name": "L.B. Johnson", "years": "1963–69", "value": 30, "extra": "0 overridden" },
+          { "id": "kennedy", "name": "Kennedy", "years": "1961–63", "value": 21, "extra": "0 overridden" },
+          { "id": "eisenhower", "name": "Eisenhower", "years": "1953–61", "value": 181, "extra": "2 overridden" },
+          { "id": "truman", "name": "Truman", "years": "1945–53", "value": 250, "extra": "12 overridden" },
+          { "id": "fdr", "name": "F.D. Roosevelt", "years": "1933–45", "value": 635, "extra": "9 overridden" }
+        ],
+        "note": "Full terms except the current one. Regular and pocket vetoes combined. Trump's second-term row includes the Dec 16, 2026 veto, which the Senate table had not added yet.",
+        "source": { "name": "U.S. Senate, Vetoes 1789 to Present", "url": "https://www.senate.gov/legislative/vetoes/vetoCounts.htm", "tier": 1 }
+      }
+    ],
+    "comingSoon": ["Approval polls", "Promises tracker", "Compare any two presidents"]
+  },
+  "calendar": [
+    {
+      "id": "e-2026-12-11-funding",
+      "leader": "us",
+      "date": "2026-12-11",
+      "title": "Government funding runs out",
+      "kind": "deadline",
+      "certainty": "deadline",
+      "source": { "name": "CRFB Appropriations Watch", "url": "https://www.crfb.org/blogs/appropriations-watch-fy-2027", "tier": 2 },
+      "outcome": "Congress passed a stopgap bill, signed Dec 12. Funding now runs through March 19, 2027.",
+      "cardId": "2026-12-12-hr1520-funding"
+    },
+    {
+      "id": "e-2026-12-16-hr185-deadline",
+      "leader": "us",
+      "date": "2026-12-16",
+      "title": "Deadline to sign or veto the Epstein Files Transparency Act II",
+      "detail": "10 days, not counting Sundays, after the bill reached the President.",
+      "kind": "deadline",
+      "certainty": "deadline",
+      "source": { "name": "CBS News", "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/", "tier": 2 },
+      "outcome": "Vetoed minutes before midnight.",
+      "cardId": "2026-12-16-hr185-veto"
+    },
+    {
+      "id": "e-2026-12-17-override",
+      "leader": "us",
+      "date": "2026-12-17",
+      "title": "Override votes on the Epstein files veto",
+      "kind": "congress",
+      "certainty": "confirmed",
+      "source": { "name": "ABC News", "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561", "tier": 2 },
+      "outcome": "House 415–5, Senate 98–1. Veto overridden; the bill is law.",
+      "cardId": "2026-12-17-hr185-override"
+    },
+    {
+      "id": "e-2026-12-24-closed",
+      "leader": "us",
+      "date": "2026-12-24",
+      "title": "Federal agencies closed for Christmas Eve",
+      "detail": "Ordered by Executive Order 14444.",
+      "kind": "white-house",
+      "certainty": "confirmed",
+      "source": { "name": "Federal Register", "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on", "tier": 1 },
+      "cardId": "2026-12-11-eo-14444",
+      "alert": true
+    },
+    {
+      "id": "e-2027-01-03-congress",
+      "leader": "us",
+      "date": "2027-01-03",
+      "title": "The 120th Congress begins",
+      "detail": "Members elected in November 2026 take office. The Constitution sets noon on January 3 unless Congress picks another day by law.",
+      "kind": "congress",
+      "certainty": "expected",
+      "source": { "name": "U.S. Constitution, 20th Amendment", "url": "https://constitution.congress.gov/constitution/amendment-20/", "tier": 1 },
+      "alert": true
+    },
+    {
+      "id": "e-2027-01-08-jobs",
+      "leader": "us",
+      "date": "2027-01-08T08:30:00-05:00",
+      "title": "Jobs report for December",
+      "detail": "Unemployment rate and jobs added, from the Bureau of Labor Statistics.",
+      "kind": "economy",
+      "certainty": "confirmed",
+      "source": { "name": "Bureau of Labor Statistics", "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm", "tier": 1 },
+      "alert": true
+    },
+    {
+      "id": "e-2027-01-13-cpi",
+      "leader": "us",
+      "date": "2027-01-13T08:30:00-05:00",
+      "title": "Inflation report (CPI) for December",
+      "detail": "Consumer Price Index, from the Bureau of Labor Statistics.",
+      "kind": "economy",
+      "certainty": "confirmed",
+      "source": { "name": "Bureau of Labor Statistics", "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm", "tier": 1 },
+      "alert": true
+    },
+    {
+      "id": "e-2027-01-24-crime-model-laws",
+      "leader": "us",
+      "date": "2027-01-24",
+      "title": "Model state crime laws due from the Justice Department",
+      "detail": "45 days after Executive Order 14443 was signed on Dec 10.",
+      "kind": "deadline",
+      "certainty": "deadline",
+      "source": { "name": "Federal Register", "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime", "tier": 1 },
+      "cardId": "2026-12-10-eo-14443"
+    },
+    {
+      "id": "e-2027-02-05-jobs",
+      "leader": "us",
+      "date": "2027-02-05T08:30:00-05:00",
+      "title": "Jobs report for January",
+      "kind": "economy",
+      "certainty": "confirmed",
+      "source": { "name": "Bureau of Labor Statistics", "url": "https://www.bls.gov/schedule/news_release/empsit.htm?id=4127", "tier": 1 },
+      "alert": true
+    },
+    {
+      "id": "e-2027-02-11-cpi",
+      "leader": "us",
+      "date": "2027-02-11T08:30:00-05:00",
+      "title": "Inflation report (CPI) for January",
+      "kind": "economy",
+      "certainty": "confirmed",
+      "source": { "name": "Bureau of Labor Statistics", "url": "https://www.bls.gov/schedule/news_release/cpi.htm", "tier": 1 },
+      "alert": true
+    },
+    {
+      "id": "e-2027-03-19-funding",
+      "leader": "us",
+      "date": "2027-03-19",
+      "title": "Government funding runs out",
+      "detail": "Set by the stopgap bill signed Dec 12. Congress must pass new funding or another stopgap to avoid a shutdown.",
+      "kind": "deadline",
+      "certainty": "deadline",
+      "source": { "name": "CRA Government Affairs", "url": "https://cra.org/govaffairs/blog/2026/12/fy2027-dec-update/", "tier": 2 },
+      "cardId": "2026-12-12-hr1520-funding",
+      "alert": true
+    }
+  ]
+}

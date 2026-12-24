@@ -1,0 +1,15 @@
+{
+  "name": "livy-content",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "tsx watcher/validate-cli.ts docs/content.json",
+    "watch": "tsx watcher/watch.ts",
+    "watch:dry": "tsx watcher/watch.ts --dry"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "@types/node": "^22.0.0"
+  }
+}
