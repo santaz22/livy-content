@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T09:17:55.823Z",
+  "updatedAt": "2026-12-24T15:51:43.036Z",
   "leaders": [
     {
       "id": "fr",
@@ -967,6 +967,42 @@
         "congress"
       ],
       "related": {}
+    },
+    {
+      "id": "2025-12-26-great-lakes-fishery-law",
+      "leader": "us",
+      "tag": "action",
+      "kind": "New law",
+      "who": "Congress",
+      "headline": "Reauthorizes Great Lakes fishery research.",
+      "headlineTerm": {
+        "text": "Reauthorizes",
+        "id": "reauthorization"
+      },
+      "what": "Reauthorizes Great Lakes fishery research as S. 2878 becomes law.",
+      "details": [
+        "S. 2878, the Great Lakes Fishery Research Reauthorization Act, became Public Law 119-67."
+      ],
+      "when": "2025-12-26",
+      "source": {
+        "name": "Congress.gov",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2878",
+        "tier": 1
+      },
+      "whyItMatters": [
+        "A reauthorization is a law that renews or extends the legal authority for a program or activity.",
+        "Authorizing a program is generally separate from funding it, which Congress usually does through appropriations bills.",
+        "A bill passed by Congress usually becomes law when the President signs it, but it can also become law without a signature or through a veto override."
+      ],
+      "terms": [
+        "reauthorization",
+        "bill",
+        "congress",
+        "appropriations"
+      ],
+      "related": {
+        "events": []
+      }
     }
   ],
   "words": [
@@ -3064,6 +3100,25 @@
       },
       "unit": "government",
       "level": 2
+    },
+    {
+      "id": "reauthorization",
+      "term": "Reauthorization",
+      "definition": "A law that renews or extends permission for a government program or activity that Congress approved before.",
+      "definitionSource": "U.S. Senate glossary (authorization)",
+      "whyItExists": "Congress often sets time or spending limits on programs so that lawmakers can review them and decide whether to continue or change them.",
+      "check": {
+        "question": "What does a reauthorization do?",
+        "options": [
+          "Renews or extends the legal authority for a program",
+          "Cancels a program immediately",
+          "Appoints a new agency leader"
+        ],
+        "answer": 0,
+        "explain": "A reauthorization renews or extends a program's legal authority, while money is usually provided separately."
+      },
+      "unit": "government",
+      "level": 3
     }
   ],
   "stats": {

@@ -1,3 +1,27 @@
+## Dec 24, 2026, 10:51 AM ET
+
+### New law: Reauthorizes Great Lakes fishery research.
+Reauthorizes Great Lakes fishery research as S. 2878 becomes law.
+*Congress · 2025-12-26* · [Congress.gov](https://www.congress.gov/bill/119th-congress/senate-bill/2878)
+- S. 2878, the Great Lakes Fishery Research Reauthorization Act, became Public Law 119-67.
+
+**Why it matters**
+- A reauthorization is a law that renews or extends the legal authority for a program or activity.
+- Authorizing a program is generally separate from funding it, which Congress usually does through appropriations bills.
+- A bill passed by Congress usually becomes law when the President signs it, but it can also become law without a signature or through a veto override.
+
+**Decode:** reauthorization, bill, congress, appropriations
+
+**New Decode words:** Reauthorization
+
+⚠️ The source link did not open from the watcher. Check it before merging.
+
+
+
+<sub>Federal Register could not be read: Error: 400 for https://www.federalregister.gov/api/v1/documents.json?conditions[type][]=PRESDOCU&conditions[president]=donald-trump&order=newest&per_page=20&fields[]=document_number&fields[]=title&fields[]=presidential_document_type&fields[]=executive_order_number&fields[]=signing_date&fields[]=publication_date&fields[]=html_url&fields[]=raw_text_url · Extras for 2026-12-23-snap-state-errors: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiLpQH9KjuK9YqLbNwY6t"} · Extras for 2026-01-14-whole-milk-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiLpQHuTZxUNHkRshhasW"} · Extras for 2026-10-20-lower-elwha-lands-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiLpQJb8yrEsJvSu5xsnR"} · Extras for 2026-09-11-paducah-land-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiLpQKHJdYZZv8pXfEPNL"}</sub>
+
+---
+
 ## Dec 24, 2026, 4:17 AM ET
 
 ### Executive order: Orders new rules for how states run SNAP food aid.
