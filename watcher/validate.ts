@@ -6,7 +6,9 @@
 import { SCHEMA_VERSION, type Content } from './schema';
 
 const TAGS = ['action', 'checkable_claim', 'opinion', 'promise', 'reported'];
-const KINDS = ['congress', 'white-house', 'economy', 'courts', 'deadline', 'world'];
+const KINDS = ['his', 'congress', 'courts', 'deadline', 'elections', 'economy', 'world'];
+const LEANS = ['left', 'center', 'right'];
+const PROMISE = ['open', 'in-progress', 'kept', 'no-movement', 'broken'];
 const CERTAINTY = ['confirmed', 'expected', 'deadline'];
 
 /** Loaded words the rulebook bans from fact text (section 2). */
@@ -54,12 +56,26 @@ export function validateContent(data: any): string[] {
     if (!TAGS.includes(card.tag)) errors.push(`${where}: unknown tag`);
     if (!isStr(card.kind) || !isStr(card.who)) errors.push(`${where}: kind and who are required`);
     if (!isStr(card.what)) errors.push(`${where}: what is required`);
-    else if (card.what.length > 140) errors.push(`${where}: what is over 140 characters`);
+    else if (card.what.length > 160) errors.push(`${where}: what is over 160 characters`);
+    if (!isStr(card.headline)) errors.push(`${where}: headline is required`);
+    else if (card.headline.length > 70) errors.push(`${where}: headline is over 70 characters (keep it short)`);
+    if (card.headlineTerm && (!card.headline?.includes(card.headlineTerm.text) || !wordIds.has(card.headlineTerm.id))) {
+      errors.push(`${where}: headlineTerm must appear in the headline and be a Decode word`);
+    }
+    if ((card.tag === 'checkable_claim' || card.tag === 'opinion') && !card.quote) errors.push(`${where}: quote cards need quote.speaker and quote.context`);
+    if (card.tag === 'promise' && (!card.promise || !PROMISE.includes(card.promise.status))) errors.push(`${where}: promise cards need a promise status`);
+    card.coverage?.forEach((c, i) => {
+      if (!isStr(c.outlet) || !isStr(c.headline) || !isUrl(c.url) || !LEANS.includes(c.lean)) errors.push(`${where}: coverage[${i}] needs outlet, headline, url and lean`);
+    });
+    card.sides?.forEach((x, i) => {
+      if (!isStr(x.label) || !isStr(x.quote) || !isStr(x.speaker) || !isUrl(x.url)) errors.push(`${where}: sides[${i}] needs label, quote, speaker and url`);
+    });
+    if (card.image && (!isUrl(card.image.url) || !isStr(card.image.credit))) errors.push(`${where}: image needs an https url and a credit`);
     if (!isDate(card.when)) errors.push(`${where}: when must be a date`);
     checkSource(card.source, where, errors);
     card.moreSources?.forEach((s, i) => checkSource(s, `${where} moreSources[${i}]`, errors));
     for (const t of card.terms ?? []) if (!wordIds.has(t)) errors.push(`${where}: unknown Decode word "${t}"`);
-    const text = [card.what, ...(card.details ?? [])].join(' ');
+    const text = [card.tag === 'action' ? card.headline : '', card.what, ...(card.details ?? [])].join(' ');
     const banned = findBannedWords(text);
     if (banned.length) errors.push(`${where}: loaded words in fact text: ${banned.join(', ')}`);
   }
@@ -87,6 +103,8 @@ export function validateContent(data: any): string[] {
     checkSource(e.source, where, errors);
     if (e.cardId && !cardIds.has(e.cardId)) errors.push(`${where}: links to missing card ${e.cardId}`);
   }
+
+  if (!data.profile || !isStr(data.profile.termStart) || !Array.isArray(data.profile.promises)) errors.push('profile is missing or incomplete');
 
   if (!data.stats || !Array.isArray(data.stats.tiles) || !Array.isArray(data.stats.comparisons)) {
     errors.push('stats must have tiles and comparisons');

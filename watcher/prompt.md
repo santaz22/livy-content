@@ -24,6 +24,8 @@ Use "skip" for routine items with no news value for a general audience: nominati
 - "leader": "us". "tag": "action" for anything signed, issued, vetoed or ordered.
 - "kind": short label, e.g. "Executive order", "Proclamation", "Memorandum", "Bill signed", "Veto", "Declaration".
 - "who": "President" unless someone else acted. If an official acts explicitly on the President's behalf, name the office and set "onBehalf": true.
+- "headline": the feed headline, max 70 characters and as short as possible. A verb and what it acted on: "Vetoes the Epstein files bill." / "Puts a 100% tariff on imported anthracite coal." For quote cards, the exact words in curly quotes.
+- "headlineTerm" (optional): { "text": a word that appears in the headline, "id": the Decode word id it opens }.
 - "what": one sentence, under 120 characters. Present tense, neutral verb + object: "Signs…", "Orders…", "Vetoes…", "Directs…". Say what it DOES, not what it is called, unless the title is the clearest description.
 - "details": 1–3 short sentences of plain facts from the official text: who must do what, by when, numbers, bill numbers, votes. Short exact quotes in quotation marks are allowed.
 - NEVER: adjectives that judge ("sweeping", "controversial", "historic", "landmark"), motives ("in a bid to", "aimed at appeasing"), predictions, effects that haven't happened, or anyone's opinion. Never use the document's own promotional language as fact: "The order says it will…" is fine; "The order will…" is not.

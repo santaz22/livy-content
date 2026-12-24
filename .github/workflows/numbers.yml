@@ -1,0 +1,41 @@
+name: Numbers
+
+on:
+  schedule:
+    - cron: '23 15 * * *' # every day, 10:23 a.m. Washington time in winter (after the 8:30 a.m. BLS releases)
+  workflow_dispatch: {}   # "Run workflow" button
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: watcher          # never runs at the same time as the watcher, so they don't both push at once
+  cancel-in-progress: false
+
+jobs:
+  numbers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Configure git
+        run: |
+          git config user.name "livy-numbers"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Update the numbers
+        run: npx tsx watcher/numbers.ts
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
+          BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
+          EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
+          GH_TOKEN: ${{ github.token }}

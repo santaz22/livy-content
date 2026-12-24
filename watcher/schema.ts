@@ -7,7 +7,7 @@
 
 export const SCHEMA_VERSION = 1;
 
-/** Statement types and tags (rulebook section 5). */
+/** Statement types and tags (rulebook section 5). The feed shows three families: actions, quotes, promises. */
 export type FactTag = 'action' | 'checkable_claim' | 'opinion' | 'promise' | 'reported';
 
 /** Source tiers (rulebook section 4). 1 = official record, 2 = major outlet with named sourcing. */
@@ -19,30 +19,52 @@ export interface Source {
   tier: SourceTier;
 }
 
+export interface Picture {
+  url: string;
+  credit: string;
+  alt: string;
+}
+
+export type Lean = 'left' | 'center' | 'right';
+export type PromiseStatus = 'open' | 'in-progress' | 'kept' | 'no-movement' | 'broken';
+
 export interface FactCard {
   id: string;
-  leader: string; // leader id, e.g. "us"
+  leader: string;
   tag: FactTag;
   /** Short category shown above the headline, e.g. "Executive order". */
   kind: string;
   who: string;
   onBehalf?: boolean;
-  /** The fact itself: neutral verb + object. */
+  /** Feed headline: short and to the point (max 70 characters). For quotes, the exact words. */
+  headline: string;
+  /** The Decode word underlined inside the headline, if any. */
+  headlineTerm?: { text: string; id: string };
+  /** The full fact: neutral verb + object. Shown on the story page. */
   what: string;
-  /** Plain facts that add detail. No adjectives, motives or predictions. */
   details?: string[];
-  /** Exact words, with who said them and where. */
+  /** For quote cards: who said it and where. */
+  quote?: { speaker: string; context: string };
+  /** For checkable claims: the official number next to the claim. */
+  dataCheck?: { label: string; value: string; source: string; url: string };
+  /** For promise cards. */
+  promise?: { status: PromiseStatus; deadline?: string; statusNote: string };
   keyQuote?: { text: string; attribution: string };
-  /** ISO date ("2026-12-16") or date-time with offset. The date of the action, not of the reporting. */
+  /** ISO date or date-time. The date of the action, not of the reporting. */
   when: string;
   source: Source;
   moreSources?: Source[];
   firstReportedBy?: string;
-  /** Neutral context: how the mechanism works, history, what comes next on the calendar. */
+  image?: Picture;
+  /** How outlets covered it. Lean comes from the rating named in Methodology. */
+  coverage?: { outlet: string; lean: Lean; headline: string; url: string }[];
+  /** What each side argues: quoted from named, on-record sources only. */
+  sides?: { label: string; quote: string; speaker: string; url: string }[];
   whyItMatters?: string[];
-  /** Decode word ids used in this card. */
   terms?: string[];
   related?: { stat?: string; cards?: string[]; events?: string[] };
+  /** Shareable milestone (e.g. a first veto override). */
+  milestone?: { title: string; comparison: string };
   correction?: { at: string; note: string };
 }
 
@@ -72,43 +94,86 @@ export interface StatTile {
   source: Source;
 }
 
+/** One measure compared at the same day in office. Values are null when not yet sourced. */
 export interface Comparison {
   id: string;
   title: string;
   unit: string;
-  /** Row id of the current leader, highlighted in the chart. */
   highlight: string;
-  rows: { id: string; name: string; years: string; value: number; extra?: string }[];
+  opinion?: boolean;
+  rows: { id: string; name: string; years: string; value: number | null; extra?: string }[];
+  /** Cumulative points (day in office → count) for the pace chart. */
+  pace?: { id: string; points: [number, number][] }[];
   note: string;
   source: Source;
+  status?: 'ready' | 'pending';
 }
 
-export type EventKind = 'congress' | 'white-house' | 'economy' | 'courts' | 'deadline' | 'world';
+export type EventKind = 'his' | 'congress' | 'courts' | 'deadline' | 'elections' | 'economy' | 'world';
 export type Certainty = 'confirmed' | 'expected' | 'deadline';
 
 export interface CalendarEvent {
   id: string;
   leader: string;
-  /** ISO date or date-time with offset. */
   date: string;
   title: string;
   detail?: string;
   kind: EventKind;
   certainty: Certainty;
   source: Source;
-  /** Filled in after the event happens. */
   outcome?: string;
   cardId?: string;
-  /** Schedule a local reminder on the phone. */
   alert?: boolean;
+  /** The "Why it matters" explainer for this date. */
+  explain?: { decided: string; ifYes?: string; ifNo?: string; presidentCan?: string; terms?: string[] };
 }
 
 export interface Leader {
   id: string;
   country: string;
   title: string;
-  name?: string;
+  name: string;
+  initials: string;
+  region: 'americas' | 'europe' | 'asia' | 'africa' | 'oceania' | 'middle-east';
+  role: 'president' | 'prime-minister' | 'other';
   live: boolean;
+}
+
+export interface TrackedPromise {
+  id: string;
+  text: string;
+  said: string;
+  saidWhere: string;
+  source: Source;
+  status: PromiseStatus;
+  deadline?: string;
+  statusNote: string;
+  statusUrl?: string;
+}
+
+export interface Profile {
+  leader: string;
+  ordinal: string;
+  party: string;
+  termStart: string;
+  termEnd: string;
+  portrait?: Picture;
+  about: {
+    born: string;
+    birthplace: string;
+    education: string;
+    educationNote: string;
+    vp: string;
+    vpSince: string;
+    path: { year: string; text: string }[];
+    positions: { topic: string; quote: string; event: string; date: string; url: string }[];
+  };
+  thisWeek: { label: string; value: string }[];
+  country: { id: string; label: string; now: string; nowNote: string; then: string; thenNote: string; source: Source }[];
+  approval:
+    | { status: 'pending'; note: string }
+    | { status: 'ready'; approve: number; disapprove: number; asOf: string; polls: { pollster: string; dates: string; sample: string; approve: number; url: string }[] };
+  promises: TrackedPromise[];
 }
 
 export interface Content {
@@ -117,6 +182,7 @@ export interface Content {
   leaders: Leader[];
   cards: FactCard[];
   words: DecodeWord[];
-  stats: { asOf: string; tiles: StatTile[]; comparisons: Comparison[]; comingSoon: string[] };
+  stats: { asOf: string; day: number; tiles: StatTile[]; comparisons: Comparison[]; comingSoon: string[] };
   calendar: CalendarEvent[];
+  profile: Profile;
 }

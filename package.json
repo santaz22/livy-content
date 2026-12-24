@@ -5,7 +5,9 @@
   "scripts": {
     "validate": "tsx watcher/validate-cli.ts docs/content.json",
     "watch": "tsx watcher/watch.ts",
-    "watch:dry": "tsx watcher/watch.ts --dry"
+    "watch:dry": "tsx watcher/watch.ts --dry",
+    "numbers": "tsx watcher/numbers.ts",
+    "numbers:dry": "tsx watcher/numbers.ts --dry"
   },
   "devDependencies": {
     "tsx": "^4.20.0",

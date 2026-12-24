@@ -1,13 +1,170 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T03:00:00Z",
+  "updatedAt": "2026-12-23T18:12:54Z",
   "leaders": [
-    { "id": "us", "country": "United States", "title": "President", "name": "Donald J. Trump", "live": true },
-    { "id": "ca", "country": "Canada", "title": "Prime Minister", "live": false },
-    { "id": "mx", "country": "Mexico", "title": "President", "live": false },
-    { "id": "fr", "country": "France", "title": "President", "live": false }
+    {
+      "id": "fr",
+      "country": "France",
+      "title": "President",
+      "name": "Emmanuel Macron",
+      "initials": "EM",
+      "region": "europe",
+      "role": "president",
+      "live": false
+    },
+    {
+      "id": "us",
+      "country": "United States",
+      "title": "President",
+      "name": "Donald J. Trump",
+      "initials": "DT",
+      "region": "americas",
+      "role": "president",
+      "live": true
+    },
+    {
+      "id": "ca",
+      "country": "Canada",
+      "title": "Prime Minister",
+      "name": "Mark Carney",
+      "initials": "MC",
+      "region": "americas",
+      "role": "prime-minister",
+      "live": false
+    },
+    {
+      "id": "mx",
+      "country": "Mexico",
+      "title": "President",
+      "name": "Claudia Sheinbaum",
+      "initials": "CS",
+      "region": "americas",
+      "role": "president",
+      "live": false
+    }
   ],
   "cards": [
+    {
+      "id": "2026-12-21-anthracite-tariff",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Proclamation",
+      "who": "President",
+      "headline": "Puts a 100% tariff on imported anthracite coal.",
+      "headlineTerm": {
+        "text": "tariff",
+        "id": "tariff"
+      },
+      "what": "Imposes a 100% tariff on imports of anthracite coal, starting January 11, 2027.",
+      "details": [
+        "Issued under Section 232 of the Trade Expansion Act of 1962.",
+        "Imports from the EU, Japan, South Korea, Taiwan, Switzerland and Liechtenstein face a 15% total duty; the UK faces 10%.",
+        "Directs the Commerce Secretary and the U.S. Trade Representative to seek agreements. If none is reached within 180 days, the President may take further action."
+      ],
+      "when": "2026-12-21",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+        "tier": 1
+      },
+      "moreSources": [
+        {
+          "name": "investingLive",
+          "url": "https://investinglive.com/stock-market-update/congress-sends-trump-china-chip-curbs-in-331-0-vote-as-he-sets-100-anthracite-coal-tariff/",
+          "tier": 2
+        }
+      ],
+      "whyItMatters": [
+        "Section 232 lets a President adjust imports after the Commerce Department finds they threaten national security. It does not need a vote in Congress.",
+        "Anthracite is a hard, high-carbon coal. The tariff does not cover other types of coal.",
+        "The tariff starts January 11, 2027 at 12:01 a.m. Eastern."
+      ],
+      "terms": [
+        "tariff",
+        "proclamation"
+      ],
+      "related": {
+        "events": [
+          "e-2027-01-11-anthracite"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-21-trump-accounts",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Announcement",
+      "who": "President",
+      "headline": "Announces SpaceX shares for kids' Trump Accounts.",
+      "what": "Announces at Mar-a-Lago that two SpaceX shares have been added to children’s Trump Accounts.",
+      "details": [
+        "SpaceX donated one share per account; CEO Elon Musk matched it with a second.",
+        "Treasury Secretary Scott Bessent said more than 70 million accounts have been set up and more than 9 million activated by parents.",
+        "Some babies born from 2025 through 2028 can get a $1,000 government contribution once a parent activates the account."
+      ],
+      "when": "2026-12-21",
+      "source": {
+        "name": "Associated Press (via KCLU)",
+        "url": "https://www.kclu.org/economy/2026-12-21/2-spacex-shares-arrive-in-millions-of-trump-accounts-for-children",
+        "tier": 2
+      },
+      "moreSources": [
+        {
+          "name": "White House video",
+          "url": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/",
+          "tier": 1
+        }
+      ],
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/maxresdefault_a3c9e3.jpg",
+        "credit": "The White House",
+        "alt": "President Trump speaking at the Trump Accounts event in Palm Beach"
+      },
+      "whyItMatters": [
+        "Trump Accounts are investment accounts for children created by the 2025 tax and spending law.",
+        "Treasury rules issued on September 30 allowed donations of individual company shares, which generally must be held for at least five years. Treasury noted this adds risk from holding fewer investments."
+      ],
+      "terms": []
+    },
+    {
+      "id": "2026-12-18-south-korea-quote",
+      "leader": "us",
+      "tag": "opinion",
+      "kind": "Remarks",
+      "who": "President",
+      "headline": "“We can't do business with a country that's going to have deficits.”",
+      "headlineTerm": {
+        "text": "deficits",
+        "id": "trade-deficit"
+      },
+      "what": "Says U.S. troops could leave South Korea unless Seoul reaches a deal on trade and military costs.",
+      "quote": {
+        "speaker": "President Trump",
+        "context": "To reporters with South Korean President Lee Jae Myung, Mar-a-Lago, Dec 18"
+      },
+      "details": [
+        "He added: “And if we can’t, we’ll have to leave.”",
+        "About 28,500 U.S. troops are stationed in South Korea.",
+        "President Lee said Seoul is raising defense spending, with a long-term goal of 3.5% of GDP."
+      ],
+      "when": "2026-12-18",
+      "source": {
+        "name": "Al Jazeera (AP, Reuters)",
+        "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+        "tier": 2
+      },
+      "whyItMatters": [
+        "A trade deficit means a country buys more from another country than it sells to it. It is a measure of trade flows, not a debt."
+      ],
+      "terms": [
+        "trade-deficit"
+      ],
+      "related": {
+        "events": [
+          "e-2026-12-18-lee"
+        ]
+      }
+    },
     {
       "id": "2026-12-17-hr185-override",
       "leader": "us",
@@ -21,18 +178,91 @@
         "An override needs two-thirds of both chambers."
       ],
       "when": "2026-12-17",
-      "source": { "name": "ABC News", "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561", "tier": 2 },
+      "source": {
+        "name": "ABC News",
+        "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+        "tier": 2
+      },
       "moreSources": [
-        { "name": "Fox News", "url": "https://www.foxnews.com/politics/senate-overrides-trumps-epstein-files-veto-tuberville-casts-lone-no-vote", "tier": 2 },
-        { "name": "PBS NewsHour", "url": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill", "tier": 2 }
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/politics/senate-overrides-trumps-epstein-files-veto-tuberville-casts-lone-no-vote",
+          "tier": 2
+        },
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill",
+          "tier": 2
+        }
       ],
       "whyItMatters": [
         "An override is the only way Congress can make a bill law after the President vetoes it.",
         "It is rare. Before this vote, Congress had overridden 112 of 2,599 presidential vetoes since 1789, according to the Senate's count.",
         "It is the first override of Trump's second term. In January 2026 the House voted on his first two vetoes and fell short of two-thirds both times."
       ],
-      "terms": ["veto-override", "two-thirds-majority", "veto"],
-      "related": { "stat": "vetoes", "cards": ["2026-12-16-hr185-veto"], "events": ["e-2026-12-17-override"] }
+      "terms": [
+        "veto-override",
+        "two-thirds-majority",
+        "veto"
+      ],
+      "related": {
+        "stat": "vetoes",
+        "cards": [
+          "2026-12-16-hr185-veto"
+        ],
+        "events": [
+          "e-2026-12-17-override"
+        ]
+      },
+      "headline": "Congress overrides the veto of the Epstein files bill.",
+      "headlineTerm": {
+        "text": "overrides",
+        "id": "veto-override"
+      },
+      "coverage": [
+        {
+          "outlet": "ABC News",
+          "lean": "left",
+          "headline": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
+          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+        },
+        {
+          "outlet": "NBC News",
+          "lean": "left",
+          "headline": "Congress overrides Trump's veto of the Epstein files enforcement bill",
+          "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+        },
+        {
+          "outlet": "Reason",
+          "lean": "center",
+          "headline": "Congress overrides Trump's veto on new Epstein files release",
+          "url": "https://reason.com/2026/12/17/congress-overrides-trumps-veto-on-new-epstein-files-release/"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "right",
+          "headline": "Senate overrides Trump's Epstein files veto as Tuberville casts lone 'no' vote",
+          "url": "https://www.foxnews.com/politics/senate-overrides-trumps-epstein-files-veto-tuberville-casts-lone-no-vote"
+        }
+      ],
+      "sides": [
+        {
+          "label": "Defending the veto",
+          "quote": "He's for full transparency. What he's against is a bad bill that sets a bad precedent",
+          "speaker": "House Speaker Mike Johnson (R-La.)",
+          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+        },
+        {
+          "label": "Urging the override",
+          "quote": "I urge the House to override the president's veto immediately so the Senate can do the same",
+          "speaker": "Sen. Tom Cotton (R-Ark.)",
+          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+        }
+      ],
+      "milestone": {
+        "title": "First veto override of his second term",
+        "comparison": "vetoes-same-day"
+      }
     },
     {
       "id": "2026-12-16-hr185-veto",
@@ -46,21 +276,136 @@
         "It passed the House 419 to 4 on Dec 1 and the Senate by unanimous consent on Dec 2.",
         "The veto reached the House minutes before the midnight deadline for the bill to become law without his signature."
       ],
-      "keyQuote": { "text": "patently UNCONSTITUTIONAL", "attribution": "President Trump, written veto message, Dec 16" },
+      "keyQuote": {
+        "text": "Congress cannot rewrite the Constitution.",
+        "attribution": "President Trump, written veto message, Dec 16"
+      },
       "when": "2026-12-16",
-      "source": { "name": "Veto message (PBS NewsHour)", "url": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill", "tier": 2 },
+      "source": {
+        "name": "Veto message (PBS NewsHour)",
+        "url": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill",
+        "tier": 2
+      },
       "moreSources": [
-        { "name": "CBS News", "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/", "tier": 2 },
-        { "name": "Axios", "url": "https://www.axios.com/2026/12/17/trump-epstein-veto-statement", "tier": 2 },
-        { "name": "Rep. Steve Womack (House record of votes)", "url": "https://womack.house.gov/news/documentsingle.aspx?DocumentID=411128", "tier": 1 }
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+          "tier": 2
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/17/trump-epstein-veto-statement",
+          "tier": 2
+        },
+        {
+          "name": "Rep. Steve Womack (House record of votes)",
+          "url": "https://womack.house.gov/news/documentsingle.aspx?DocumentID=411128",
+          "tier": 1
+        }
       ],
       "whyItMatters": [
         "The Constitution gives the President 10 days, not counting Sundays, to sign or veto a bill. If he does neither while Congress is in session, it becomes law without his signature.",
         "A veto sends the bill back to Congress, which can override it with a two-thirds vote in both chambers. Congress did so the next day.",
         "In November 2025 he signed the first Epstein Files Transparency Act, which required the Justice Department to publish its Epstein files."
       ],
-      "terms": ["veto", "bill", "unanimous-consent", "private-right-of-action"],
-      "related": { "stat": "vetoes", "cards": ["2026-12-17-hr185-override"], "events": ["e-2026-12-16-hr185-deadline"] }
+      "terms": [
+        "veto",
+        "bill",
+        "unanimous-consent",
+        "private-right-of-action"
+      ],
+      "related": {
+        "stat": "vetoes",
+        "cards": [
+          "2026-12-17-hr185-override"
+        ],
+        "events": [
+          "e-2026-12-16-hr185-deadline"
+        ]
+      },
+      "headline": "Vetoes the Epstein files bill.",
+      "headlineTerm": {
+        "text": "Vetoes",
+        "id": "veto"
+      },
+      "coverage": [
+        {
+          "outlet": "CBS News",
+          "lean": "left",
+          "headline": "Trump vetoes Epstein bill minutes before midnight deadline",
+          "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/"
+        },
+        {
+          "outlet": "NBC News",
+          "lean": "left",
+          "headline": "Trump vetoes Epstein files bill, setting up override showdown with Congress",
+          "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910"
+        },
+        {
+          "outlet": "Axios",
+          "lean": "left",
+          "headline": "Why Trump said he vetoed the Epstein files bill",
+          "url": "https://www.axios.com/2026/12/17/trump-epstein-veto-statement"
+        },
+        {
+          "outlet": "PBS NewsHour",
+          "lean": "left",
+          "headline": "Read Trump's full statement on vetoing the 2nd Epstein files release bill",
+          "url": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill"
+        },
+        {
+          "outlet": "Fox News",
+          "lean": "right",
+          "headline": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
+          "url": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional"
+        }
+      ],
+      "sides": [
+        {
+          "label": "The President's veto message",
+          "quote": "unconstitutional, anti-victim, and anti-witness",
+          "speaker": "President Trump, Dec 16",
+          "url": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill"
+        },
+        {
+          "label": "Urging an override",
+          "quote": "I urge the House to override the president's veto immediately so the Senate can do the same",
+          "speaker": "Sen. Tom Cotton (R-Ark.)",
+          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-veto-quote",
+      "leader": "us",
+      "tag": "opinion",
+      "kind": "Veto message",
+      "who": "President",
+      "headline": "“Congress cannot rewrite the Constitution.”",
+      "what": "Writes in his veto message that the Epstein Files Transparency Act II is unconstitutional.",
+      "quote": {
+        "speaker": "President Trump",
+        "context": "Written veto message on the Epstein Files Transparency Act II, Dec 16"
+      },
+      "details": [
+        "He called the bill “unconstitutional, anti-victim, and anti-witness.”",
+        "Congress overrode the veto the next day."
+      ],
+      "when": "2026-12-16",
+      "source": {
+        "name": "PBS NewsHour",
+        "url": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill",
+        "tier": 2
+      },
+      "terms": [
+        "veto"
+      ],
+      "related": {
+        "cards": [
+          "2026-12-16-hr185-veto",
+          "2026-12-17-hr185-override"
+        ]
+      }
     },
     {
       "id": "2026-12-15-trump-route-accords",
@@ -75,11 +420,18 @@
         "Other countries that share its principles are invited to join."
       ],
       "when": "2026-12-15",
-      "source": { "name": "White House", "url": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/", "tier": 1 },
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
+        "tier": 1
+      },
       "whyItMatters": [
         "A joint declaration states shared goals and commitments. It is not a treaty, so it does not go to the Senate for approval."
       ],
-      "terms": ["treaty"]
+      "terms": [
+        "treaty"
+      ],
+      "headline": "Signs the Trump Route Accords with five countries."
     },
     {
       "id": "2026-12-15-doral-declaration",
@@ -94,11 +446,22 @@
         "They ask the IMF to make its analysis of global trade imbalances more consistent. 17 guest countries also endorsed the text."
       ],
       "when": "2026-12-15",
-      "source": { "name": "White House", "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/", "tier": 1 },
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+        "tier": 1
+      },
       "whyItMatters": [
         "The G20 is a yearly meeting of the largest economies. Its declarations are political commitments, not binding laws."
       ],
-      "terms": ["g20"]
+      "terms": [
+        "g20"
+      ],
+      "headline": "Joins G20 leaders in the Doral Declaration.",
+      "headlineTerm": {
+        "text": "G20",
+        "id": "g20"
+      }
     },
     {
       "id": "2026-12-12-hr1520-funding",
@@ -113,18 +476,44 @@
         "It also includes full-year funding for the Legislative Branch and for Military Construction and Veterans Affairs."
       ],
       "when": "2026-12-12",
-      "source": { "name": "Congress.gov", "url": "https://www.congress.gov/bill/119th-congress/house-bill/1520/all-actions", "tier": 1 },
+      "source": {
+        "name": "Congress.gov",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1520/all-actions",
+        "tier": 1
+      },
       "moreSources": [
-        { "name": "CRFB Appropriations Watch", "url": "https://www.crfb.org/blogs/appropriations-watch-fy-2027", "tier": 2 },
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown", "tier": 2 }
+        {
+          "name": "CRFB Appropriations Watch",
+          "url": "https://www.crfb.org/blogs/appropriations-watch-fy-2027",
+          "tier": 2
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown",
+          "tier": 2
+        }
       ],
       "whyItMatters": [
         "Congress has to pass spending bills every year to fund federal agencies. When it can't agree in time, a continuing resolution extends current funding for a set period.",
         "If funding runs out, parts of the government shut down.",
         "The next deadline is March 19, 2027."
       ],
-      "terms": ["continuing-resolution", "government-shutdown", "appropriations"],
-      "related": { "events": ["e-2026-12-11-funding", "e-2027-03-19-funding"] }
+      "terms": [
+        "continuing-resolution",
+        "government-shutdown",
+        "appropriations"
+      ],
+      "related": {
+        "events": [
+          "e-2026-12-11-funding",
+          "e-2027-03-19-funding"
+        ]
+      },
+      "headline": "Signs a stopgap that funds the government to March 19.",
+      "headlineTerm": {
+        "text": "stopgap",
+        "id": "continuing-resolution"
+      }
     },
     {
       "id": "2026-12-11-eo-14444",
@@ -138,12 +527,24 @@
         "Executive Order 14444."
       ],
       "when": "2026-12-11",
-      "source": { "name": "Federal Register", "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on", "tier": 1 },
+      "source": {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on",
+        "tier": 1
+      },
       "whyItMatters": [
         "Christmas Eve is not a federal holiday under law, so closing agencies that day takes a presidential order."
       ],
-      "terms": ["executive-order"],
-      "related": { "stat": "eos", "events": ["e-2026-12-24-closed"] }
+      "terms": [
+        "executive-order"
+      ],
+      "related": {
+        "stat": "eos",
+        "events": [
+          "e-2026-12-24-closed"
+        ]
+      },
+      "headline": "Orders federal agencies closed on Christmas Eve."
     },
     {
       "id": "2026-12-10-eo-14443",
@@ -158,17 +559,39 @@
         "States are not required to join, and the order does not change any state's penalties by itself."
       ],
       "when": "2026-12-10",
-      "source": { "name": "Federal Register", "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime", "tier": 1 },
+      "source": {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime",
+        "tier": 1
+      },
       "moreSources": [
-        { "name": "White House fact sheet", "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime/", "tier": 1 },
-        { "name": "Stateline", "url": "https://stateline.org/2026/12/11/trump-pushes-states-to-adopt-tougher-criminal-penalties-prosecute-more-minors-as-adults/", "tier": 2 }
+        {
+          "name": "White House fact sheet",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime/",
+          "tier": 1
+        },
+        {
+          "name": "Stateline",
+          "url": "https://stateline.org/2026/12/11/trump-pushes-states-to-adopt-tougher-criminal-penalties-prosecute-more-minors-as-adults/",
+          "tier": 2
+        }
       ],
       "whyItMatters": [
         "Most criminal law in the U.S. is written by states, not the federal government. That is why this order offers incentives to states instead of changing penalties directly.",
         "The Justice Department's model laws are due 45 days after signing, around January 24, 2027."
       ],
-      "terms": ["executive-order", "mandatory-minimum", "federalism"],
-      "related": { "stat": "eos", "events": ["e-2027-01-24-crime-model-laws"] }
+      "terms": [
+        "executive-order",
+        "mandatory-minimum",
+        "federalism"
+      ],
+      "related": {
+        "stat": "eos",
+        "events": [
+          "e-2027-01-24-crime-model-laws"
+        ]
+      },
+      "headline": "Launches a crime compact for states that opt in."
     },
     {
       "id": "2026-12-10-hr4624-boxing",
@@ -183,11 +606,60 @@
         "Sets industry-wide standards for boxers' medical insurance."
       ],
       "when": "2026-12-10",
-      "source": { "name": "White House", "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law/", "tier": 1 },
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law/",
+        "tier": 1
+      },
       "whyItMatters": [
         "A bill becomes law when the House and Senate pass the same text and the President signs it."
       ],
-      "terms": ["bill"]
+      "terms": [
+        "bill"
+      ],
+      "headline": "Signs the Muhammad Ali boxing law."
+    },
+    {
+      "id": "2026-12-10-china-truce-promise",
+      "leader": "us",
+      "tag": "promise",
+      "kind": "Trade",
+      "who": "President",
+      "headline": "“We'll extend it, yeah, and we'll do better.”",
+      "what": "Says the U.S.–China trade truce, which expires January 10, will be extended.",
+      "quote": {
+        "speaker": "President Trump",
+        "context": "To reporters in Washington, Dec 10, on the U.S.–China trade truce"
+      },
+      "promise": {
+        "status": "open",
+        "deadline": "2027-01-10",
+        "statusNote": "No extension announced yet. China has not confirmed one."
+      },
+      "details": [
+        "The truce began in June 2025. Both countries agreed to scale back tariffs and avoid new trade restrictions."
+      ],
+      "when": "2026-12-10",
+      "source": {
+        "name": "Associated Press (via The Washington Times)",
+        "url": "https://www.washingtontimes.com/news/2026/dec/10/donald-trump-says-us-china-extend-trade-truce-set-expire-jan-10/",
+        "tier": 2
+      },
+      "moreSources": [
+        {
+          "name": "IBTimes",
+          "url": "https://www.ibtimes.com/china-trump-tariff-truce-xi-visit-3810807",
+          "tier": 2
+        }
+      ],
+      "terms": [
+        "tariff"
+      ],
+      "related": {
+        "events": [
+          "e-2027-01-10-truce"
+        ]
+      }
     },
     {
       "id": "2026-12-09-eo-14442",
@@ -202,12 +674,26 @@
         "Directs U.S. Citizenship and Immigration Services to update its guidance \"to the extent consistent with applicable law.\" Executive Order 14442, titled Protecting Americans From Foreign Extremism."
       ],
       "when": "2026-12-09",
-      "source": { "name": "Federal Register", "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism", "tier": 1 },
+      "source": {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism",
+        "tier": 1
+      },
       "whyItMatters": [
         "Visas are approved or denied by State Department consular officers. An executive order can change what officers are told to weigh, within the limits of immigration laws passed by Congress."
       ],
-      "terms": ["visa", "executive-order"],
-      "related": { "stat": "eos" }
+      "terms": [
+        "visa",
+        "executive-order"
+      ],
+      "related": {
+        "stat": "eos"
+      },
+      "headline": "Orders new factors in visa decisions.",
+      "headlineTerm": {
+        "text": "visa",
+        "id": "visa"
+      }
     },
     {
       "id": "2026-12-09-eo-14441",
@@ -221,12 +707,21 @@
         "The President keeps the power to name a different acting Attorney General. Executive Order 14441."
       ],
       "when": "2026-12-09",
-      "source": { "name": "Federal Register", "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice", "tier": 1 },
+      "source": {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice",
+        "tier": 1
+      },
       "whyItMatters": [
         "Every department has a line of succession so someone can act when the top job is vacant. For the Justice Department, this one is set by executive order."
       ],
-      "terms": ["executive-order"],
-      "related": { "stat": "eos" }
+      "terms": [
+        "executive-order"
+      ],
+      "related": {
+        "stat": "eos"
+      },
+      "headline": "Sets who would act as Attorney General."
     },
     {
       "id": "2026-12-04-eo-14440",
@@ -240,12 +735,21 @@
         "Executive Order 14440."
       ],
       "when": "2026-12-04",
-      "source": { "name": "Federal Register", "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john", "tier": 1 },
+      "source": {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john",
+        "tier": 1
+      },
       "whyItMatters": [
         "National forests are run by the Forest Service, part of the Agriculture Department. Official place names are kept by the U.S. Board on Geographic Names."
       ],
-      "terms": ["executive-order"],
-      "related": { "stat": "eos" }
+      "terms": [
+        "executive-order"
+      ],
+      "related": {
+        "stat": "eos"
+      },
+      "headline": "Renames a California forest for John Wayne."
     },
     {
       "id": "2026-12-03-clemency-63",
@@ -259,16 +763,36 @@
         "Named recipients include people convicted of drug offenses and nine people convicted under the Clean Air Act for tampering with vehicle emissions systems."
       ],
       "when": "2026-12-03",
-      "source": { "name": "ABC News", "url": "https://abcnews.com/Politics/trump-grants-pardons-commutations-63-individuals/story?id=138646331", "tier": 2 },
+      "source": {
+        "name": "ABC News",
+        "url": "https://abcnews.com/Politics/trump-grants-pardons-commutations-63-individuals/story?id=138646331",
+        "tier": 2
+      },
       "moreSources": [
-        { "name": "CBS News", "url": "https://www.cbsnews.com/news/trump-to-announce-new-pardons/", "tier": 2 },
-        { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations", "tier": 2 }
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-to-announce-new-pardons/",
+          "tier": 2
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations",
+          "tier": 2
+        }
       ],
       "whyItMatters": [
         "The Constitution gives the President the power to pardon federal crimes. It does not need approval from Congress or the courts.",
         "A pardon forgives the crime. A commutation shortens the sentence but leaves the conviction in place."
       ],
-      "terms": ["pardon", "commutation"]
+      "terms": [
+        "pardon",
+        "commutation"
+      ],
+      "headline": "Pardons or commutes sentences for 63 people.",
+      "headlineTerm": {
+        "text": "Pardons",
+        "id": "pardon"
+      }
     },
     {
       "id": "2026-12-03-permitting-law",
@@ -281,31 +805,215 @@
         "The White House describes it as setting deadlines for federal permitting decisions and narrowing environmental reviews."
       ],
       "when": "2026-12-03",
-      "source": { "name": "White House", "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/", "tier": 1 },
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/",
+        "tier": 1
+      },
       "moreSources": [
-        { "name": "Akin Gump (law firm summary)", "url": "https://www.akingump.com/en/insights/alerts/bipartisan-permitting-reform-bill-signed-into-law", "tier": 2 }
+        {
+          "name": "Akin Gump (law firm summary)",
+          "url": "https://www.akingump.com/en/insights/alerts/bipartisan-permitting-reform-bill-signed-into-law",
+          "tier": 2
+        }
       ],
       "whyItMatters": [
         "Large projects such as power lines, pipelines and mines often need several federal permits, including environmental reviews under the National Environmental Policy Act. Permitting laws change how long and how deep those reviews go."
       ],
-      "terms": ["bill"]
+      "terms": [
+        "bill"
+      ],
+      "headline": "Signs a law to speed up federal permits."
     }
   ],
   "words": [
     {
-      "id": "bill",
-      "term": "Bill",
+      "id": "constitution",
+      "term": "Constitution",
       "unit": "basics",
       "level": 1,
-      "definition": "A proposed law. It becomes law when the House and Senate pass the same text and the President signs it.",
-      "definitionSource": "U.S. Constitution, Article I, Section 7",
-      "whyItExists": "Congress writes federal laws, but the President gets a say. That is why a bill goes to the President after both chambers pass it.",
-      "related": ["veto", "veto-override", "executive-order"],
+      "definition": "The supreme law of the United States. It sets up the government, divides its powers and lists people’s rights.",
+      "definitionSource": "National Archives",
+      "whyItExists": "Written in 1787 and in force since 1789, it replaced a weaker system that left the national government unable to tax or keep order.",
+      "related": [
+        "amendment",
+        "separation-of-powers",
+        "bill-of-rights"
+      ],
       "check": {
-        "question": "What has to happen before a bill goes to the President?",
-        "options": ["The Supreme Court approves it", "The House and Senate pass the same text", "Only the House passes it"],
+        "question": "What is the highest law in the United States?",
+        "options": [
+          "A Supreme Court ruling",
+          "The Constitution",
+          "An executive order"
+        ],
         "answer": 1,
-        "explain": "Both chambers have to pass exactly the same text. Then it goes to the President to sign or veto."
+        "explain": "The Constitution. Laws, orders and rulings must all fit within it."
+      }
+    },
+    {
+      "id": "congress",
+      "term": "Congress",
+      "unit": "government",
+      "level": 1,
+      "definition": "The part of government that writes federal laws. It has two chambers: the House of Representatives and the Senate.",
+      "definitionSource": "U.S. Constitution, Article I",
+      "whyItExists": "Two chambers balance big and small states: the House by population, the Senate with two senators per state.",
+      "related": [
+        "house-of-representatives",
+        "senate",
+        "bill"
+      ],
+      "check": {
+        "question": "What are the two chambers of Congress?",
+        "options": [
+          "House and Senate",
+          "Senate and Supreme Court",
+          "House and Cabinet"
+        ],
+        "answer": 0,
+        "explain": "The House of Representatives and the Senate."
+      }
+    },
+    {
+      "id": "democracy",
+      "term": "Democracy",
+      "unit": "basics",
+      "level": 1,
+      "definition": "Government in which power comes from the people, who choose their leaders in free and fair elections.",
+      "definitionSource": "Library of Congress",
+      "whyItExists": "The U.S. is a democratic republic: people vote, and the officials they elect run the government.",
+      "related": [
+        "republic",
+        "general-election"
+      ],
+      "check": {
+        "question": "Where does power come from in a democracy?",
+        "options": [
+          "The army",
+          "The people",
+          "The courts"
+        ],
+        "answer": 1,
+        "explain": "From the people, through elections."
+      }
+    },
+    {
+      "id": "house-of-representatives",
+      "term": "House of Representatives",
+      "unit": "government",
+      "level": 1,
+      "definition": "The larger chamber of Congress, with 435 voting members elected every two years. Bigger states get more seats.",
+      "definitionSource": "U.S. House of Representatives",
+      "whyItExists": "Short terms keep members close to voters. Bills to raise taxes must start in the House.",
+      "related": [
+        "congress",
+        "senate",
+        "speaker-of-the-house"
+      ],
+      "check": {
+        "question": "How often are House members elected?",
+        "options": [
+          "Every 2 years",
+          "Every 4 years",
+          "Every 6 years"
+        ],
+        "answer": 0,
+        "explain": "Every two years, so the whole House is on the ballot each time."
+      }
+    },
+    {
+      "id": "republic",
+      "term": "Republic",
+      "unit": "basics",
+      "level": 2,
+      "definition": "A system where people elect representatives to make decisions for them, instead of voting on every law themselves.",
+      "definitionSource": "U.S. Constitution, Article IV",
+      "whyItExists": "A large country can’t vote on everything directly, so voters choose officials who answer to them at the next election.",
+      "related": [
+        "democracy",
+        "congress"
+      ],
+      "check": {
+        "question": "In a republic, who usually votes on laws?",
+        "options": [
+          "Every citizen directly",
+          "Elected representatives",
+          "A king"
+        ],
+        "answer": 1,
+        "explain": "Elected representatives, who are then judged by voters."
+      }
+    },
+    {
+      "id": "senate",
+      "term": "Senate",
+      "unit": "government",
+      "level": 1,
+      "definition": "The smaller chamber of Congress, with 100 senators, two per state, serving six-year terms.",
+      "definitionSource": "U.S. Senate",
+      "whyItExists": "Longer terms and equal seats per state were meant to make it slower and steadier than the House. It also approves treaties and nominees.",
+      "related": [
+        "congress",
+        "filibuster",
+        "senate-confirmation"
+      ],
+      "check": {
+        "question": "How many senators does each state have?",
+        "options": [
+          "One",
+          "Two",
+          "It depends on population"
+        ],
+        "answer": 1,
+        "explain": "Two, no matter how big the state is."
+      }
+    },
+    {
+      "id": "executive-branch",
+      "term": "Executive branch",
+      "unit": "basics",
+      "level": 1,
+      "definition": "The part of government led by the President that carries out the laws. It includes the Vice President, the Cabinet and federal agencies.",
+      "definitionSource": "U.S. Constitution, Article II",
+      "whyItExists": "Laws need someone to put them into action, from collecting taxes to running the military.",
+      "related": [
+        "cabinet",
+        "separation-of-powers",
+        "executive-order"
+      ],
+      "check": {
+        "question": "Who leads the executive branch?",
+        "options": [
+          "The Speaker of the House",
+          "The President",
+          "The Chief Justice"
+        ],
+        "answer": 1,
+        "explain": "The President leads it, with help from the Cabinet and federal agencies."
+      }
+    },
+    {
+      "id": "majority-vote",
+      "term": "Simple majority",
+      "unit": "government",
+      "level": 1,
+      "definition": "More than half of the people voting. In the full Senate, that is 51 of 100.",
+      "definitionSource": "U.S. Senate glossary",
+      "whyItExists": "Most votes in Congress need a simple majority. Bigger decisions, like overriding a veto, need more.",
+      "related": [
+        "two-thirds-majority",
+        "filibuster"
+      ],
+      "check": {
+        "question": "How many votes are a simple majority in a full 100-seat Senate?",
+        "options": [
+          "50",
+          "51",
+          "60"
+        ],
+        "answer": 1,
+        "explain": "51. If the Senate ties at 50–50, the Vice President can break the tie."
       }
     },
     {
@@ -317,92 +1025,44 @@
       "definition": "When the President refuses to sign a bill passed by Congress and sends it back, so it does not become law.",
       "definitionSource": "U.S. Senate glossary",
       "whyItExists": "It is a check on Congress. The President has 10 days, not counting Sundays, to sign or veto. Congress can still override a veto with two-thirds of both chambers.",
-      "related": ["veto-override", "pocket-veto", "bill"],
+      "related": [
+        "veto-override",
+        "pocket-veto",
+        "bill"
+      ],
       "check": {
         "question": "How can Congress override a veto?",
-        "options": ["A simple majority in the House", "Two-thirds in both chambers", "A Supreme Court ruling"],
+        "options": [
+          "A simple majority in the House",
+          "Two-thirds in both chambers",
+          "A Supreme Court ruling"
+        ],
         "answer": 1,
         "explain": "It takes a two-thirds vote in both the House and the Senate."
       }
     },
     {
-      "id": "veto-override",
-      "term": "Veto override",
-      "unit": "government",
-      "level": 2,
-      "definition": "When Congress makes a vetoed bill law anyway, with a two-thirds vote in both the House and the Senate.",
-      "definitionSource": "U.S. Constitution, Article I, Section 7",
-      "whyItExists": "It stops the President from having the final word on every law. It is hard on purpose: since 1789, about 4% of vetoes have been overridden.",
-      "related": ["veto", "two-thirds-majority"],
+      "id": "bill-of-rights",
+      "term": "Bill of Rights",
+      "unit": "basics",
+      "level": 1,
+      "definition": "The first ten amendments to the Constitution, which protect rights such as free speech, a fair trial and freedom of religion.",
+      "definitionSource": "National Archives",
+      "whyItExists": "Several states agreed to ratify the Constitution only if a list of rights was added. It was adopted in 1791.",
+      "related": [
+        "first-amendment",
+        "amendment",
+        "due-process"
+      ],
       "check": {
-        "question": "Before December 2026, roughly how many presidential vetoes had Congress overridden since 1789?",
-        "options": ["About half", "About 1 in 4", "About 1 in 25"],
-        "answer": 2,
-        "explain": "112 out of 2,599, about 4%, according to the Senate's count."
-      }
-    },
-    {
-      "id": "two-thirds-majority",
-      "term": "Two-thirds majority",
-      "unit": "government",
-      "level": 2,
-      "definition": "At least two out of every three members voting. In a full House that is 290 of 435; in the Senate, 67 of 100.",
-      "definitionSource": "U.S. Senate glossary",
-      "whyItExists": "The Constitution asks for more than a simple majority for the biggest decisions: overriding a veto, approving a treaty, removing an impeached official, and proposing a constitutional amendment.",
-      "related": ["veto-override", "treaty"],
-      "check": {
-        "question": "How many senators make two-thirds when all 100 vote?",
-        "options": ["51", "60", "67"],
-        "answer": 2,
-        "explain": "67 of 100. 60 is the number needed to end a filibuster, and 51 is a simple majority."
-      }
-    },
-    {
-      "id": "pocket-veto",
-      "term": "Pocket veto",
-      "unit": "government",
-      "level": 3,
-      "definition": "When the President doesn't sign a bill and Congress has adjourned, so the bill can't be sent back. It dies without a vote.",
-      "definitionSource": "U.S. Senate glossary",
-      "whyItExists": "Normally an unsigned bill becomes law after 10 days. But if Congress has adjourned and the President can't return it, it does not become law, and Congress gets no chance to override.",
-      "related": ["veto"],
-      "check": {
-        "question": "Can Congress override a pocket veto?",
-        "options": ["Yes, with two-thirds", "No, it has no chance to vote", "Only the Senate can"],
+        "question": "How many amendments make up the Bill of Rights?",
+        "options": [
+          "Five",
+          "Ten",
+          "Twenty-seven"
+        ],
         "answer": 1,
-        "explain": "No. The bill was never returned to Congress, so there is nothing to override. Congress would have to pass it again."
-      }
-    },
-    {
-      "id": "unanimous-consent",
-      "term": "Unanimous consent",
-      "unit": "government",
-      "level": 2,
-      "definition": "A way to pass something quickly in the Senate: if no senator objects, it is approved without a recorded vote.",
-      "definitionSource": "U.S. Senate glossary",
-      "whyItExists": "The Senate's rules are slow. Unanimous consent lets it skip steps when everyone agrees. A single senator can block it by objecting.",
-      "related": ["filibuster", "bill"],
-      "check": {
-        "question": "How many senators does it take to block unanimous consent?",
-        "options": ["One", "41", "51"],
-        "answer": 0,
-        "explain": "Just one. Any senator can object, and then the normal process applies."
-      }
-    },
-    {
-      "id": "private-right-of-action",
-      "term": "Private right of action",
-      "unit": "courts",
-      "level": 4,
-      "definition": "A part of a law that lets people or groups sue to enforce it, instead of waiting for the government to act.",
-      "definitionSource": "Legal Information Institute, Cornell Law School",
-      "whyItExists": "Some laws have no way to make officials comply. Letting outsiders sue gives the law teeth. The Epstein Files Transparency Act II uses one to let victims and others sue the Justice Department.",
-      "related": ["bill"],
-      "check": {
-        "question": "What does a private right of action let people do?",
-        "options": ["Vote on the law", "Sue to enforce the law", "Skip the law"],
-        "answer": 1,
-        "explain": "It lets people go to court to make sure the law is followed."
+        "explain": "Ten. They were adopted together in 1791."
       }
     },
     {
@@ -413,77 +1073,229 @@
       "definition": "A written order from the President telling the federal government how to act. It does not need a vote in Congress.",
       "definitionSource": "Federal Register",
       "whyItExists": "The President runs the executive branch, and orders are how instructions are given. Orders are numbered and published in the Federal Register. Courts can block one, and a later President can cancel it.",
-      "related": ["bill", "federalism"],
+      "related": [
+        "bill",
+        "federalism"
+      ],
       "check": {
         "question": "Does an executive order need a vote in Congress?",
-        "options": ["Yes, both chambers", "Only the Senate", "No"],
+        "options": [
+          "Yes, both chambers",
+          "Only the Senate",
+          "No"
+        ],
         "answer": 2,
         "explain": "No. It is an instruction from the President to the federal government, though courts can block it."
       }
     },
     {
-      "id": "continuing-resolution",
-      "term": "Continuing resolution",
-      "unit": "economy",
+      "id": "first-amendment",
+      "term": "First Amendment",
+      "unit": "basics",
+      "level": 1,
+      "definition": "Protects freedom of speech, religion, the press, peaceful assembly and asking the government to fix problems.",
+      "definitionSource": "U.S. Constitution, First Amendment",
+      "whyItExists": "It limits what the government can do. It does not stop private companies or people from setting their own rules.",
+      "related": [
+        "bill-of-rights",
+        "constitution"
+      ],
+      "check": {
+        "question": "Who does the First Amendment limit?",
+        "options": [
+          "The government",
+          "Private companies",
+          "Everyone equally"
+        ],
+        "answer": 0,
+        "explain": "The government. It stops officials from punishing speech, religion or the press."
+      }
+    },
+    {
+      "id": "bill",
+      "term": "Bill",
+      "unit": "basics",
+      "level": 1,
+      "definition": "A proposed law. It becomes law when the House and Senate pass the same text and the President signs it.",
+      "definitionSource": "U.S. Constitution, Article I, Section 7",
+      "whyItExists": "Congress writes federal laws, but the President gets a say. That is why a bill goes to the President after both chambers pass it.",
+      "related": [
+        "veto",
+        "veto-override",
+        "executive-order"
+      ],
+      "check": {
+        "question": "What has to happen before a bill goes to the President?",
+        "options": [
+          "The Supreme Court approves it",
+          "The House and Senate pass the same text",
+          "Only the House passes it"
+        ],
+        "answer": 1,
+        "explain": "Both chambers have to pass exactly the same text. Then it goes to the President to sign or veto."
+      }
+    },
+    {
+      "id": "cabinet",
+      "term": "Cabinet",
+      "unit": "government",
+      "level": 1,
+      "definition": "The heads of the 15 executive departments, like the Secretary of State, plus other top officials who advise the President.",
+      "definitionSource": "The White House",
+      "whyItExists": "The President can’t run every agency personally. Cabinet secretaries lead departments and need Senate approval.",
+      "related": [
+        "executive-branch",
+        "senate-confirmation"
+      ],
+      "check": {
+        "question": "Who must approve most Cabinet secretaries?",
+        "options": [
+          "The House",
+          "The Senate",
+          "The Supreme Court"
+        ],
+        "answer": 1,
+        "explain": "The Senate confirms them by a majority vote."
+      }
+    },
+    {
+      "id": "separation-of-powers",
+      "term": "Separation of powers",
+      "unit": "basics",
       "level": 2,
-      "definition": "A temporary law that keeps the government funded at current levels until a set date, while Congress keeps negotiating.",
-      "definitionSource": "Congress.gov glossary",
-      "whyItExists": "Congress is supposed to pass yearly spending bills by October 1. When it doesn't, a continuing resolution prevents a shutdown. People often call it a CR or a stopgap.",
-      "related": ["appropriations", "government-shutdown"],
+      "definition": "Splitting the government into three branches: Congress makes laws, the President carries them out, and courts interpret them.",
+      "definitionSource": "U.S. Constitution, Articles I–III",
+      "whyItExists": "The founders feared any one person or group holding all the power, so they spread it out.",
+      "related": [
+        "checks-and-balances",
+        "executive-branch",
+        "federalism"
+      ],
       "check": {
-        "question": "What does a continuing resolution do?",
-        "options": ["Raises taxes", "Extends current funding for a while", "Ends a shutdown forever"],
+        "question": "Which branch makes federal laws?",
+        "options": [
+          "The President",
+          "Congress",
+          "The Supreme Court"
+        ],
         "answer": 1,
-        "explain": "It keeps money flowing at current levels until a deadline. The current one runs to March 19, 2027."
+        "explain": "Congress makes laws. The President carries them out and courts interpret them."
       }
     },
     {
-      "id": "appropriations",
-      "term": "Appropriations",
-      "unit": "economy",
-      "level": 3,
-      "pronunciation": "uh-proh-pree-AY-shunz",
-      "definition": "Laws that give federal agencies permission to spend money for a year.",
-      "definitionSource": "Congress.gov glossary",
-      "whyItExists": "The Constitution says no money can be spent unless Congress approves it by law. That gives Congress, not the President, the power of the purse.",
-      "related": ["continuing-resolution", "government-shutdown"],
+      "id": "commander-in-chief",
+      "term": "Commander in chief",
+      "unit": "government",
+      "level": 1,
+      "definition": "The President’s role as the head of the U.S. armed forces.",
+      "definitionSource": "U.S. Constitution, Article II, Section 2",
+      "whyItExists": "The founders wanted the military under civilian control. Congress keeps the power to declare war and fund the military.",
+      "related": [
+        "war-powers-resolution",
+        "executive-branch"
+      ],
       "check": {
-        "question": "Who decides how federal money can be spent?",
-        "options": ["The President alone", "Congress, by passing laws", "The Federal Reserve"],
+        "question": "Who has the power to declare war?",
+        "options": [
+          "The President",
+          "Congress",
+          "The Secretary of Defense"
+        ],
         "answer": 1,
-        "explain": "Congress, through appropriations laws. The President signs or vetoes them."
+        "explain": "Congress. The President commands the forces Congress has funded."
       }
     },
     {
-      "id": "government-shutdown",
-      "term": "Government shutdown",
-      "unit": "economy",
+      "id": "checks-and-balances",
+      "term": "Checks and balances",
+      "unit": "basics",
       "level": 2,
-      "definition": "When funding runs out and agencies must stop work that isn't essential. Essential staff keep working, often without pay until it ends.",
-      "definitionSource": "Office of Personnel Management",
-      "whyItExists": "Agencies can't legally spend money Congress hasn't approved. If no funding law passes by the deadline, they have to stop.",
-      "related": ["continuing-resolution", "appropriations"],
+      "definition": "The ways each branch can limit the others, like a veto, a veto override, or a court striking down a law.",
+      "definitionSource": "U.S. Constitution",
+      "whyItExists": "Separating power is not enough on its own; each branch also needs tools to push back on the others.",
+      "related": [
+        "separation-of-powers",
+        "veto",
+        "judicial-review"
+      ],
       "check": {
-        "question": "Why does the government shut down?",
-        "options": ["The President orders it", "Funding approved by Congress runs out", "The courts close it"],
-        "answer": 1,
-        "explain": "It happens when Congress hasn't passed funding in time, because agencies can't spend money without it."
+        "question": "Which is an example of checks and balances?",
+        "options": [
+          "A President vetoing a bill",
+          "A state holding an election",
+          "A company hiring staff"
+        ],
+        "answer": 0,
+        "explain": "A veto lets the President check Congress; an override lets Congress check the President."
       }
     },
     {
-      "id": "mandatory-minimum",
-      "term": "Mandatory minimum",
-      "unit": "courts",
-      "level": 3,
-      "definition": "The lowest sentence a judge is allowed to give for a crime, set by law.",
-      "definitionSource": "U.S. Sentencing Commission",
-      "whyItExists": "Lawmakers use them to make sentences more uniform and tougher for certain crimes. They limit how much a judge can adjust a sentence to the case.",
-      "related": ["federalism"],
+      "id": "state-of-the-union",
+      "term": "State of the Union",
+      "unit": "government",
+      "level": 1,
+      "definition": "A speech the President gives to Congress, usually once a year, about the country’s condition and plans.",
+      "definitionSource": "U.S. Constitution, Article II, Section 3",
+      "whyItExists": "The Constitution says the President shall give Congress information on the state of the union “from time to time.”",
+      "related": [
+        "congress"
+      ],
       "check": {
-        "question": "Who sets a mandatory minimum sentence?",
-        "options": ["The judge in each case", "Lawmakers, in the law", "The jury"],
+        "question": "Who does the President speak to in the State of the Union?",
+        "options": [
+          "The Supreme Court only",
+          "Congress",
+          "State governors"
+        ],
         "answer": 1,
-        "explain": "It is written into law, and the judge can't go below it."
+        "explain": "A joint session of Congress, broadcast to the country."
+      }
+    },
+    {
+      "id": "amendment",
+      "term": "Amendment",
+      "unit": "basics",
+      "level": 2,
+      "definition": "A change to the Constitution. It needs two-thirds of both chambers of Congress and approval by three-quarters of the states.",
+      "definitionSource": "U.S. Constitution, Article V",
+      "whyItExists": "The founders made the Constitution changeable but hard to change, so it would last. There have been 27 amendments.",
+      "related": [
+        "constitution",
+        "bill-of-rights",
+        "two-thirds-majority"
+      ],
+      "check": {
+        "question": "How many states must approve an amendment?",
+        "options": [
+          "Half",
+          "Two-thirds",
+          "Three-quarters"
+        ],
+        "answer": 2,
+        "explain": "Three-quarters of the states, which is 38 of 50."
+      }
+    },
+    {
+      "id": "speaker-of-the-house",
+      "term": "Speaker of the House",
+      "unit": "government",
+      "level": 2,
+      "definition": "The leader of the House of Representatives, elected by its members. The Speaker decides which bills come up for a vote.",
+      "definitionSource": "U.S. House of Representatives",
+      "whyItExists": "The House needs someone to run its business. The Speaker is second in line to the presidency, after the Vice President.",
+      "related": [
+        "house-of-representatives",
+        "majority-leader"
+      ],
+      "check": {
+        "question": "Who chooses the Speaker of the House?",
+        "options": [
+          "The President",
+          "Voters nationwide",
+          "Members of the House"
+        ],
+        "answer": 2,
+        "explain": "House members elect the Speaker, usually from the majority party."
       }
     },
     {
@@ -494,92 +1306,183 @@
       "definition": "The split of power between the national government and the states.",
       "definitionSource": "U.S. Constitution, Tenth Amendment",
       "whyItExists": "The Constitution gives some powers to the federal government and leaves the rest to the states. That is why most crime, school and election rules are state laws.",
-      "related": ["executive-order", "mandatory-minimum"],
+      "related": [
+        "executive-order",
+        "mandatory-minimum"
+      ],
       "check": {
         "question": "Who writes most criminal laws in the U.S.?",
-        "options": ["The President", "Congress", "The states"],
+        "options": [
+          "The President",
+          "Congress",
+          "The states"
+        ],
         "answer": 2,
         "explain": "Most criminal law is state law. Federal crimes are a smaller set defined by Congress."
       }
     },
     {
-      "id": "treaty",
-      "term": "Treaty",
-      "unit": "world",
+      "id": "majority-leader",
+      "term": "Majority leader",
+      "unit": "government",
       "level": 2,
-      "definition": "A formal agreement with other countries that becomes binding only after two-thirds of the Senate approves it.",
-      "definitionSource": "U.S. Constitution, Article II, Section 2",
-      "whyItExists": "The Constitution shares foreign policy: the President negotiates, the Senate approves. Many international deals are made as declarations or executive agreements instead, which skip the Senate vote.",
-      "related": ["two-thirds-majority", "g20"],
+      "definition": "The leader of the party with the most seats in a chamber. In the Senate, the majority leader controls which bills reach the floor.",
+      "definitionSource": "U.S. Senate glossary",
+      "whyItExists": "Each party picks leaders to organize its members and plan the schedule.",
+      "related": [
+        "senate",
+        "speaker-of-the-house",
+        "whip"
+      ],
       "check": {
-        "question": "What does a treaty need to take effect for the U.S.?",
-        "options": ["A House vote", "Two-thirds of the Senate", "A Supreme Court ruling"],
-        "answer": 1,
-        "explain": "Two-thirds of senators present must approve it."
-      }
-    },
-    {
-      "id": "g20",
-      "term": "G20",
-      "unit": "world",
-      "level": 1,
-      "definition": "The Group of Twenty: 19 countries plus the European Union and the African Union, whose leaders meet once a year on the world economy.",
-      "definitionSource": "G20",
-      "whyItExists": "It gives the largest economies one table to coordinate on trade, finance and crises. The host rotates every year; the United States hosted in 2026.",
-      "related": ["treaty"],
-      "check": {
-        "question": "Are G20 declarations binding laws?",
-        "options": ["Yes, in every member country", "No, they are political commitments", "Only for the host"],
-        "answer": 1,
-        "explain": "They are commitments. Each country decides how, or whether, to act on them."
-      }
-    },
-    {
-      "id": "visa",
-      "term": "Visa",
-      "unit": "world",
-      "level": 1,
-      "definition": "Permission from the U.S. government for a foreign citizen to travel to the U.S. and ask to enter. Immigrant visas are for moving here permanently.",
-      "definitionSource": "U.S. Department of State",
-      "whyItExists": "Congress sets the rules for who can come in. State Department consular officers apply them, case by case, at embassies abroad.",
-      "related": ["executive-order"],
-      "check": {
-        "question": "Who decides on most visa applications?",
-        "options": ["Congress", "State Department consular officers", "The Supreme Court"],
-        "answer": 1,
-        "explain": "Consular officers at U.S. embassies and consulates, following laws and instructions."
-      }
-    },
-    {
-      "id": "pardon",
-      "term": "Pardon",
-      "unit": "courts",
-      "level": 1,
-      "definition": "The President's forgiveness for a federal crime. It removes the punishment that's left.",
-      "definitionSource": "U.S. Constitution, Article II, Section 2",
-      "whyItExists": "The founders wanted a way to correct unfair sentences and show mercy. It covers federal crimes only, not state crimes or impeachment, and needs no approval from anyone.",
-      "related": ["commutation"],
-      "check": {
-        "question": "Can a President pardon a state crime?",
-        "options": ["Yes", "No, only federal crimes", "Only with Senate approval"],
-        "answer": 1,
-        "explain": "No. The pardon power covers federal crimes. Governors handle state pardons."
-      }
-    },
-    {
-      "id": "commutation",
-      "term": "Commutation",
-      "unit": "courts",
-      "level": 2,
-      "definition": "When the President shortens a federal sentence but the conviction stays on the record.",
-      "definitionSource": "U.S. Department of Justice, Office of the Pardon Attorney",
-      "whyItExists": "It is a lighter form of clemency than a pardon. It cuts the punishment without forgiving the crime.",
-      "related": ["pardon"],
-      "check": {
-        "question": "After a commutation, is the person still convicted?",
-        "options": ["Yes", "No"],
+        "question": "In the Senate, who mostly decides which bills get a vote?",
+        "options": [
+          "The majority leader",
+          "The Chief Justice",
+          "The oldest senator"
+        ],
         "answer": 0,
-        "explain": "Yes. Only the sentence changes. A pardon is what forgives the crime."
+        "explain": "The majority leader sets the Senate’s schedule."
+      }
+    },
+    {
+      "id": "rule-of-law",
+      "term": "Rule of law",
+      "unit": "basics",
+      "level": 2,
+      "definition": "The idea that everyone, including government officials, has to follow the same laws, applied fairly by independent courts.",
+      "definitionSource": "United States Courts",
+      "whyItExists": "It protects people from leaders acting on their own whims.",
+      "related": [
+        "judicial-review",
+        "due-process"
+      ],
+      "check": {
+        "question": "Under the rule of law, do officials have to follow the law?",
+        "options": [
+          "Yes, like everyone",
+          "Only judges",
+          "No"
+        ],
+        "answer": 0,
+        "explain": "Yes. Nobody is above the law, including the President."
+      }
+    },
+    {
+      "id": "committee",
+      "term": "Committee",
+      "unit": "government",
+      "level": 2,
+      "definition": "A small group of members of Congress that studies bills on one topic, holds hearings, and decides which bills move forward.",
+      "definitionSource": "Congress.gov glossary",
+      "whyItExists": "Thousands of bills are introduced each Congress. Committees split the work and most bills never leave one.",
+      "related": [
+        "bill",
+        "congress"
+      ],
+      "check": {
+        "question": "Where do most bills go first after they are introduced?",
+        "options": [
+          "To a committee",
+          "To the President",
+          "To the Supreme Court"
+        ],
+        "answer": 0,
+        "explain": "To a committee, which can change them, pass them on or let them die."
+      }
+    },
+    {
+      "id": "two-thirds-majority",
+      "term": "Two-thirds majority",
+      "unit": "government",
+      "level": 2,
+      "definition": "At least two out of every three members voting. In a full House that is 290 of 435; in the Senate, 67 of 100.",
+      "definitionSource": "U.S. Senate glossary",
+      "whyItExists": "The Constitution asks for more than a simple majority for the biggest decisions: overriding a veto, approving a treaty, removing an impeached official, and proposing a constitutional amendment.",
+      "related": [
+        "veto-override",
+        "treaty"
+      ],
+      "check": {
+        "question": "How many senators make two-thirds when all 100 vote?",
+        "options": [
+          "51",
+          "60",
+          "67"
+        ],
+        "answer": 2,
+        "explain": "67 of 100. 60 is the number needed to end a filibuster, and 51 is a simple majority."
+      }
+    },
+    {
+      "id": "veto-override",
+      "term": "Veto override",
+      "unit": "government",
+      "level": 2,
+      "definition": "When Congress makes a vetoed bill law anyway, with a two-thirds vote in both the House and the Senate.",
+      "definitionSource": "U.S. Constitution, Article I, Section 7",
+      "whyItExists": "It stops the President from having the final word on every law. It is hard on purpose: since 1789, about 4% of vetoes have been overridden.",
+      "related": [
+        "veto",
+        "two-thirds-majority"
+      ],
+      "check": {
+        "question": "Before December 2026, roughly how many presidential vetoes had Congress overridden since 1789?",
+        "options": [
+          "About half",
+          "About 1 in 4",
+          "About 1 in 25"
+        ],
+        "answer": 2,
+        "explain": "112 out of 2,599, about 4%, according to the Senate's count."
+      }
+    },
+    {
+      "id": "senate-confirmation",
+      "term": "Senate confirmation",
+      "unit": "government",
+      "level": 2,
+      "definition": "The Senate’s vote to approve someone the President nominates, such as a Cabinet secretary, ambassador or federal judge.",
+      "definitionSource": "U.S. Constitution, Article II, Section 2",
+      "whyItExists": "The Constitution calls it “advice and consent”: the President picks, the Senate checks the pick.",
+      "related": [
+        "cabinet",
+        "senate",
+        "supreme-court"
+      ],
+      "check": {
+        "question": "How many senators are needed to confirm a nominee?",
+        "options": [
+          "A simple majority",
+          "Two-thirds",
+          "60"
+        ],
+        "answer": 0,
+        "explain": "A simple majority of senators voting."
+      }
+    },
+    {
+      "id": "impeachment",
+      "term": "Impeachment",
+      "unit": "government",
+      "level": 2,
+      "definition": "When the House formally charges an official with wrongdoing. The Senate then holds a trial, and two-thirds must vote to remove them.",
+      "definitionSource": "U.S. Constitution, Article I and Article II, Section 4",
+      "whyItExists": "It is Congress’s way to remove a President, judge or other official for “treason, bribery, or other high crimes and misdemeanors.”",
+      "related": [
+        "two-thirds-majority",
+        "senate",
+        "house-of-representatives"
+      ],
+      "check": {
+        "question": "Does being impeached remove a President from office?",
+        "options": [
+          "Yes, right away",
+          "No, the Senate must convict",
+          "Only if the Supreme Court agrees"
+        ],
+        "answer": 1,
+        "explain": "No. Impeachment is the charge; removal needs a two-thirds vote in the Senate."
       }
     },
     {
@@ -591,10 +1494,17 @@
       "definition": "A way to delay or block a vote in the Senate by keeping the debate going.",
       "definitionSource": "U.S. Senate glossary",
       "whyItExists": "Senate rules allow long debate on most bills, which gives the minority a way to slow things down. Ending a debate is called cloture, and it takes 60 of the 100 senators.",
-      "related": ["cloture", "unanimous-consent"],
+      "related": [
+        "cloture",
+        "unanimous-consent"
+      ],
       "check": {
         "question": "How many senators does it take to end a filibuster?",
-        "options": ["51, a simple majority", "60, three-fifths of the Senate", "67, two-thirds of the Senate"],
+        "options": [
+          "51, a simple majority",
+          "60, three-fifths of the Senate",
+          "67, two-thirds of the Senate"
+        ],
         "answer": 1,
         "explain": "Ending debate takes 60 votes, a step called cloture. The bill itself can then pass with a simple majority."
       }
@@ -608,12 +1518,426 @@
       "definition": "A Senate vote to end debate on a bill so it can move to a final vote.",
       "definitionSource": "U.S. Senate glossary",
       "whyItExists": "It is the tool the Senate uses to stop a filibuster. Most cloture votes need 60 senators.",
-      "related": ["filibuster"],
+      "related": [
+        "filibuster"
+      ],
       "check": {
         "question": "What does a cloture vote do?",
-        "options": ["Passes the bill", "Ends the debate", "Sends the bill to the President"],
+        "options": [
+          "Passes the bill",
+          "Ends the debate",
+          "Sends the bill to the President"
+        ],
         "answer": 1,
         "explain": "Cloture ends the debate. The bill still needs its own final vote afterwards."
+      }
+    },
+    {
+      "id": "unanimous-consent",
+      "term": "Unanimous consent",
+      "unit": "government",
+      "level": 2,
+      "definition": "A way to pass something quickly in the Senate: if no senator objects, it is approved without a recorded vote.",
+      "definitionSource": "U.S. Senate glossary",
+      "whyItExists": "The Senate's rules are slow. Unanimous consent lets it skip steps when everyone agrees. A single senator can block it by objecting.",
+      "related": [
+        "filibuster",
+        "bill"
+      ],
+      "check": {
+        "question": "How many senators does it take to block unanimous consent?",
+        "options": [
+          "One",
+          "41",
+          "51"
+        ],
+        "answer": 0,
+        "explain": "Just one. Any senator can object, and then the normal process applies."
+      }
+    },
+    {
+      "id": "proclamation",
+      "term": "Proclamation",
+      "unit": "government",
+      "level": 2,
+      "definition": "A formal statement from the President. Some are ceremonial; others, like tariff proclamations, have legal effect.",
+      "definitionSource": "Federal Register",
+      "whyItExists": "Laws sometimes tell the President to act by proclamation, for example when adjusting imports. Proclamations are published in the Federal Register.",
+      "related": [
+        "executive-order",
+        "tariff"
+      ],
+      "check": {
+        "question": "Can a proclamation have legal effect?",
+        "options": [
+          "Never",
+          "Yes, when a law allows it",
+          "Only with a Senate vote"
+        ],
+        "answer": 1,
+        "explain": "Many are ceremonial, but some, like tariff proclamations, change rules."
+      }
+    },
+    {
+      "id": "pocket-veto",
+      "term": "Pocket veto",
+      "unit": "government",
+      "level": 3,
+      "definition": "When the President doesn't sign a bill and Congress has adjourned, so the bill can't be sent back. It dies without a vote.",
+      "definitionSource": "U.S. Senate glossary",
+      "whyItExists": "Normally an unsigned bill becomes law after 10 days. But if Congress has adjourned and the President can't return it, it does not become law, and Congress gets no chance to override.",
+      "related": [
+        "veto"
+      ],
+      "check": {
+        "question": "Can Congress override a pocket veto?",
+        "options": [
+          "Yes, with two-thirds",
+          "No, it has no chance to vote",
+          "Only the Senate can"
+        ],
+        "answer": 1,
+        "explain": "No. The bill was never returned to Congress, so there is nothing to override. Congress would have to pass it again."
+      }
+    },
+    {
+      "id": "whip",
+      "term": "Whip",
+      "unit": "government",
+      "level": 3,
+      "definition": "A party leader in Congress who counts votes and works to keep members voting with the party.",
+      "definitionSource": "U.S. Senate glossary",
+      "whyItExists": "Leaders need to know if a bill will pass before bringing it up. The name comes from British hunting slang.",
+      "related": [
+        "majority-leader"
+      ],
+      "check": {
+        "question": "What does a whip do?",
+        "options": [
+          "Counts and gathers votes",
+          "Writes court rulings",
+          "Runs elections"
+        ],
+        "answer": 0,
+        "explain": "Whips count votes and push members to support the party’s position."
+      }
+    },
+    {
+      "id": "quorum",
+      "term": "Quorum",
+      "unit": "government",
+      "level": 3,
+      "definition": "The minimum number of members who must be present for a chamber to do business. In Congress, that is a majority.",
+      "definitionSource": "U.S. Constitution, Article I, Section 5",
+      "whyItExists": "It stops a small group from passing laws when most members are away.",
+      "related": [
+        "congress",
+        "majority-vote"
+      ],
+      "check": {
+        "question": "What is a quorum in the House or Senate?",
+        "options": [
+          "A majority of members present",
+          "The Speaker alone",
+          "Two-thirds of members"
+        ],
+        "answer": 0,
+        "explain": "A majority of members must be present to do business."
+      }
+    },
+    {
+      "id": "presidential-memorandum",
+      "term": "Presidential memorandum",
+      "unit": "government",
+      "level": 3,
+      "definition": "A written instruction from the President to agencies, similar to an executive order but usually narrower and not numbered.",
+      "definitionSource": "Federal Register",
+      "whyItExists": "Presidents use memoranda for specific tasks. Like orders, they must stay within the law.",
+      "related": [
+        "executive-order",
+        "proclamation"
+      ],
+      "check": {
+        "question": "How is a memorandum different from an executive order?",
+        "options": [
+          "It needs a vote in Congress",
+          "It is usually narrower and not numbered",
+          "It is a court ruling"
+        ],
+        "answer": 1,
+        "explain": "Memoranda are often narrower and are not numbered like executive orders."
+      }
+    },
+    {
+      "id": "budget-reconciliation",
+      "term": "Budget reconciliation",
+      "unit": "government",
+      "level": 4,
+      "definition": "A special way to pass some tax and spending bills in the Senate with a simple majority, so they can’t be filibustered.",
+      "definitionSource": "Congressional Budget Act of 1974",
+      "whyItExists": "It was meant to help Congress match spending to the budget. It can only be used for budget-related changes.",
+      "related": [
+        "filibuster",
+        "majority-vote",
+        "appropriations"
+      ],
+      "check": {
+        "question": "Why do parties use budget reconciliation?",
+        "options": [
+          "To skip the filibuster on budget bills",
+          "To impeach a President",
+          "To approve treaties"
+        ],
+        "answer": 0,
+        "explain": "It lets certain budget bills pass the Senate with 51 votes instead of 60."
+      }
+    },
+    {
+      "id": "nuclear-option",
+      "term": "Nuclear option",
+      "unit": "government",
+      "level": 4,
+      "definition": "Changing a Senate rule by a simple majority vote instead of the usual larger majority, often to lower the votes needed.",
+      "definitionSource": "U.S. Senate glossary",
+      "whyItExists": "It was used in 2013 and 2017 to let nominees, including Supreme Court justices, be confirmed with a simple majority.",
+      "related": [
+        "filibuster",
+        "cloture",
+        "senate-confirmation"
+      ],
+      "check": {
+        "question": "What does the nuclear option change?",
+        "options": [
+          "The Constitution",
+          "A Senate rule, by simple majority",
+          "State election laws"
+        ],
+        "answer": 1,
+        "explain": "A Senate rule, changed by a simple majority."
+      }
+    },
+    {
+      "id": "private-right-of-action",
+      "term": "Private right of action",
+      "unit": "courts",
+      "level": 4,
+      "definition": "A part of a law that lets people or groups sue to enforce it, instead of waiting for the government to act.",
+      "definitionSource": "Legal Information Institute, Cornell Law School",
+      "whyItExists": "Some laws have no way to make officials comply. Letting outsiders sue gives the law teeth. The Epstein Files Transparency Act II uses one to let victims and others sue the Justice Department.",
+      "related": [
+        "bill"
+      ],
+      "check": {
+        "question": "What does a private right of action let people do?",
+        "options": [
+          "Vote on the law",
+          "Sue to enforce the law",
+          "Skip the law"
+        ],
+        "answer": 1,
+        "explain": "It lets people go to court to make sure the law is followed."
+      }
+    },
+    {
+      "id": "continuing-resolution",
+      "term": "Continuing resolution",
+      "unit": "economy",
+      "level": 2,
+      "definition": "A temporary law that keeps the government funded at current levels until a set date, while Congress keeps negotiating.",
+      "definitionSource": "Congress.gov glossary",
+      "whyItExists": "Congress is supposed to pass yearly spending bills by October 1. When it doesn't, a continuing resolution prevents a shutdown. People often call it a CR or a stopgap.",
+      "related": [
+        "appropriations",
+        "government-shutdown"
+      ],
+      "check": {
+        "question": "What does a continuing resolution do?",
+        "options": [
+          "Raises taxes",
+          "Extends current funding for a while",
+          "Ends a shutdown forever"
+        ],
+        "answer": 1,
+        "explain": "It keeps money flowing at current levels until a deadline. The current one runs to March 19, 2027."
+      }
+    },
+    {
+      "id": "appropriations",
+      "term": "Appropriations",
+      "unit": "economy",
+      "level": 3,
+      "pronunciation": "uh-proh-pree-AY-shunz",
+      "definition": "Laws that give federal agencies permission to spend money for a year.",
+      "definitionSource": "Congress.gov glossary",
+      "whyItExists": "The Constitution says no money can be spent unless Congress approves it by law. That gives Congress, not the President, the power of the purse.",
+      "related": [
+        "continuing-resolution",
+        "government-shutdown"
+      ],
+      "check": {
+        "question": "Who decides how federal money can be spent?",
+        "options": [
+          "The President alone",
+          "Congress, by passing laws",
+          "The Federal Reserve"
+        ],
+        "answer": 1,
+        "explain": "Congress, through appropriations laws. The President signs or vetoes them."
+      }
+    },
+    {
+      "id": "government-shutdown",
+      "term": "Government shutdown",
+      "unit": "economy",
+      "level": 2,
+      "definition": "When funding runs out and agencies must stop work that isn't essential. Essential staff keep working, often without pay until it ends.",
+      "definitionSource": "Office of Personnel Management",
+      "whyItExists": "Agencies can't legally spend money Congress hasn't approved. If no funding law passes by the deadline, they have to stop.",
+      "related": [
+        "continuing-resolution",
+        "appropriations"
+      ],
+      "check": {
+        "question": "Why does the government shut down?",
+        "options": [
+          "The President orders it",
+          "Funding approved by Congress runs out",
+          "The courts close it"
+        ],
+        "answer": 1,
+        "explain": "It happens when Congress hasn't passed funding in time, because agencies can't spend money without it."
+      }
+    },
+    {
+      "id": "mandatory-minimum",
+      "term": "Mandatory minimum",
+      "unit": "courts",
+      "level": 3,
+      "definition": "The lowest sentence a judge is allowed to give for a crime, set by law.",
+      "definitionSource": "U.S. Sentencing Commission",
+      "whyItExists": "Lawmakers use them to make sentences more uniform and tougher for certain crimes. They limit how much a judge can adjust a sentence to the case.",
+      "related": [
+        "federalism"
+      ],
+      "check": {
+        "question": "Who sets a mandatory minimum sentence?",
+        "options": [
+          "The judge in each case",
+          "Lawmakers, in the law",
+          "The jury"
+        ],
+        "answer": 1,
+        "explain": "It is written into law, and the judge can't go below it."
+      }
+    },
+    {
+      "id": "treaty",
+      "term": "Treaty",
+      "unit": "world",
+      "level": 2,
+      "definition": "A formal agreement with other countries that becomes binding only after two-thirds of the Senate approves it.",
+      "definitionSource": "U.S. Constitution, Article II, Section 2",
+      "whyItExists": "The Constitution shares foreign policy: the President negotiates, the Senate approves. Many international deals are made as declarations or executive agreements instead, which skip the Senate vote.",
+      "related": [
+        "two-thirds-majority",
+        "g20"
+      ],
+      "check": {
+        "question": "What does a treaty need to take effect for the U.S.?",
+        "options": [
+          "A House vote",
+          "Two-thirds of the Senate",
+          "A Supreme Court ruling"
+        ],
+        "answer": 1,
+        "explain": "Two-thirds of senators present must approve it."
+      }
+    },
+    {
+      "id": "g20",
+      "term": "G20",
+      "unit": "world",
+      "level": 1,
+      "definition": "The Group of Twenty: 19 countries plus the European Union and the African Union, whose leaders meet once a year on the world economy.",
+      "definitionSource": "G20",
+      "whyItExists": "It gives the largest economies one table to coordinate on trade, finance and crises. The host rotates every year; the United States hosted in 2026.",
+      "related": [
+        "treaty"
+      ],
+      "check": {
+        "question": "Are G20 declarations binding laws?",
+        "options": [
+          "Yes, in every member country",
+          "No, they are political commitments",
+          "Only for the host"
+        ],
+        "answer": 1,
+        "explain": "They are commitments. Each country decides how, or whether, to act on them."
+      }
+    },
+    {
+      "id": "visa",
+      "term": "Visa",
+      "unit": "world",
+      "level": 1,
+      "definition": "Permission from the U.S. government for a foreign citizen to travel to the U.S. and ask to enter. Immigrant visas are for moving here permanently.",
+      "definitionSource": "U.S. Department of State",
+      "whyItExists": "Congress sets the rules for who can come in. State Department consular officers apply them, case by case, at embassies abroad.",
+      "related": [
+        "executive-order"
+      ],
+      "check": {
+        "question": "Who decides on most visa applications?",
+        "options": [
+          "Congress",
+          "State Department consular officers",
+          "The Supreme Court"
+        ],
+        "answer": 1,
+        "explain": "Consular officers at U.S. embassies and consulates, following laws and instructions."
+      }
+    },
+    {
+      "id": "pardon",
+      "term": "Pardon",
+      "unit": "courts",
+      "level": 1,
+      "definition": "The President's forgiveness for a federal crime. It removes the punishment that's left.",
+      "definitionSource": "U.S. Constitution, Article II, Section 2",
+      "whyItExists": "The founders wanted a way to correct unfair sentences and show mercy. It covers federal crimes only, not state crimes or impeachment, and needs no approval from anyone.",
+      "related": [
+        "commutation"
+      ],
+      "check": {
+        "question": "Can a President pardon a state crime?",
+        "options": [
+          "Yes",
+          "No, only federal crimes",
+          "Only with Senate approval"
+        ],
+        "answer": 1,
+        "explain": "No. The pardon power covers federal crimes. Governors handle state pardons."
+      }
+    },
+    {
+      "id": "commutation",
+      "term": "Commutation",
+      "unit": "courts",
+      "level": 2,
+      "definition": "When the President shortens a federal sentence but the conviction stays on the record.",
+      "definitionSource": "U.S. Department of Justice, Office of the Pardon Attorney",
+      "whyItExists": "It is a lighter form of clemency than a pardon. It cuts the punishment without forgiving the crime.",
+      "related": [
+        "pardon"
+      ],
+      "check": {
+        "question": "After a commutation, is the person still convicted?",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "answer": 0,
+        "explain": "Yes. Only the sentence changes. A pardon is what forgives the crime."
       }
     },
     {
@@ -628,65 +1952,1236 @@
       "twoNames": {
         "lawName": "Estate tax",
         "sides": [
-          { "party": "Republicans", "name": "Death tax", "argument": "It taxes savings a second time and can force families to sell farms or businesses." },
-          { "party": "Democrats", "name": "Estate tax", "argument": "Only the largest estates pay it, and it raises money from the wealthiest families." }
+          {
+            "party": "Republicans",
+            "name": "Death tax",
+            "argument": "It taxes savings a second time and can force families to sell farms or businesses."
+          },
+          {
+            "party": "Democrats",
+            "name": "Estate tax",
+            "argument": "Only the largest estates pay it, and it raises money from the wealthiest families."
+          }
         ]
       },
       "check": {
         "question": "Who pays the federal estate tax?",
-        "options": ["Everyone who inherits money", "Only estates above a set amount", "Only businesses"],
+        "options": [
+          "Everyone who inherits money",
+          "Only estates above a set amount",
+          "Only businesses"
+        ],
         "answer": 1,
         "explain": "Only estates above a set amount pay it, so most families never do."
+      }
+    },
+    {
+      "id": "tariff",
+      "term": "Tariff",
+      "unit": "economy",
+      "level": 1,
+      "pronunciation": "TAIR-if",
+      "definition": "A tax on goods brought into the country from abroad. The company importing the goods pays it.",
+      "definitionSource": "U.S. Customs and Border Protection",
+      "whyItExists": "The Constitution gives Congress the power over tariffs, but laws such as Section 232 let the President set some tariffs for national security reasons.",
+      "related": [
+        "trade-deficit",
+        "proclamation"
+      ],
+      "check": {
+        "question": "Who pays a tariff when it is collected?",
+        "options": [
+          "The foreign government",
+          "The company importing the goods",
+          "The President"
+        ],
+        "answer": 1,
+        "explain": "The importer pays it at the border. Some of the cost can be passed on in prices."
+      }
+    },
+    {
+      "id": "trade-deficit",
+      "term": "Trade deficit",
+      "unit": "economy",
+      "level": 2,
+      "definition": "When a country buys more goods and services from another country than it sells to it.",
+      "definitionSource": "U.S. Census Bureau",
+      "whyItExists": "It is a way to measure trade between countries. It is not money one country owes another.",
+      "related": [
+        "tariff"
+      ],
+      "check": {
+        "question": "Is a trade deficit a debt one country owes another?",
+        "options": [
+          "Yes",
+          "No, it measures trade flows"
+        ],
+        "answer": 1,
+        "explain": "It compares what is bought and sold. Nobody owes the difference."
+      }
+    },
+    {
+      "id": "midterm-election",
+      "term": "Midterm election",
+      "unit": "elections",
+      "level": 1,
+      "definition": "The national election held halfway through a President’s four-year term. All House seats and about a third of the Senate are on the ballot.",
+      "definitionSource": "U.S. Constitution, Article I",
+      "whyItExists": "House members serve two-year terms and senators six-year terms, so Congress changes on a different clock than the presidency.",
+      "related": [
+        "bill"
+      ],
+      "check": {
+        "question": "Which seats are on the ballot in a midterm?",
+        "options": [
+          "Only the President",
+          "All House seats and about a third of the Senate",
+          "Only governors"
+        ],
+        "answer": 1,
+        "explain": "Every House seat and roughly a third of Senate seats."
+      }
+    },
+    {
+      "id": "electoral-college",
+      "term": "Electoral College",
+      "unit": "elections",
+      "level": 2,
+      "definition": "The system that elects the President. Each state gets electors equal to its members of Congress; 270 of 538 electoral votes wins.",
+      "definitionSource": "National Archives",
+      "whyItExists": "It was a compromise between letting Congress pick the President and a direct national vote.",
+      "related": [
+        "popular-vote",
+        "swing-state"
+      ],
+      "check": {
+        "question": "How many electoral votes does a candidate need to win?",
+        "options": [
+          "218",
+          "270",
+          "538"
+        ],
+        "answer": 1,
+        "explain": "270, a majority of the 538 electors."
+      }
+    },
+    {
+      "id": "popular-vote",
+      "term": "Popular vote",
+      "unit": "elections",
+      "level": 1,
+      "definition": "The total number of votes cast by people nationwide for each candidate.",
+      "definitionSource": "Federal Election Commission",
+      "whyItExists": "In presidential elections, the Electoral College decides the winner, so the popular vote winner can lose.",
+      "related": [
+        "electoral-college"
+      ],
+      "check": {
+        "question": "Can a candidate win the popular vote and lose the presidency?",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "answer": 0,
+        "explain": "Yes. It happened in 2000 and 2016."
+      }
+    },
+    {
+      "id": "primary-election",
+      "term": "Primary election",
+      "unit": "elections",
+      "level": 1,
+      "definition": "An election where a party’s voters choose its candidate for the general election.",
+      "definitionSource": "Federal Election Commission",
+      "whyItExists": "Parties use primaries to let voters, not just party leaders, pick nominees.",
+      "related": [
+        "general-election",
+        "incumbent"
+      ],
+      "check": {
+        "question": "What does a primary decide?",
+        "options": [
+          "Who wins the office",
+          "Which candidate represents a party",
+          "Who counts the votes"
+        ],
+        "answer": 1,
+        "explain": "It picks each party’s candidate for the general election."
+      }
+    },
+    {
+      "id": "general-election",
+      "term": "General election",
+      "unit": "elections",
+      "level": 1,
+      "definition": "The final election where voters choose between the candidates for an office, held on the first Tuesday after the first Monday in November.",
+      "definitionSource": "U.S. Code, Title 2 and Title 3",
+      "whyItExists": "The fixed date keeps federal elections on the same day nationwide.",
+      "related": [
+        "primary-election",
+        "midterm-election",
+        "electoral-college"
+      ],
+      "check": {
+        "question": "In which month are U.S. general elections held?",
+        "options": [
+          "January",
+          "November",
+          "March"
+        ],
+        "answer": 1,
+        "explain": "November, on the first Tuesday after the first Monday."
+      }
+    },
+    {
+      "id": "swing-state",
+      "term": "Swing state",
+      "unit": "elections",
+      "level": 1,
+      "definition": "A state where either major party could win, so it often decides presidential elections.",
+      "definitionSource": "Library of Congress",
+      "whyItExists": "Because most states give all their electoral votes to the winner, campaigns focus on the few states that are close.",
+      "related": [
+        "electoral-college"
+      ],
+      "check": {
+        "question": "Why do campaigns spend more time in swing states?",
+        "options": [
+          "They have more people",
+          "Either party could win them",
+          "They vote first"
+        ],
+        "answer": 1,
+        "explain": "Close states can flip, so they get most of the attention."
+      }
+    },
+    {
+      "id": "incumbent",
+      "term": "Incumbent",
+      "unit": "elections",
+      "level": 2,
+      "definition": "The person who currently holds an office and is running to keep it.",
+      "definitionSource": "Federal Election Commission",
+      "whyItExists": "Incumbents usually have name recognition and money, so they win re-election most of the time.",
+      "related": [
+        "primary-election",
+        "general-election"
+      ],
+      "check": {
+        "question": "What is an incumbent?",
+        "options": [
+          "A first-time candidate",
+          "The person already in the office",
+          "A vote counter"
+        ],
+        "answer": 1,
+        "explain": "The current officeholder."
+      }
+    },
+    {
+      "id": "gerrymandering",
+      "term": "Gerrymandering",
+      "unit": "elections",
+      "level": 3,
+      "definition": "Drawing election district lines to give one party or group an advantage.",
+      "definitionSource": "Library of Congress",
+      "whyItExists": "States redraw House districts every 10 years after the census. Whoever draws the map can shape the results.",
+      "related": [
+        "redistricting",
+        "house-of-representatives"
+      ],
+      "check": {
+        "question": "What is gerrymandering?",
+        "options": [
+          "Counting votes twice",
+          "Drawing district lines to favor one side",
+          "Moving election day"
+        ],
+        "answer": 1,
+        "explain": "Drawing lines on purpose to help one party or group."
+      }
+    },
+    {
+      "id": "redistricting",
+      "term": "Redistricting",
+      "unit": "elections",
+      "level": 2,
+      "definition": "Redrawing the boundaries of election districts, usually after each census, so districts have about the same number of people.",
+      "definitionSource": "U.S. Census Bureau",
+      "whyItExists": "Populations shift over time. Districts must be redrawn so each vote counts about the same.",
+      "related": [
+        "gerrymandering",
+        "house-of-representatives"
+      ],
+      "check": {
+        "question": "How often does redistricting usually happen?",
+        "options": [
+          "Every year",
+          "Every 10 years, after the census",
+          "Every 4 years"
+        ],
+        "answer": 1,
+        "explain": "Every 10 years, after the national census."
+      }
+    },
+    {
+      "id": "inauguration",
+      "term": "Inauguration",
+      "unit": "elections",
+      "level": 1,
+      "definition": "The ceremony where a new President takes the oath of office, held on January 20 after the election.",
+      "definitionSource": "U.S. Constitution, 20th Amendment",
+      "whyItExists": "The oath is written in the Constitution. Day 1 of a term, for Livy’s comparisons, is inauguration day.",
+      "related": [
+        "term-limit",
+        "general-election"
+      ],
+      "check": {
+        "question": "On what date does a presidential term begin?",
+        "options": [
+          "November 5",
+          "January 1",
+          "January 20"
+        ],
+        "answer": 2,
+        "explain": "Noon on January 20."
+      }
+    },
+    {
+      "id": "term-limit",
+      "term": "Term limit",
+      "unit": "elections",
+      "level": 2,
+      "definition": "A legal limit on how long someone can hold an office. A President can be elected at most twice.",
+      "definitionSource": "U.S. Constitution, 22nd Amendment",
+      "whyItExists": "It was ratified in 1951, after Franklin D. Roosevelt was elected four times.",
+      "related": [
+        "inauguration"
+      ],
+      "check": {
+        "question": "How many times can a person be elected President?",
+        "options": [
+          "Once",
+          "Twice",
+          "No limit"
+        ],
+        "answer": 1,
+        "explain": "Twice, under the 22nd Amendment."
+      }
+    },
+    {
+      "id": "supreme-court",
+      "term": "Supreme Court",
+      "unit": "courts",
+      "level": 1,
+      "definition": "The highest court in the United States. Its nine justices have the final word on what federal law and the Constitution mean.",
+      "definitionSource": "Supreme Court of the United States",
+      "whyItExists": "Justices serve for life so they can rule without worrying about elections.",
+      "related": [
+        "judicial-review",
+        "precedent",
+        "senate-confirmation"
+      ],
+      "check": {
+        "question": "How many justices sit on the Supreme Court?",
+        "options": [
+          "Seven",
+          "Nine",
+          "Twelve"
+        ],
+        "answer": 1,
+        "explain": "Nine: one Chief Justice and eight Associate Justices."
+      }
+    },
+    {
+      "id": "judicial-review",
+      "term": "Judicial review",
+      "unit": "courts",
+      "level": 2,
+      "definition": "The power of courts to strike down laws or government actions that break the Constitution.",
+      "definitionSource": "Marbury v. Madison (1803)",
+      "whyItExists": "It is not written in the Constitution; the Supreme Court claimed it in 1803 and it has been used ever since.",
+      "related": [
+        "supreme-court",
+        "checks-and-balances"
+      ],
+      "check": {
+        "question": "Which case established judicial review?",
+        "options": [
+          "Marbury v. Madison",
+          "Brown v. Board of Education",
+          "Roe v. Wade"
+        ],
+        "answer": 0,
+        "explain": "Marbury v. Madison, in 1803."
+      }
+    },
+    {
+      "id": "injunction",
+      "term": "Injunction",
+      "unit": "courts",
+      "level": 3,
+      "definition": "A court order telling someone to stop doing something, or to do something, often while a case is decided.",
+      "definitionSource": "Legal Information Institute, Cornell Law School",
+      "whyItExists": "Courts use injunctions to prevent harm that couldn’t be undone later. Executive orders are often paused this way.",
+      "related": [
+        "appeals-court",
+        "executive-order"
+      ],
+      "check": {
+        "question": "What can an injunction do to an executive order?",
+        "options": [
+          "Pause or block it",
+          "Make it law",
+          "Turn it into a treaty"
+        ],
+        "answer": 0,
+        "explain": "A court can block or pause it while the case goes on."
+      }
+    },
+    {
+      "id": "precedent",
+      "term": "Precedent",
+      "unit": "courts",
+      "level": 3,
+      "definition": "An earlier court decision that judges follow when deciding similar cases.",
+      "definitionSource": "Legal Information Institute, Cornell Law School",
+      "whyItExists": "Following past decisions makes the law predictable. The Supreme Court can overturn its own precedents.",
+      "related": [
+        "supreme-court"
+      ],
+      "check": {
+        "question": "Can the Supreme Court overturn its own precedent?",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "answer": 0,
+        "explain": "Yes, though it does so rarely."
+      }
+    },
+    {
+      "id": "appeals-court",
+      "term": "Appeals court",
+      "unit": "courts",
+      "level": 2,
+      "definition": "A court that reviews decisions made by lower courts to check whether the law was applied correctly.",
+      "definitionSource": "United States Courts",
+      "whyItExists": "There are 13 federal courts of appeals. Most federal cases end there; only a few reach the Supreme Court.",
+      "related": [
+        "supreme-court",
+        "injunction"
+      ],
+      "check": {
+        "question": "What does an appeals court review?",
+        "options": [
+          "New evidence from witnesses",
+          "Decisions by lower courts",
+          "Election results only"
+        ],
+        "answer": 1,
+        "explain": "It checks whether a lower court applied the law correctly."
+      }
+    },
+    {
+      "id": "due-process",
+      "term": "Due process",
+      "unit": "courts",
+      "level": 3,
+      "definition": "The government must follow fair procedures, like notice and a hearing, before taking someone’s life, liberty or property.",
+      "definitionSource": "U.S. Constitution, 5th and 14th Amendments",
+      "whyItExists": "It protects people from arbitrary punishment by the government.",
+      "related": [
+        "bill-of-rights",
+        "rule-of-law"
+      ],
+      "check": {
+        "question": "Which amendments protect due process?",
+        "options": [
+          "1st and 2nd",
+          "5th and 14th",
+          "22nd and 25th"
+        ],
+        "answer": 1,
+        "explain": "The 5th (federal government) and 14th (states)."
+      }
+    },
+    {
+      "id": "standing",
+      "term": "Standing",
+      "unit": "courts",
+      "level": 4,
+      "definition": "The right to bring a case to court. You must show you were actually harmed by what you are challenging.",
+      "definitionSource": "Legal Information Institute, Cornell Law School",
+      "whyItExists": "It keeps courts deciding real disputes instead of giving opinions on hypothetical ones.",
+      "related": [
+        "private-right-of-action",
+        "injunction"
+      ],
+      "check": {
+        "question": "What must you usually show to have standing?",
+        "options": [
+          "That you were harmed",
+          "That you are a lawyer",
+          "That you voted"
+        ],
+        "answer": 0,
+        "explain": "That the action harmed you in a real, specific way."
+      }
+    },
+    {
+      "id": "attorney-general",
+      "term": "Attorney General",
+      "unit": "courts",
+      "level": 2,
+      "definition": "The head of the Justice Department and the federal government’s chief lawyer, chosen by the President and confirmed by the Senate.",
+      "definitionSource": "U.S. Department of Justice",
+      "whyItExists": "The Justice Department enforces federal law and prosecutes federal crimes.",
+      "related": [
+        "solicitor-general",
+        "cabinet"
+      ],
+      "check": {
+        "question": "Which department does the Attorney General lead?",
+        "options": [
+          "Defense",
+          "Justice",
+          "State"
+        ],
+        "answer": 1,
+        "explain": "The Department of Justice."
+      }
+    },
+    {
+      "id": "solicitor-general",
+      "term": "Solicitor General",
+      "unit": "courts",
+      "level": 4,
+      "definition": "The official who argues for the U.S. government before the Supreme Court.",
+      "definitionSource": "U.S. Department of Justice",
+      "whyItExists": "The government is in many Supreme Court cases, so one office handles them all.",
+      "related": [
+        "attorney-general",
+        "supreme-court"
+      ],
+      "check": {
+        "question": "Where does the Solicitor General argue cases?",
+        "options": [
+          "The Supreme Court",
+          "State courts",
+          "Congress"
+        ],
+        "answer": 0,
+        "explain": "Before the Supreme Court."
+      }
+    },
+    {
+      "id": "federal-reserve",
+      "term": "Federal Reserve",
+      "unit": "economy",
+      "level": 2,
+      "definition": "The central bank of the United States. It sets key interest rates and oversees banks to keep prices stable and employment high.",
+      "definitionSource": "Federal Reserve Board",
+      "whyItExists": "Congress created it in 1913 after repeated bank panics. Its leaders serve long terms so they are not ruled by elections.",
+      "related": [
+        "interest-rate",
+        "inflation"
+      ],
+      "check": {
+        "question": "Who sets the Federal Reserve’s interest rate target?",
+        "options": [
+          "The President",
+          "Congress",
+          "The Fed’s own committee"
+        ],
+        "answer": 2,
+        "explain": "The Fed’s Federal Open Market Committee, not the President."
+      }
+    },
+    {
+      "id": "interest-rate",
+      "term": "Interest rate",
+      "unit": "economy",
+      "level": 1,
+      "definition": "The cost of borrowing money, shown as a percent of the amount borrowed per year.",
+      "definitionSource": "Federal Reserve Board",
+      "whyItExists": "Higher rates make loans more expensive and can slow inflation; lower rates make borrowing cheaper.",
+      "related": [
+        "federal-reserve",
+        "inflation"
+      ],
+      "check": {
+        "question": "If interest rates go up, borrowing gets…",
+        "options": [
+          "Cheaper",
+          "More expensive",
+          "Free"
+        ],
+        "answer": 1,
+        "explain": "More expensive, for car loans, mortgages and credit cards."
+      }
+    },
+    {
+      "id": "inflation",
+      "term": "Inflation",
+      "unit": "economy",
+      "level": 1,
+      "definition": "When prices across the economy rise over time, so the same money buys less.",
+      "definitionSource": "Bureau of Labor Statistics",
+      "whyItExists": "A little inflation is normal. The Federal Reserve aims for about 2% a year.",
+      "related": [
+        "cpi",
+        "federal-reserve",
+        "interest-rate"
+      ],
+      "check": {
+        "question": "What happens to your money’s buying power when inflation is high?",
+        "options": [
+          "It goes up",
+          "It goes down",
+          "It stays the same"
+        ],
+        "answer": 1,
+        "explain": "It goes down: the same dollars buy less."
+      }
+    },
+    {
+      "id": "cpi",
+      "term": "Consumer Price Index (CPI)",
+      "unit": "economy",
+      "level": 2,
+      "definition": "A monthly measure of how much the prices of everyday goods and services, like food, rent and gas, have changed.",
+      "definitionSource": "Bureau of Labor Statistics",
+      "whyItExists": "It is the most common way to measure inflation, and it is used to adjust Social Security payments.",
+      "related": [
+        "inflation",
+        "jobs-report"
+      ],
+      "check": {
+        "question": "Who publishes the CPI?",
+        "options": [
+          "The White House",
+          "The Bureau of Labor Statistics",
+          "The Federal Reserve"
+        ],
+        "answer": 1,
+        "explain": "The Bureau of Labor Statistics, every month."
+      }
+    },
+    {
+      "id": "unemployment-rate",
+      "term": "Unemployment rate",
+      "unit": "economy",
+      "level": 1,
+      "definition": "The share of people who want a job and are looking for one but don’t have one.",
+      "definitionSource": "Bureau of Labor Statistics",
+      "whyItExists": "It doesn’t count people who have stopped looking, so it is one of several measures of the job market.",
+      "related": [
+        "jobs-report",
+        "recession"
+      ],
+      "check": {
+        "question": "Does the unemployment rate count people who stopped looking for work?",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "answer": 1,
+        "explain": "No. It counts only people actively looking."
+      }
+    },
+    {
+      "id": "jobs-report",
+      "term": "Jobs report",
+      "unit": "economy",
+      "level": 2,
+      "definition": "The monthly government release with the unemployment rate and how many jobs were added or lost.",
+      "definitionSource": "Bureau of Labor Statistics",
+      "whyItExists": "Officially called the Employment Situation, it usually comes out on the first Friday of the month at 8:30 a.m. Eastern.",
+      "related": [
+        "unemployment-rate",
+        "cpi"
+      ],
+      "check": {
+        "question": "When does the jobs report usually come out?",
+        "options": [
+          "Every Monday",
+          "The first Friday of the month",
+          "Once a year"
+        ],
+        "answer": 1,
+        "explain": "Usually the first Friday of each month."
+      }
+    },
+    {
+      "id": "gdp",
+      "term": "GDP",
+      "unit": "economy",
+      "level": 2,
+      "definition": "Gross domestic product: the total value of all goods and services produced in the country in a period.",
+      "definitionSource": "Bureau of Economic Analysis",
+      "whyItExists": "It is the main measure of the size and growth of the economy, published every three months.",
+      "related": [
+        "recession"
+      ],
+      "check": {
+        "question": "What does GDP measure?",
+        "options": [
+          "Government debt",
+          "The total value of what the economy produces",
+          "Stock prices"
+        ],
+        "answer": 1,
+        "explain": "The value of everything produced in the country."
+      }
+    },
+    {
+      "id": "recession",
+      "term": "Recession",
+      "unit": "economy",
+      "level": 2,
+      "definition": "A significant, widespread drop in economic activity that lasts more than a few months.",
+      "definitionSource": "National Bureau of Economic Research",
+      "whyItExists": "In the U.S., a committee of economists at a private research group officially dates recessions.",
+      "related": [
+        "gdp",
+        "unemployment-rate"
+      ],
+      "check": {
+        "question": "Who officially dates U.S. recessions?",
+        "options": [
+          "The President",
+          "The National Bureau of Economic Research",
+          "Congress"
+        ],
+        "answer": 1,
+        "explain": "A committee at the National Bureau of Economic Research."
+      }
+    },
+    {
+      "id": "national-debt",
+      "term": "National debt",
+      "unit": "economy",
+      "level": 2,
+      "definition": "The total amount of money the federal government owes from borrowing over the years.",
+      "definitionSource": "U.S. Department of the Treasury",
+      "whyItExists": "The government borrows when it spends more than it collects. Each year’s gap adds to the debt.",
+      "related": [
+        "budget-deficit",
+        "debt-ceiling"
+      ],
+      "check": {
+        "question": "What adds to the national debt each year?",
+        "options": [
+          "A budget deficit",
+          "A trade surplus",
+          "An election"
+        ],
+        "answer": 0,
+        "explain": "Spending more than the government collects in that year."
+      }
+    },
+    {
+      "id": "budget-deficit",
+      "term": "Budget deficit",
+      "unit": "economy",
+      "level": 2,
+      "definition": "When the government spends more than it collects in taxes and other revenue in one year.",
+      "definitionSource": "Congressional Budget Office",
+      "whyItExists": "Deficits are covered by borrowing, which adds to the national debt.",
+      "related": [
+        "national-debt",
+        "appropriations"
+      ],
+      "check": {
+        "question": "Is a budget deficit the same as the national debt?",
+        "options": [
+          "Yes",
+          "No, the debt is all the deficits added up"
+        ],
+        "answer": 1,
+        "explain": "The deficit is one year’s gap; the debt is the running total."
+      }
+    },
+    {
+      "id": "debt-ceiling",
+      "term": "Debt ceiling",
+      "unit": "economy",
+      "level": 3,
+      "definition": "A limit set by Congress on how much money the federal government can borrow in total.",
+      "definitionSource": "U.S. Department of the Treasury",
+      "whyItExists": "If the limit is reached and not raised, the government can’t borrow to pay bills it already owes.",
+      "related": [
+        "national-debt",
+        "appropriations"
+      ],
+      "check": {
+        "question": "Who can raise the debt ceiling?",
+        "options": [
+          "The President alone",
+          "Congress",
+          "The Federal Reserve"
+        ],
+        "answer": 1,
+        "explain": "Congress, by passing a law."
+      }
+    },
+    {
+      "id": "nato",
+      "term": "NATO",
+      "unit": "world",
+      "level": 1,
+      "definition": "The North Atlantic Treaty Organization: a military alliance of the U.S., Canada and European countries that promise to defend each other.",
+      "definitionSource": "NATO",
+      "whyItExists": "It was founded in 1949. Article 5 says an attack on one member counts as an attack on all.",
+      "related": [
+        "treaty",
+        "united-nations"
+      ],
+      "check": {
+        "question": "What does NATO’s Article 5 say?",
+        "options": [
+          "Members trade freely",
+          "An attack on one is an attack on all",
+          "Members share a currency"
+        ],
+        "answer": 1,
+        "explain": "Members treat an attack on one as an attack on all."
+      }
+    },
+    {
+      "id": "united-nations",
+      "term": "United Nations",
+      "unit": "world",
+      "level": 1,
+      "definition": "An international organization of 193 member countries that works on peace, security and cooperation.",
+      "definitionSource": "United Nations",
+      "whyItExists": "Founded in 1945 after World War II. Five countries, including the U.S., hold permanent seats and vetoes on the Security Council.",
+      "related": [
+        "nato",
+        "sanctions"
+      ],
+      "check": {
+        "question": "How many permanent members does the UN Security Council have?",
+        "options": [
+          "Three",
+          "Five",
+          "Fifteen"
+        ],
+        "answer": 1,
+        "explain": "Five: the U.S., UK, France, Russia and China."
+      }
+    },
+    {
+      "id": "sanctions",
+      "term": "Sanctions",
+      "unit": "world",
+      "level": 2,
+      "definition": "Penalties, like blocking trade or freezing money, that a country uses to pressure another country, company or person.",
+      "definitionSource": "U.S. Department of the Treasury",
+      "whyItExists": "They are a way to apply pressure without military force. Many U.S. sanctions are set by the Treasury Department.",
+      "related": [
+        "tariff",
+        "united-nations"
+      ],
+      "check": {
+        "question": "What are sanctions?",
+        "options": [
+          "Military attacks",
+          "Economic penalties",
+          "Peace treaties"
+        ],
+        "answer": 1,
+        "explain": "Economic penalties such as blocking trade or freezing assets."
+      }
+    },
+    {
+      "id": "executive-agreement",
+      "term": "Executive agreement",
+      "unit": "world",
+      "level": 3,
+      "definition": "A deal between the President and another country that doesn’t go through the Senate’s two-thirds treaty vote.",
+      "definitionSource": "U.S. Department of State",
+      "whyItExists": "Most U.S. international agreements are made this way. A later President can often undo them more easily than a treaty.",
+      "related": [
+        "treaty",
+        "two-thirds-majority"
+      ],
+      "check": {
+        "question": "Does an executive agreement need two-thirds of the Senate?",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "answer": 1,
+        "explain": "No. That is what makes it different from a treaty."
+      }
+    },
+    {
+      "id": "ambassador",
+      "term": "Ambassador",
+      "unit": "world",
+      "level": 1,
+      "definition": "The top representative of a country to another country or an international group.",
+      "definitionSource": "U.S. Department of State",
+      "whyItExists": "Ambassadors are nominated by the President and confirmed by the Senate.",
+      "related": [
+        "senate-confirmation"
+      ],
+      "check": {
+        "question": "Who confirms U.S. ambassadors?",
+        "options": [
+          "The House",
+          "The Senate",
+          "The United Nations"
+        ],
+        "answer": 1,
+        "explain": "The Senate, after the President nominates them."
+      }
+    },
+    {
+      "id": "foreign-aid",
+      "term": "Foreign aid",
+      "unit": "world",
+      "level": 2,
+      "definition": "Money, goods or help that one country gives another, for things like health, disasters, development or defense.",
+      "definitionSource": "U.S. Department of State",
+      "whyItExists": "Congress decides how much is spent. It is usually around 1% of the federal budget.",
+      "related": [
+        "appropriations"
+      ],
+      "check": {
+        "question": "Who decides how much foreign aid the U.S. spends?",
+        "options": [
+          "Congress",
+          "The UN",
+          "Other countries"
+        ],
+        "answer": 0,
+        "explain": "Congress, through spending laws."
+      }
+    },
+    {
+      "id": "war-powers-resolution",
+      "term": "War Powers Resolution",
+      "unit": "world",
+      "level": 4,
+      "definition": "A 1973 law requiring the President to tell Congress within 48 hours of sending troops into hostilities, and to end it within 60 days without approval.",
+      "definitionSource": "War Powers Resolution of 1973",
+      "whyItExists": "Congress passed it over President Nixon’s veto after the Vietnam War, to reclaim its say over going to war.",
+      "related": [
+        "commander-in-chief",
+        "veto-override"
+      ],
+      "check": {
+        "question": "How soon must the President notify Congress after sending troops into hostilities?",
+        "options": [
+          "48 hours",
+          "30 days",
+          "1 year"
+        ],
+        "answer": 0,
+        "explain": "Within 48 hours."
       }
     }
   ],
   "stats": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-22",
     "tiles": [
       {
         "id": "eos",
         "label": "Executive orders",
         "value": "298",
         "sub": "This term: EO 14147 (Jan 20, 2025) to EO 14444 (Dec 11, 2026). 225 in 2025, 73 in 2026.",
-        "source": { "name": "Federal Register", "url": "https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump/2026", "tier": 1 }
+        "source": {
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump/2026",
+          "tier": 1
+        }
       },
       {
         "id": "vetoes",
         "label": "Vetoes",
         "value": "3",
         "sub": "This term. 1 overridden by Congress (Dec 17, 2026). 2 upheld (Jan 8, 2026).",
-        "source": { "name": "U.S. Senate", "url": "https://www.senate.gov/legislative/vetoes/TrumpDJ2.htm", "tier": 1 }
+        "source": {
+          "name": "U.S. Senate",
+          "url": "https://www.senate.gov/legislative/vetoes/TrumpDJ2.htm",
+          "tier": 1
+        }
       }
     ],
     "comparisons": [
       {
-        "id": "vetoes-by-president",
-        "title": "Vetoes by president",
+        "id": "eos-same-day",
+        "title": "Executive orders",
+        "unit": "orders",
+        "highlight": "trump-2",
+        "status": "ready",
+        "rows": [
+          {
+            "id": "trump-2",
+            "name": "Trump (2nd)",
+            "years": "Day 702",
+            "value": 298
+          },
+          {
+            "id": "biden",
+            "name": "Biden",
+            "years": "Day 702",
+            "value": 105
+          },
+          {
+            "id": "trump-1",
+            "name": "Trump (1st)",
+            "years": "Day 702",
+            "value": 91
+          },
+          {
+            "id": "obama",
+            "name": "Obama",
+            "years": "Day 702",
+            "value": 73
+          }
+        ],
+        "pace": [
+          {
+            "id": "trump-2",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                346,
+                225
+              ],
+              [
+                702,
+                298
+              ]
+            ]
+          },
+          {
+            "id": "biden",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                346,
+                77
+              ],
+              [
+                702,
+                105
+              ]
+            ]
+          },
+          {
+            "id": "trump-1",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                346,
+                55
+              ],
+              [
+                702,
+                91
+              ]
+            ]
+          },
+          {
+            "id": "obama",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                346,
+                39
+              ],
+              [
+                702,
+                73
+              ]
+            ]
+          }
+        ],
+        "note": "Counted by order number and signing date, through day 702 of each term (Dec 22 of the second year). Day 346 is December 31 of the first year.",
+        "source": {
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/presidential-documents/executive-orders",
+          "tier": 1
+        }
+      },
+      {
+        "id": "vetoes-same-day",
+        "title": "Vetoes",
         "unit": "vetoes",
         "highlight": "trump-2",
+        "status": "ready",
         "rows": [
-          { "id": "trump-2", "name": "Trump (2nd term)", "years": "2025–", "value": 3, "extra": "1 overridden" },
-          { "id": "biden", "name": "Biden", "years": "2021–25", "value": 13, "extra": "0 overridden" },
-          { "id": "trump-1", "name": "Trump (1st term)", "years": "2017–21", "value": 10, "extra": "1 overridden" },
-          { "id": "obama", "name": "Obama", "years": "2009–17", "value": 12, "extra": "1 overridden" },
-          { "id": "bush-43", "name": "G.W. Bush", "years": "2001–09", "value": 12, "extra": "4 overridden" },
-          { "id": "clinton", "name": "Clinton", "years": "1993–2001", "value": 37, "extra": "2 overridden" },
-          { "id": "bush-41", "name": "G.H.W. Bush", "years": "1989–93", "value": 44, "extra": "1 overridden" },
-          { "id": "reagan", "name": "Reagan", "years": "1981–89", "value": 78, "extra": "9 overridden" },
-          { "id": "carter", "name": "Carter", "years": "1977–81", "value": 31, "extra": "2 overridden" },
-          { "id": "ford", "name": "Ford", "years": "1974–77", "value": 66, "extra": "12 overridden" },
-          { "id": "nixon", "name": "Nixon", "years": "1969–74", "value": 43, "extra": "7 overridden" },
-          { "id": "johnson", "name": "L.B. Johnson", "years": "1963–69", "value": 30, "extra": "0 overridden" },
-          { "id": "kennedy", "name": "Kennedy", "years": "1961–63", "value": 21, "extra": "0 overridden" },
-          { "id": "eisenhower", "name": "Eisenhower", "years": "1953–61", "value": 181, "extra": "2 overridden" },
-          { "id": "truman", "name": "Truman", "years": "1945–53", "value": 250, "extra": "12 overridden" },
-          { "id": "fdr", "name": "F.D. Roosevelt", "years": "1933–45", "value": 635, "extra": "9 overridden" }
+          {
+            "id": "trump-2",
+            "name": "Trump (2nd)",
+            "years": "Day 702",
+            "value": 3,
+            "extra": "1 overridden"
+          },
+          {
+            "id": "biden",
+            "name": "Biden",
+            "years": "Day 702",
+            "value": 0
+          },
+          {
+            "id": "trump-1",
+            "name": "Trump (1st)",
+            "years": "Day 702",
+            "value": 0
+          },
+          {
+            "id": "obama",
+            "name": "Obama",
+            "years": "Day 702",
+            "value": 2
+          }
         ],
-        "note": "Full terms except the current one. Regular and pocket vetoes combined. Trump's second-term row includes the Dec 16, 2026 veto, which the Senate table had not added yet.",
-        "source": { "name": "U.S. Senate, Vetoes 1789 to Present", "url": "https://www.senate.gov/legislative/vetoes/vetoCounts.htm", "tier": 1 }
+        "note": "Regular and pocket vetoes, through day 702 of each term.",
+        "source": {
+          "name": "U.S. Senate",
+          "url": "https://www.senate.gov/legislative/vetoes/vetoCounts.htm",
+          "tier": 1
+        }
+      },
+      {
+        "id": "bills-same-day",
+        "title": "Bills signed",
+        "unit": "laws",
+        "highlight": "trump-2",
+        "status": "pending",
+        "rows": [
+          {
+            "id": "trump-2",
+            "name": "Trump (2nd)",
+            "years": "Day 702",
+            "value": null
+          },
+          {
+            "id": "biden",
+            "name": "Biden",
+            "years": "Day 702",
+            "value": null
+          },
+          {
+            "id": "trump-1",
+            "name": "Trump (1st)",
+            "years": "Day 702",
+            "value": null
+          },
+          {
+            "id": "obama",
+            "name": "Obama",
+            "years": "Day 702",
+            "value": null
+          }
+        ],
+        "note": "Waiting for the sourcing plan to be approved.",
+        "source": {
+          "name": "Congress.gov",
+          "url": "https://www.congress.gov/public-laws/119th-congress",
+          "tier": 1
+        }
+      },
+      {
+        "id": "trips-same-day",
+        "title": "Foreign trips",
+        "unit": "trips",
+        "highlight": "trump-2",
+        "status": "pending",
+        "rows": [
+          {
+            "id": "trump-2",
+            "name": "Trump (2nd)",
+            "years": "Day 702",
+            "value": null
+          },
+          {
+            "id": "biden",
+            "name": "Biden",
+            "years": "Day 702",
+            "value": null
+          },
+          {
+            "id": "trump-1",
+            "name": "Trump (1st)",
+            "years": "Day 702",
+            "value": null
+          },
+          {
+            "id": "obama",
+            "name": "Obama",
+            "years": "Day 702",
+            "value": null
+          }
+        ],
+        "note": "Waiting for the sourcing plan to be approved.",
+        "source": {
+          "name": "State Department, Office of the Historian",
+          "url": "https://history.state.gov/departmenthistory/travels/president",
+          "tier": 1
+        }
+      },
+      {
+        "id": "approval-same-day",
+        "title": "Approval",
+        "unit": "%",
+        "highlight": "trump-2",
+        "status": "pending",
+        "opinion": true,
+        "rows": [
+          {
+            "id": "trump-2",
+            "name": "Trump (2nd)",
+            "years": "Day 702",
+            "value": null
+          },
+          {
+            "id": "biden",
+            "name": "Biden",
+            "years": "Day 702",
+            "value": null
+          },
+          {
+            "id": "trump-1",
+            "name": "Trump (1st)",
+            "years": "Day 702",
+            "value": null
+          },
+          {
+            "id": "obama",
+            "name": "Obama",
+            "years": "Day 702",
+            "value": null
+          }
+        ],
+        "note": "Waiting for the pollster rating to be chosen.",
+        "source": {
+          "name": "Poll average",
+          "url": "https://www.allsides.com/media-bias/ratings",
+          "tier": 2
+        }
       }
     ],
-    "comingSoon": ["Approval polls", "Promises tracker", "Compare any two presidents"]
+    "comingSoon": [],
+    "day": 702
   },
   "calendar": [
     {
@@ -696,7 +3191,11 @@
       "title": "Government funding runs out",
       "kind": "deadline",
       "certainty": "deadline",
-      "source": { "name": "CRFB Appropriations Watch", "url": "https://www.crfb.org/blogs/appropriations-watch-fy-2027", "tier": 2 },
+      "source": {
+        "name": "CRFB Appropriations Watch",
+        "url": "https://www.crfb.org/blogs/appropriations-watch-fy-2027",
+        "tier": 2
+      },
       "outcome": "Congress passed a stopgap bill, signed Dec 12. Funding now runs through March 19, 2027.",
       "cardId": "2026-12-12-hr1520-funding"
     },
@@ -708,7 +3207,11 @@
       "detail": "10 days, not counting Sundays, after the bill reached the President.",
       "kind": "deadline",
       "certainty": "deadline",
-      "source": { "name": "CBS News", "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/", "tier": 2 },
+      "source": {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+        "tier": 2
+      },
       "outcome": "Vetoed minutes before midnight.",
       "cardId": "2026-12-16-hr185-veto"
     },
@@ -719,9 +3222,53 @@
       "title": "Override votes on the Epstein files veto",
       "kind": "congress",
       "certainty": "confirmed",
-      "source": { "name": "ABC News", "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561", "tier": 2 },
+      "source": {
+        "name": "ABC News",
+        "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+        "tier": 2
+      },
       "outcome": "House 415–5, Senate 98–1. Veto overridden; the bill is law.",
       "cardId": "2026-12-17-hr185-override"
+    },
+    {
+      "id": "e-2026-12-18-lee",
+      "leader": "us",
+      "date": "2026-12-18",
+      "title": "Meeting with South Korean President Lee Jae Myung",
+      "kind": "his",
+      "certainty": "confirmed",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+        "tier": 2
+      },
+      "outcome": "At Mar-a-Lago, Trump said U.S. troops could leave South Korea without a deal on trade and military costs.",
+      "cardId": "2026-12-18-south-korea-quote"
+    },
+    {
+      "id": "e-2026-12-22-s6088",
+      "leader": "us",
+      "date": "2026-12-23",
+      "title": "Chip export bill waits for his decision",
+      "detail": "The Export Controls Modernization Act (S. 6088) passed the Senate Dec 20 and the House 331–0 on Dec 21. Asked on Dec 22 if he would sign it, Trump said: “We’ll see, I’m looking at it now.”",
+      "kind": "congress",
+      "certainty": "expected",
+      "source": {
+        "name": "ABC News",
+        "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+        "tier": 2
+      },
+      "explain": {
+        "decided": "Whether the President signs a bill that tightens export controls on advanced chips and chipmaking tools sold to China.",
+        "ifYes": "It becomes law.",
+        "ifNo": "If he vetoes it, Congress can override with two-thirds of both chambers. If he does nothing for 10 days (Sundays excepted) while Congress is in session, it becomes law without his signature.",
+        "presidentCan": "Sign it, veto it, or let the 10-day clock run once the bill is formally presented.",
+        "terms": [
+          "bill",
+          "veto",
+          "pocket-veto"
+        ]
+      }
     },
     {
       "id": "e-2026-12-24-closed",
@@ -729,11 +3276,22 @@
       "date": "2026-12-24",
       "title": "Federal agencies closed for Christmas Eve",
       "detail": "Ordered by Executive Order 14444.",
-      "kind": "white-house",
+      "kind": "his",
       "certainty": "confirmed",
-      "source": { "name": "Federal Register", "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on", "tier": 1 },
+      "source": {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on",
+        "tier": 1
+      },
       "cardId": "2026-12-11-eo-14444",
-      "alert": true
+      "alert": true,
+      "explain": {
+        "decided": "Federal agencies close for the day under Executive Order 14444. Some offices stay open for national security or other public needs.",
+        "presidentCan": "Christmas Eve is not a federal holiday under law, so a President excuses federal workers by executive order.",
+        "terms": [
+          "executive-order"
+        ]
+      }
     },
     {
       "id": "e-2027-01-03-congress",
@@ -743,8 +3301,20 @@
       "detail": "Members elected in November 2026 take office. The Constitution sets noon on January 3 unless Congress picks another day by law.",
       "kind": "congress",
       "certainty": "expected",
-      "source": { "name": "U.S. Constitution, 20th Amendment", "url": "https://constitution.congress.gov/constitution/amendment-20/", "tier": 1 },
-      "alert": true
+      "source": {
+        "name": "U.S. Constitution, 20th Amendment",
+        "url": "https://constitution.congress.gov/constitution/amendment-20/",
+        "tier": 1
+      },
+      "alert": true,
+      "explain": {
+        "decided": "Members elected in November 2026 are sworn in. The House elects its Speaker before it can do other business.",
+        "presidentCan": "The President has no role in opening Congress. Every bill he signs from now on must pass this new Congress.",
+        "terms": [
+          "midterm-election",
+          "bill"
+        ]
+      }
     },
     {
       "id": "e-2027-01-08-jobs",
@@ -754,8 +3324,66 @@
       "detail": "Unemployment rate and jobs added, from the Bureau of Labor Statistics.",
       "kind": "economy",
       "certainty": "confirmed",
-      "source": { "name": "Bureau of Labor Statistics", "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm", "tier": 1 },
-      "alert": true
+      "source": {
+        "name": "Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+        "tier": 1
+      },
+      "alert": true,
+      "explain": {
+        "decided": "The Bureau of Labor Statistics publishes the unemployment rate and how many jobs were added or lost.",
+        "presidentCan": "Nothing. The numbers are produced by career statisticians at the Bureau of Labor Statistics.",
+        "terms": []
+      }
+    },
+    {
+      "id": "e-2027-01-10-truce",
+      "leader": "us",
+      "date": "2027-01-10",
+      "title": "U.S.–China trade truce expires",
+      "detail": "Trump said on Dec 10 it will be extended. No extension has been announced.",
+      "kind": "deadline",
+      "certainty": "deadline",
+      "source": {
+        "name": "Associated Press (via The Washington Times)",
+        "url": "https://www.washingtontimes.com/news/2026/dec/10/donald-trump-says-us-china-extend-trade-truce-set-expire-jan-10/",
+        "tier": 2
+      },
+      "cardId": "2026-12-10-china-truce-promise",
+      "alert": true,
+      "explain": {
+        "decided": "Whether the truce in place since June 2025 is extended. Under it, both countries agreed to scale back tariffs and avoid new trade restrictions.",
+        "ifYes": "The current commitments continue.",
+        "ifNo": "The commitments end, and either country could change its tariffs or restrictions.",
+        "presidentCan": "Set many tariffs himself under existing trade laws, without a vote in Congress.",
+        "terms": [
+          "tariff"
+        ]
+      }
+    },
+    {
+      "id": "e-2027-01-11-anthracite",
+      "leader": "us",
+      "date": "2027-01-11T00:01:00-05:00",
+      "title": "100% tariff on anthracite coal takes effect",
+      "detail": "Set by the proclamation signed Dec 21. 15% total for the EU, Japan, South Korea, Taiwan, Switzerland and Liechtenstein; 10% for the UK.",
+      "kind": "deadline",
+      "certainty": "confirmed",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+        "tier": 1
+      },
+      "cardId": "2026-12-21-anthracite-tariff",
+      "alert": true,
+      "explain": {
+        "decided": "Anthracite coal entering the U.S. from this moment pays the new duty.",
+        "presidentCan": "Change or end the tariff by a new proclamation. If no trade agreements are reached within 180 days, he may take further action.",
+        "terms": [
+          "tariff",
+          "proclamation"
+        ]
+      }
     },
     {
       "id": "e-2027-01-13-cpi",
@@ -765,8 +3393,17 @@
       "detail": "Consumer Price Index, from the Bureau of Labor Statistics.",
       "kind": "economy",
       "certainty": "confirmed",
-      "source": { "name": "Bureau of Labor Statistics", "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm", "tier": 1 },
-      "alert": true
+      "source": {
+        "name": "Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+        "tier": 1
+      },
+      "alert": true,
+      "explain": {
+        "decided": "The Bureau of Labor Statistics publishes how much consumer prices changed over the past year.",
+        "presidentCan": "Nothing. The index is produced by career statisticians at the Bureau of Labor Statistics.",
+        "terms": []
+      }
     },
     {
       "id": "e-2027-01-24-crime-model-laws",
@@ -776,8 +3413,20 @@
       "detail": "45 days after Executive Order 14443 was signed on Dec 10.",
       "kind": "deadline",
       "certainty": "deadline",
-      "source": { "name": "Federal Register", "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime", "tier": 1 },
-      "cardId": "2026-12-10-eo-14443"
+      "source": {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime",
+        "tier": 1
+      },
+      "cardId": "2026-12-10-eo-14443",
+      "explain": {
+        "decided": "The Justice Department is due to publish model state laws under the National Compact to Defeat Violent Crime.",
+        "presidentCan": "States decide whether to adopt the model laws. The order offers federal grants and help to states that join.",
+        "terms": [
+          "federalism",
+          "mandatory-minimum"
+        ]
+      }
     },
     {
       "id": "e-2027-02-05-jobs",
@@ -786,8 +3435,17 @@
       "title": "Jobs report for January",
       "kind": "economy",
       "certainty": "confirmed",
-      "source": { "name": "Bureau of Labor Statistics", "url": "https://www.bls.gov/schedule/news_release/empsit.htm?id=4127", "tier": 1 },
-      "alert": true
+      "source": {
+        "name": "Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm?id=4127",
+        "tier": 1
+      },
+      "alert": true,
+      "explain": {
+        "decided": "The Bureau of Labor Statistics publishes the unemployment rate and how many jobs were added or lost.",
+        "presidentCan": "Nothing. The numbers are produced by career statisticians at the Bureau of Labor Statistics.",
+        "terms": []
+      }
     },
     {
       "id": "e-2027-02-11-cpi",
@@ -796,8 +3454,17 @@
       "title": "Inflation report (CPI) for January",
       "kind": "economy",
       "certainty": "confirmed",
-      "source": { "name": "Bureau of Labor Statistics", "url": "https://www.bls.gov/schedule/news_release/cpi.htm", "tier": 1 },
-      "alert": true
+      "source": {
+        "name": "Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+        "tier": 1
+      },
+      "alert": true,
+      "explain": {
+        "decided": "The Bureau of Labor Statistics publishes how much consumer prices changed over the past year.",
+        "presidentCan": "Nothing. The index is produced by career statisticians at the Bureau of Labor Statistics.",
+        "terms": []
+      }
     },
     {
       "id": "e-2027-03-19-funding",
@@ -807,9 +3474,168 @@
       "detail": "Set by the stopgap bill signed Dec 12. Congress must pass new funding or another stopgap to avoid a shutdown.",
       "kind": "deadline",
       "certainty": "deadline",
-      "source": { "name": "CRA Government Affairs", "url": "https://cra.org/govaffairs/blog/2026/12/fy2027-dec-update/", "tier": 2 },
+      "source": {
+        "name": "CRA Government Affairs",
+        "url": "https://cra.org/govaffairs/blog/2026/12/fy2027-dec-update/",
+        "tier": 2
+      },
       "cardId": "2026-12-12-hr1520-funding",
-      "alert": true
+      "alert": true,
+      "explain": {
+        "decided": "Whether Congress passes new funding or another stopgap before current funding runs out.",
+        "ifYes": "Agencies keep operating; the bill goes to the President to sign or veto.",
+        "ifNo": "Funding lapses and parts of the government shut down until a funding law passes.",
+        "presidentCan": "Sign or veto any funding bill Congress sends. A veto can be overridden by two-thirds of both chambers.",
+        "terms": [
+          "continuing-resolution",
+          "government-shutdown",
+          "appropriations"
+        ]
+      }
     }
-  ]
+  ],
+  "profile": {
+    "leader": "us",
+    "ordinal": "47th",
+    "party": "Republican Party",
+    "termStart": "2025-01-20",
+    "termEnd": "2029-01-20",
+    "portrait": {
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+      "credit": "Official portrait, The White House",
+      "alt": "Official portrait of President Donald J. Trump"
+    },
+    "about": {
+      "born": "June 14, 1946",
+      "birthplace": "Queens, New York",
+      "education": "Wharton School",
+      "educationNote": "B.S. Economics, 1968",
+      "vp": "JD Vance",
+      "vpSince": "Since Jan 20, 2025",
+      "path": [
+        {
+          "year": "1971",
+          "text": "Takes over the family real estate business"
+        },
+        {
+          "year": "2004",
+          "text": "Begins hosting the TV show The Apprentice"
+        },
+        {
+          "year": "2016",
+          "text": "Wins the presidential election; serves as 45th President, 2017–2021"
+        },
+        {
+          "year": "2020",
+          "text": "Loses the presidential election"
+        },
+        {
+          "year": "2024",
+          "text": "Wins the presidential election; sworn in as 47th President on Jan 20, 2025"
+        }
+      ],
+      "positions": [
+        {
+          "topic": "Trade",
+          "quote": "We'll extend it, yeah, and we'll do better.",
+          "event": "Remarks to reporters on the U.S.–China trade truce",
+          "date": "2026-12-10",
+          "url": "https://www.washingtontimes.com/news/2026/dec/10/donald-trump-says-us-china-extend-trade-truce-set-expire-jan-10/"
+        },
+        {
+          "topic": "Foreign policy",
+          "quote": "We can't do business with a country that's going to have deficits.",
+          "event": "Remarks with South Korean President Lee Jae Myung",
+          "date": "2026-12-18",
+          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+        },
+        {
+          "topic": "Congress",
+          "quote": "Congress cannot rewrite the Constitution.",
+          "event": "Veto message on the Epstein Files Transparency Act II",
+          "date": "2026-12-16",
+          "url": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill"
+        }
+      ]
+    },
+    "thisWeek": [
+      {
+        "label": "Executive orders",
+        "value": "+0"
+      },
+      {
+        "label": "Vetoes",
+        "value": "+1"
+      },
+      {
+        "label": "Vetoes overridden",
+        "value": "+1"
+      },
+      {
+        "label": "Tariff proclamations",
+        "value": "+1"
+      }
+    ],
+    "country": [
+      {
+        "id": "unemployment",
+        "label": "Unemployment",
+        "now": "4.0%",
+        "nowNote": "November 2026",
+        "then": "4.0%",
+        "thenNote": "January 2025",
+        "source": {
+          "name": "Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/news.release/empsit.htm",
+          "tier": 1
+        }
+      },
+      {
+        "id": "inflation",
+        "label": "Inflation, yearly",
+        "now": "3.7%",
+        "nowNote": "November 2026",
+        "then": "3.0%",
+        "thenNote": "January 2025",
+        "source": {
+          "name": "Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/opub/ted/2026/consumer-prices-up-3-7-percent-over-the-year-ended-november-2026.htm",
+          "tier": 1
+        }
+      },
+      {
+        "id": "gas",
+        "label": "Gas, per gallon",
+        "now": "$3.39",
+        "nowNote": "Week of Dec 14, 2026",
+        "then": "$3.10",
+        "thenNote": "2025 average",
+        "source": {
+          "name": "Energy Information Administration",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=66964",
+          "tier": 1
+        }
+      }
+    ],
+    "approval": {
+      "status": "pending",
+      "note": "Rule set: the five highest-rated pollsters in the Silver Bulletin ratings that published a national approval poll in the last 7 days. Numbers appear when the daily numbers job goes live."
+    },
+    "promises": [
+      {
+        "id": "p-china-truce",
+        "text": "We'll extend it, yeah, and we'll do better.",
+        "said": "2026-12-10",
+        "saidWhere": "To reporters, on the U.S.–China trade truce",
+        "source": {
+          "name": "Associated Press (via The Washington Times)",
+          "url": "https://www.washingtontimes.com/news/2026/dec/10/donald-trump-says-us-china-extend-trade-truce-set-expire-jan-10/",
+          "tier": 2
+        },
+        "status": "open",
+        "deadline": "2027-01-10",
+        "statusNote": "No extension announced yet. China has not confirmed one."
+      }
+    ]
+  }
 }

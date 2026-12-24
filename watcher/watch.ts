@@ -15,6 +15,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 import { draftWithClaude, type Draft } from './draft';
+import { coverageAndSides, extrasNote, whiteHousePhoto } from './extras';
 import type { CalendarEvent, Content, FactCard, Source } from './schema';
 import { attachText, congress, executiveOrderCount, federalRegister, linkWorks, normTitle, whiteHouse, type Item } from './sources';
 import { validateContent } from './validate';
@@ -26,11 +27,16 @@ const ROOT = process.cwd();
 const STATE_FILE = join(ROOT, 'watcher/state.json');
 const DRAFTS_DIR = join(ROOT, '..', 'livy-drafts');
 const MAX_ITEMS_PER_RUN = 6; // caps Claude spend if a source dumps many items at once
+const EXTRAS_AFTER_HOURS = 2; // give outlets time to publish before looking for coverage
+const EXTRAS_MAX_TRIES = 3; // then give up; an editor can add coverage by hand
+const hoursSince = (isoTime: string) => (Date.now() - new Date(isoTime).getTime()) / 3600000;
 
 interface State {
   seen: string[];
   titles: Record<string, string>; // normalized title -> card id
   lastRun?: string;
+  /** Cards waiting for coverage: card id -> { first: when drafted, tries }. */
+  extras?: Record<string, { first: string; tries: number }>;
 }
 
 const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' }); // YYYY-MM-DD in Washington time
@@ -65,6 +71,7 @@ function fakeDraft(item: Item): Draft {
       tag: 'action',
       kind: 'Executive order',
       who: 'President',
+      headline: 'Orders a review of an example policy.',
       what: 'Directs agencies to review an example policy within 30 days.',
       details: ['This is a dry-run card made by the watcher test, not real news.'],
       when: item.date,
@@ -73,6 +80,14 @@ function fakeDraft(item: Item): Draft {
       terms: ['executive-order'],
       related: { stat: 'eos' },
     },
+  };
+}
+
+function fakeExtras() {
+  return {
+    coverage: [{ outlet: 'Reason', lean: 'center' as const, headline: 'Example headline (dry run)', url: 'https://reason.com/example' }],
+    sides: [{ label: 'Example position', quote: 'Example quote (dry run)', speaker: 'Example Speaker', url: 'https://www.whitehouse.gov/example' }],
+    dropped: ['Coverage "Example" (https://example.com/x): example.com is not on the outlets list'],
   };
 }
 
@@ -96,7 +111,7 @@ async function gather(errors: string[]): Promise<Item[]> {
 }
 
 function renderCard(c: FactCard, events: CalendarEvent[]) {
-  const lines = [`### ${c.kind}: ${c.what}`, `*${c.who} · ${c.when}* · [${c.source.name}](${c.source.url})`];
+  const lines = [`### ${c.kind}: ${c.headline}`, c.what, `*${c.who} · ${c.when}* · [${c.source.name}](${c.source.url})`];
   for (const d of c.details ?? []) lines.push(`- ${d}`);
   if (c.whyItMatters?.length) lines.push('', '**Why it matters**', ...c.whyItMatters.map((w) => `- ${w}`));
   if (c.terms?.length) lines.push('', `**Decode:** ${c.terms.join(', ')}`);
@@ -143,7 +158,8 @@ async function main() {
     console.log(`Bootstrap: marked ${items.length} items as seen.`);
     return;
   }
-  if (fresh.length === 0 && !DRY) {
+  const extrasDue = Object.entries(state.extras ?? {}).some(([, x]) => hoursSince(x.first) >= EXTRAS_AFTER_HOURS);
+  if (fresh.length === 0 && !extrasDue && !DRY) {
     if (errors.length) console.warn(errors.join('\n'));
     return;
   }
@@ -230,10 +246,55 @@ async function main() {
       continue;
     }
     const linkOk = DRY || (await linkWorks(card.source.url));
+    if (!DRY && item.source === 'white-house') {
+      try {
+        const photo = await whiteHousePhoto(item.url);
+        if (photo) {
+          card.image = photo;
+          if (validateContent(trial).length) delete card.image;
+        }
+      } catch {
+        // no photo; the card works without one
+      }
+    }
+    state.extras = { ...(state.extras ?? {}), [card.id]: { first: new Date().toISOString(), tries: 0 } };
     Object.assign(content, trial);
     state.titles[normTitle(item.title)] = card.id;
-    notes.push(renderCard(card, events) + (newWords.length ? `\n\n**New Decode words:** ${newWords.map((w) => w.term).join(', ')}` : '') + (linkOk ? '' : '\n\n⚠️ The source link did not open from the watcher. Check it before merging.'));
+    notes.push(renderCard(card, events) + (card.image ? `\n\n${extrasNote({ ...card, coverage: undefined, sides: undefined }, [])}` : '') + (newWords.length ? `\n\n**New Decode words:** ${newWords.map((w) => w.term).join(', ')}` : '') + (linkOk ? '' : '\n\n⚠️ The source link did not open from the watcher. Check it before merging.'));
     changed = true;
+  }
+
+  // Coverage and each side: a couple of hours after drafting, while the card is still waiting in the pull request.
+  for (const [id, x] of Object.entries(state.extras ?? {})) {
+    const card = content.cards.find((c) => c.id === id);
+    if (!card || card.coverage?.length || x.tries >= EXTRAS_MAX_TRIES) {
+      delete state.extras![id];
+      continue;
+    }
+    if (hoursSince(x.first) < EXTRAS_AFTER_HOURS && !DRY) continue;
+    x.tries++;
+    try {
+      const found = DRY ? fakeExtras() : await coverageAndSides(card);
+      const trial: Content = JSON.parse(JSON.stringify(content));
+      const t = trial.cards.find((c) => c.id === id)!;
+      if (found.coverage.length) t.coverage = found.coverage;
+      if (found.sides.length) t.sides = found.sides;
+      const problems = validateContent(trial);
+      if (problems.length) {
+        attention.push(`- Coverage for **${id}** was not added: ${problems.join('; ')}`);
+        continue;
+      }
+      if (!found.coverage.length && !found.sides.length) {
+        if (x.tries >= EXTRAS_MAX_TRIES) notes.push(`- No coverage found for **${id}** after ${x.tries} tries. Add it by hand if you want it.`);
+        continue;
+      }
+      Object.assign(content, trial);
+      notes.push(`### Extras for ${id}\n\n${extrasNote(t, found.dropped)}`);
+      delete state.extras![id];
+      changed = true;
+    } catch (e) {
+      errors.push(`Extras for ${id}: ${String(e)}`);
+    }
   }
 
   if (!DRY) {
@@ -257,8 +318,8 @@ async function main() {
 function bumpVetoes(c: Content) {
   const tile = c.stats.tiles.find((t) => t.id === 'vetoes');
   if (tile) tile.value = String(Number(tile.value) + 1);
-  const row = c.stats.comparisons.find((x) => x.id === 'vetoes-by-president')?.rows.find((r) => r.id === 'trump-2');
-  if (row) row.value += 1;
+  const row = c.stats.comparisons.find((x) => x.id === 'vetoes-same-day')?.rows.find((r) => r.id === 'trump-2');
+  if (row) row.value = (row.value ?? 0) + 1;
   c.stats.asOf = today;
 }
 
@@ -300,9 +361,10 @@ function publishDrafts(dir: string, notes: string[], attention: string[], errors
 }
 
 function saveState(state: State, seen: Set<string>) {
-  const next: State = { seen: [...seen].slice(-3000), titles: state.titles, lastRun: new Date().toISOString() };
+  const next: State = { seen: [...seen].slice(-3000), titles: state.titles, extras: state.extras, lastRun: new Date().toISOString() };
   if (DRY) return;
-  const unchanged = next.seen.length === state.seen.length && next.seen.every((k, i) => k === state.seen[i]) && existsSync(STATE_FILE);
+  const strip = (x: State) => JSON.stringify({ ...x, lastRun: undefined });
+  const unchanged = existsSync(STATE_FILE) && strip(readJson<State>(STATE_FILE, { seen: [], titles: {} })) === strip(next);
   if (unchanged) return; // avoid a commit every 15 minutes when nothing is new
   writeJson(STATE_FILE, next);
   try {

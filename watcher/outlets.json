@@ -1,0 +1,134 @@
+{
+  "source": "AllSides Media Bias Ratings",
+  "url": "https://www.allsides.com/media-bias/ratings",
+  "note": "The watcher only looks for coverage on these sites, and the lean comes from this file, never from Claude. 'rating' is the AllSides rating as written there; 'lean' is how Livy groups it (Lean Left and Left count as left). Entries with checked: null still need a look on allsides.com before you rely on them.",
+  "outlets": [
+    {
+      "name": "ABC News",
+      "domains": [
+        "abcnews.go.com",
+        "abcnews.com"
+      ],
+      "rating": "Lean Left",
+      "lean": "left",
+      "checked": "2026-12-20"
+    },
+    {
+      "name": "NBC News",
+      "domains": [
+        "nbcnews.com"
+      ],
+      "rating": "Lean Left",
+      "lean": "left",
+      "checked": "2026-12-20"
+    },
+    {
+      "name": "CBS News",
+      "domains": [
+        "cbsnews.com"
+      ],
+      "rating": "Lean Left",
+      "lean": "left",
+      "checked": "2026-12-20"
+    },
+    {
+      "name": "Axios",
+      "domains": [
+        "axios.com"
+      ],
+      "rating": "Lean Left",
+      "lean": "left",
+      "checked": "2026-12-20"
+    },
+    {
+      "name": "PBS News",
+      "domains": [
+        "pbs.org"
+      ],
+      "rating": "Lean Left",
+      "lean": "left",
+      "checked": "2026-12-20"
+    },
+    {
+      "name": "MS NOW",
+      "domains": [
+        "ms.now"
+      ],
+      "rating": "Left",
+      "lean": "left",
+      "checked": "2026-12-20"
+    },
+    {
+      "name": "The Hill",
+      "domains": [
+        "thehill.com"
+      ],
+      "rating": "Lean Left",
+      "lean": "left",
+      "checked": "2026-12-20"
+    },
+    {
+      "name": "Reason",
+      "domains": [
+        "reason.com"
+      ],
+      "rating": "Center",
+      "lean": "center",
+      "checked": "2026-12-20"
+    },
+    {
+      "name": "Fox News",
+      "domains": [
+        "foxnews.com"
+      ],
+      "rating": "Right",
+      "lean": "right",
+      "checked": "2026-12-20"
+    },
+    {
+      "name": "Reuters",
+      "domains": [
+        "reuters.com"
+      ],
+      "rating": "Center",
+      "lean": "center",
+      "checked": null
+    },
+    {
+      "name": "The Wall Street Journal",
+      "domains": [
+        "wsj.com"
+      ],
+      "rating": "Center",
+      "lean": "center",
+      "checked": null
+    },
+    {
+      "name": "New York Post",
+      "domains": [
+        "nypost.com"
+      ],
+      "rating": "Lean Right",
+      "lean": "right",
+      "checked": null
+    },
+    {
+      "name": "Washington Examiner",
+      "domains": [
+        "washingtonexaminer.com"
+      ],
+      "rating": "Lean Right",
+      "lean": "right",
+      "checked": null
+    },
+    {
+      "name": "The Washington Times",
+      "domains": [
+        "washingtontimes.com"
+      ],
+      "rating": "Lean Right",
+      "lean": "right",
+      "checked": null
+    }
+  ]
+}
