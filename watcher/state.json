@@ -30,31 +30,37 @@
     "congress:119-HR-2290:2026-12-22:presented to president",
     "congress:119-HR-2388:2026-10-20:became public law no 119 128",
     "congress:119-HR-1276:2026-09-11:became public law no 119 105",
-    "congress:119-HR-3187:2026-12-22:presented to president"
+    "congress:119-HR-3187:2026-12-22:presented to president",
+    "congress:119-S-2878:2025-12-26:became public law no 119 67"
   ],
   "titles": {
     "protecting the integrity of the supplemental nutrition assistance program": "2026-12-23-snap-state-errors",
     "s 222 whole milk for healthy kids act of 2025": "2026-01-14-whole-milk-law",
     "h r 2388 lower elwha klallam tribe project lands restoration act": "2026-10-20-lower-elwha-lands-law",
-    "h r 1276 to remove restrictions from a parcel of land in paducah kentucky": "2026-09-11-paducah-land-law"
+    "h r 1276 to remove restrictions from a parcel of land in paducah kentucky": "2026-09-11-paducah-land-law",
+    "s 2878 great lakes fishery research reauthorization act": "2025-12-26-great-lakes-fishery-law"
   },
   "extras": {
     "2026-12-23-snap-state-errors": {
       "first": "2026-12-24T09:17:26.169Z",
-      "tries": 0
+      "tries": 1
     },
     "2026-01-14-whole-milk-law": {
       "first": "2026-12-24T09:17:37.295Z",
-      "tries": 0
+      "tries": 1
     },
     "2026-10-20-lower-elwha-lands-law": {
       "first": "2026-12-24T09:17:47.343Z",
-      "tries": 0
+      "tries": 1
     },
     "2026-09-11-paducah-land-law": {
       "first": "2026-12-24T09:17:55.580Z",
+      "tries": 1
+    },
+    "2025-12-26-great-lakes-fishery-law": {
+      "first": "2026-12-24T15:51:41.969Z",
       "tries": 0
     }
   },
-  "lastRun": "2026-12-24T09:17:59.047Z"
+  "lastRun": "2026-12-24T15:51:48.050Z"
 }
