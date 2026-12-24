@@ -237,9 +237,10 @@ async function main() {
     // Try the package on a copy; only keep it if the whole file still passes the rulebook checks.
     const trial: Content = JSON.parse(JSON.stringify(content));
     const card = normalizeCard({ ...draft.card, leader: 'us' });
-    const events = (draft.events ?? []).filter((e) => !trial.calendar.some((x) => x.id === e.id));
-    const newWords = (draft.words ?? []).filter((w) => !trial.words.some((x) => x.id === w.id));
-    if (events.length) card.related = { ...card.related, events: [...(card.related?.events ?? []), ...events.map((e) => e.id)] };
+    const uniq = <T extends { id: string }>(list: T[]) => list.filter((x, i) => list.findIndex((y) => y.id === x.id) === i);
+    const events = uniq(draft.events ?? []).filter((e) => !trial.calendar.some((x) => x.id === e.id));
+    const newWords = uniq(draft.words ?? []).filter((w) => !trial.words.some((x) => x.id === w.id));
+    if (events.length) card.related = { ...card.related, events: [...new Set([...(card.related?.events ?? []), ...events.map((e) => e.id)])] };
     if (trial.cards.some((c) => c.id === card.id)) card.id = `${card.id}-${item.key.slice(-4).replace(/\W/g, '')}`;
     trial.cards.unshift(card);
     trial.words.push(...newWords);

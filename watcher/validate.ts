@@ -101,8 +101,11 @@ export function validateContent(data: any): string[] {
     if (w.twoNames && w.twoNames.sides.length !== 2) errors.push(`${where}: two names needs exactly two sides`);
   }
 
+  const eventIds = new Set<string>();
   for (const e of c.calendar) {
     const where = `event ${e?.id ?? '?'}`;
+    if (eventIds.has(e.id)) errors.push(`${where}: id repeated`);
+    eventIds.add(e.id);
     if (!isStr(e.id) || !isStr(e.title) || !isDate(e.date)) errors.push(`${where}: id, title and date are required`);
     if (!KINDS.includes(e.kind)) errors.push(`${where}: unknown kind`);
     if (!CERTAINTY.includes(e.certainty)) errors.push(`${where}: unknown certainty`);
