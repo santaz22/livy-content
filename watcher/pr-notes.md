@@ -1,3 +1,29 @@
+## Dec 24, 2026, 4:05 PM ET
+
+### Memorandum: Orders a study of white-collar job offshoring.
+Directs officials to study white-collar offshoring and whether federal contracting powers can limit it.
+*President · 2026-12-24* · [White House](https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/)
+- The Council of Economic Advisers chairman has 45 days to report on the extent, causes and economic effects of white-collar offshoring.
+- Within 90 days, the domestic policy adviser must assess effects on federal procurement and presidential power to discourage or ban contractor offshoring, then recommend action.
+- The memorandum says U.S. companies run nearly 1,800 Global Capability Centers, a type of overseas office, employing an estimated 2 million people.
+
+**Why it matters**
+- A presidential memorandum is a written instruction to federal officials, and this one orders assessments and recommendations without itself banning or limiting offshoring.
+- The Federal Property and Administrative Services Act of 1949 gives the President certain powers over federal purchasing, and courts have differed over how far those powers reach.
+- The economic report is due by February 7, 2027, and the contracting assessment by March 24, 2027; any recommended executive order would be a separate step.
+
+**Decode:** offshoring, procurement, presidential-memorandum, executive-order
+
+**Calendar:** 2027-02-07 Report on white-collar job offshoring due to the President; 2027-03-24 Assessment of offshoring and federal contracting due
+
+**New Decode words:** Offshoring, Procurement
+
+
+
+<sub>Federal Register could not be read: Error: 400 for https://www.federalregister.gov/api/v1/documents.json?conditions[type][]=PRESDOCU&conditions[president]=donald-trump&order=newest&per_page=20&fields[]=document_number&fields[]=title&fields[]=presidential_document_type&fields[]=executive_order_number&fields[]=signing_date&fields[]=publication_date&fields[]=html_url&fields[]=raw_text_url · Extras for 2026-12-23-snap-state-errors: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMEL3f8xuVqUMT5gPHnS"} · Extras for 2026-01-14-whole-milk-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMEL4NZGBHMCEbKV51Ag"} · Extras for 2026-10-20-lower-elwha-lands-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMEL4vYCohHWJqQDFtfL"} · Extras for 2026-09-11-paducah-land-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMEL5TYL2SbcjzpcsrJg"} · Extras for 2025-12-26-great-lakes-fishery-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMEL62mPWC1dvA9dw2WL"}</sub>
+
+---
+
 ## Dec 24, 2026, 10:51 AM ET
 
 ### New law: Reauthorizes Great Lakes fishery research.
