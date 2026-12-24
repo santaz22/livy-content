@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T08:51:37.040Z",
+  "updatedAt": "2026-12-24T09:17:55.823Z",
   "leaders": [
     {
       "id": "fr",
@@ -44,6 +44,51 @@
     }
   ],
   "cards": [
+    {
+      "id": "2026-12-23-snap-state-errors",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Executive order",
+      "who": "President",
+      "headline": "Orders new rules for how states run SNAP food aid.",
+      "headlineTerm": {
+        "text": "SNAP",
+        "id": "snap"
+      },
+      "what": "Orders recovery of some wrongly paid SNAP food aid from states and proposes tighter checks.",
+      "details": [
+        "The Agriculture Secretary must start recovering from states the full value of benefits wrongly issued due to state negligence or fraud.",
+        "A proposed rule due in 90 days must require states to review 1% to at least 10% of SNAP households, depending on error rates.",
+        "Other rules to be proposed cover yearly exams for state eligibility workers, limits on self-reported information and immigration status checks."
+      ],
+      "when": "2026-12-23",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+        "tier": 1
+      },
+      "whyItMatters": [
+        "The federal government has paid the full cost of SNAP benefits, while states run the program and decide who qualifies under federal rules.",
+        "A proposed rule is not final: the public can comment before the agency adopts, changes or drops it.",
+        "Under a 2025 law, states with payment error rates of 6% or more must pay 5% to 15% of benefit costs, starting as early as October 2027."
+      ],
+      "terms": [
+        "executive-order",
+        "snap",
+        "proposed-rule"
+      ],
+      "related": {
+        "stat": "eos",
+        "events": [
+          "e-2027-03-23-snap-rules",
+          "e-2027-04-22-snap-corrections",
+          "e-2027-06-21-snap-verification",
+          "e-2027-03-23-snap-rules",
+          "e-2027-04-22-snap-corrections",
+          "e-2027-06-21-snap-verification"
+        ]
+      }
+    },
     {
       "id": "2026-12-21-anthracite-tariff",
       "leader": "us",
@@ -824,6 +869,104 @@
         "bill"
       ],
       "headline": "Signs a law to speed up federal permits."
+    },
+    {
+      "id": "2026-10-20-lower-elwha-lands-law",
+      "leader": "us",
+      "tag": "action",
+      "kind": "New law",
+      "who": "Congress",
+      "headline": "Lower Elwha Klallam lands bill becomes law.",
+      "headlineTerm": {
+        "text": "bill",
+        "id": "bill"
+      },
+      "what": "H.R. 2388, the Lower Elwha Klallam Tribe Project Lands Restoration Act, becomes law.",
+      "details": [
+        "The bill is H.R. 2388 in the 119th Congress.",
+        "It is listed as Public Law No. 119-128."
+      ],
+      "when": "2026-10-20",
+      "source": {
+        "name": "Congress.gov",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2388",
+        "tier": 1
+      },
+      "whyItMatters": [
+        "The Lower Elwha Klallam Tribe is a federally recognized tribe in Washington State.",
+        "A bill passed by Congress can become law with the President's signature, without it after 10 days (not counting Sundays) while Congress is in session, or through a veto override.",
+        "In the number 119-128, \"119\" refers to the 119th Congress and \"128\" to the law's place in its sequence of public laws."
+      ],
+      "terms": [
+        "bill",
+        "congress",
+        "veto",
+        "veto-override"
+      ],
+      "related": {}
+    },
+    {
+      "id": "2026-09-11-paducah-land-law",
+      "leader": "us",
+      "tag": "action",
+      "kind": "New law",
+      "who": "Congress",
+      "headline": "Lifts restrictions on a parcel of land in Paducah, Kentucky.",
+      "what": "Removes restrictions from a parcel of land in Paducah, Kentucky, as H.R. 1276 becomes law.",
+      "details": [
+        "H.R. 1276 became Public Law No. 119-105.",
+        "The bill's title says it removes restrictions from a parcel of land in Paducah, Kentucky."
+      ],
+      "when": "2026-09-11",
+      "source": {
+        "name": "Congress.gov",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1276",
+        "tier": 1
+      },
+      "whyItMatters": [
+        "A bill passed by the House and Senate usually becomes law when the President signs it.",
+        "It can also become law without a signature after 10 days, not counting Sundays, if Congress remains in session, or if Congress overrides a veto."
+      ],
+      "terms": [
+        "bill",
+        "congress",
+        "house-of-representatives",
+        "senate",
+        "veto"
+      ],
+      "related": {}
+    },
+    {
+      "id": "2026-01-14-whole-milk-law",
+      "leader": "us",
+      "tag": "action",
+      "kind": "New law",
+      "who": "Congress",
+      "headline": "Whole Milk for Healthy Kids Act becomes law.",
+      "what": "S. 222, the Whole Milk for Healthy Kids Act of 2025, becomes law.",
+      "details": [
+        "The bill is S. 222, and the \"S.\" means it started in the Senate.",
+        "It became Public Law No. 119-69, dated January 14, 2026."
+      ],
+      "when": "2026-01-14",
+      "source": {
+        "name": "Congress.gov",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/222",
+        "tier": 1
+      },
+      "whyItMatters": [
+        "A bill must pass the House and Senate in the same form before it goes to the President.",
+        "It can become law with the President's signature, by a veto override, or after 10 days (not counting Sundays) without a signature while Congress is in session.",
+        "In \"Public Law 119-69,\" 119 refers to the 119th Congress and 69 is the law's number within that Congress."
+      ],
+      "terms": [
+        "bill",
+        "senate",
+        "house-of-representatives",
+        "veto-override",
+        "congress"
+      ],
+      "related": {}
     }
   ],
   "words": [
@@ -2883,6 +3026,44 @@
         "answer": 0,
         "explain": "Within 48 hours."
       }
+    },
+    {
+      "id": "snap",
+      "term": "SNAP",
+      "definition": "The Supplemental Nutrition Assistance Program, once called food stamps, helps people with low incomes buy food using a payment card.",
+      "definitionSource": "USDA Food and Nutrition Service",
+      "whyItExists": "It was created to help households with little money afford enough food.",
+      "check": {
+        "question": "What does SNAP help people pay for?",
+        "options": [
+          "Food",
+          "Rent",
+          "College tuition"
+        ],
+        "answer": 0,
+        "explain": "SNAP benefits are loaded onto a card that is used to buy food."
+      },
+      "unit": "government",
+      "level": 1
+    },
+    {
+      "id": "proposed-rule",
+      "term": "Proposed rule",
+      "definition": "A draft of a new federal regulation that an agency publishes so the public can comment before it decides whether to make it final.",
+      "definitionSource": "Office of the Federal Register, A Guide to the Rulemaking Process",
+      "whyItExists": "It gives the public notice and a chance to respond before most federal regulations take effect.",
+      "check": {
+        "question": "What usually happens after an agency publishes a proposed rule?",
+        "options": [
+          "It takes effect that day",
+          "The public can comment on it",
+          "Voters approve it in an election"
+        ],
+        "answer": 1,
+        "explain": "Agencies collect public comments before deciding on a final rule."
+      },
+      "unit": "government",
+      "level": 2
     }
   ],
   "stats": {
@@ -3294,6 +3475,36 @@
       }
     },
     {
+      "id": "e-2027-01-02-h-r-2290-world-war-ii-women-s-memorial-l",
+      "leader": "us",
+      "date": "2027-01-02",
+      "title": "Deadline to sign or veto H.R. 2290",
+      "detail": "H.R. 2290: World War II Women's Memorial Location Act. Reached the President on 2026-12-22; 10 days, not counting Sundays.",
+      "kind": "deadline",
+      "certainty": "deadline",
+      "source": {
+        "name": "Congress.gov",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+        "tier": 1
+      },
+      "alert": true
+    },
+    {
+      "id": "e-2027-01-02-h-r-3187-to-require-the-secretary-of-agr",
+      "leader": "us",
+      "date": "2027-01-02",
+      "title": "Deadline to sign or veto H.R. 3187",
+      "detail": "H.R. 3187: To require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.. Reached the President on 2026-12-22; 10 days, not counting Sundays.",
+      "kind": "deadline",
+      "certainty": "deadline",
+      "source": {
+        "name": "Congress.gov",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/3187",
+        "tier": 1
+      },
+      "alert": true
+    },
+    {
       "id": "e-2027-01-03-congress",
       "leader": "us",
       "date": "2027-01-03",
@@ -3492,6 +3703,48 @@
           "appropriations"
         ]
       }
+    },
+    {
+      "id": "e-2027-03-23-snap-rules",
+      "leader": "us",
+      "title": "Proposed SNAP rules on state errors, staff standards and verification due",
+      "date": "2027-03-23",
+      "kind": "deadline",
+      "certainty": "deadline",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+        "tier": 1
+      },
+      "alert": false
+    },
+    {
+      "id": "e-2027-04-22-snap-corrections",
+      "leader": "us",
+      "title": "Steps due to make states correct improper SNAP payments",
+      "date": "2027-04-22",
+      "kind": "deadline",
+      "certainty": "deadline",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+        "tier": 1
+      },
+      "alert": false
+    },
+    {
+      "id": "e-2027-06-21-snap-verification",
+      "leader": "us",
+      "title": "Proposed SNAP rules on immigration and digital identity checks due",
+      "date": "2027-06-21",
+      "kind": "deadline",
+      "certainty": "deadline",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+        "tier": 1
+      },
+      "alert": false
     }
   ],
   "profile": {
