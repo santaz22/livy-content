@@ -45,28 +45,28 @@
   "extras": {
     "2026-12-23-snap-state-errors": {
       "first": "2026-12-24T09:17:26.169Z",
-      "tries": 2
+      "tries": 3
     },
     "2026-01-14-whole-milk-law": {
       "first": "2026-12-24T09:17:37.295Z",
-      "tries": 2
+      "tries": 3
     },
     "2026-10-20-lower-elwha-lands-law": {
       "first": "2026-12-24T09:17:47.343Z",
-      "tries": 2
+      "tries": 3
     },
     "2026-09-11-paducah-land-law": {
       "first": "2026-12-24T09:17:55.580Z",
-      "tries": 2
+      "tries": 3
     },
     "2025-12-26-great-lakes-fishery-law": {
       "first": "2026-12-24T15:51:41.969Z",
-      "tries": 1
+      "tries": 2
     },
     "2026-12-24-white-collar-offshoring": {
       "first": "2026-12-24T21:05:28.283Z",
       "tries": 0
     }
   },
-  "lastRun": "2026-12-24T21:05:34.854Z"
+  "lastRun": "2026-12-24T21:19:34.940Z"
 }
