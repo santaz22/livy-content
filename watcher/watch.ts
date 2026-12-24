@@ -83,6 +83,16 @@ function fakeDraft(item: Item): Draft {
   };
 }
 
+/** Claude sometimes writes a list as one sentence. Turn those into lists so the app never gets the wrong shape. */
+function normalizeCard(card: FactCard): FactCard {
+  const out: any = { ...card };
+  for (const key of ['details', 'whyItMatters', 'terms']) {
+    const v = out[key];
+    if (typeof v === 'string') out[key] = v.trim() ? [v.trim()] : undefined;
+  }
+  return out as FactCard;
+}
+
 function fakeExtras() {
   return {
     coverage: [{ outlet: 'Reason', lean: 'center' as const, headline: 'Example headline (dry run)', url: 'https://reason.com/example' }],
@@ -112,9 +122,9 @@ async function gather(errors: string[]): Promise<Item[]> {
 
 function renderCard(c: FactCard, events: CalendarEvent[]) {
   const lines = [`### ${c.kind}: ${c.headline}`, c.what, `*${c.who} · ${c.when}* · [${c.source.name}](${c.source.url})`];
-  for (const d of c.details ?? []) lines.push(`- ${d}`);
-  if (c.whyItMatters?.length) lines.push('', '**Why it matters**', ...c.whyItMatters.map((w) => `- ${w}`));
-  if (c.terms?.length) lines.push('', `**Decode:** ${c.terms.join(', ')}`);
+  for (const d of [c.details ?? []].flat()) lines.push(`- ${d}`);
+  if (c.whyItMatters?.length) lines.push('', '**Why it matters**', ...[c.whyItMatters].flat().map((w) => `- ${w}`));
+  if (c.terms?.length) lines.push('', `**Decode:** ${[c.terms].flat().join(', ')}`);
   if (events.length) lines.push('', '**Calendar:** ' + events.map((e) => `${e.date} ${e.title}`).join('; '));
   return lines.join('\n');
 }
@@ -226,7 +236,7 @@ async function main() {
 
     // Try the package on a copy; only keep it if the whole file still passes the rulebook checks.
     const trial: Content = JSON.parse(JSON.stringify(content));
-    const card = { ...draft.card, leader: 'us' };
+    const card = normalizeCard({ ...draft.card, leader: 'us' });
     const events = (draft.events ?? []).filter((e) => !trial.calendar.some((x) => x.id === e.id));
     const newWords = (draft.words ?? []).filter((w) => !trial.words.some((x) => x.id === w.id));
     if (events.length) card.related = { ...card.related, events: [...(card.related?.events ?? []), ...events.map((e) => e.id)] };

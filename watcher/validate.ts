@@ -64,18 +64,24 @@ export function validateContent(data: any): string[] {
     }
     if ((card.tag === 'checkable_claim' || card.tag === 'opinion') && !card.quote) errors.push(`${where}: quote cards need quote.speaker and quote.context`);
     if (card.tag === 'promise' && (!card.promise || !PROMISE.includes(card.promise.status))) errors.push(`${where}: promise cards need a promise status`);
-    card.coverage?.forEach((c, i) => {
+    (Array.isArray(card.coverage) ? card.coverage : []).forEach((c, i) => {
       if (!isStr(c.outlet) || !isStr(c.headline) || !isUrl(c.url) || !LEANS.includes(c.lean)) errors.push(`${where}: coverage[${i}] needs outlet, headline, url and lean`);
     });
-    card.sides?.forEach((x, i) => {
+    (Array.isArray(card.sides) ? card.sides : []).forEach((x, i) => {
       if (!isStr(x.label) || !isStr(x.quote) || !isStr(x.speaker) || !isUrl(x.url)) errors.push(`${where}: sides[${i}] needs label, quote, speaker and url`);
     });
+    for (const key of ['details', 'whyItMatters', 'terms'] as const) {
+      const v = card[key] as unknown;
+      if (v !== undefined && (!Array.isArray(v) || !v.every(isStr))) errors.push(`${where}: ${key} must be a list of text items`);
+    }
+    if (card.coverage !== undefined && !Array.isArray(card.coverage)) errors.push(`${where}: coverage must be a list`);
+    if (card.sides !== undefined && !Array.isArray(card.sides)) errors.push(`${where}: sides must be a list`);
     if (card.image && (!isUrl(card.image.url) || !isStr(card.image.credit))) errors.push(`${where}: image needs an https url and a credit`);
     if (!isDate(card.when)) errors.push(`${where}: when must be a date`);
     checkSource(card.source, where, errors);
     card.moreSources?.forEach((s, i) => checkSource(s, `${where} moreSources[${i}]`, errors));
-    for (const t of card.terms ?? []) if (!wordIds.has(t)) errors.push(`${where}: unknown Decode word "${t}"`);
-    const text = [card.tag === 'action' ? card.headline : '', card.what, ...(card.details ?? [])].join(' ');
+    for (const t of Array.isArray(card.terms) ? card.terms : []) if (!wordIds.has(t)) errors.push(`${where}: unknown Decode word "${t}"`);
+    const text = [card.tag === 'action' ? card.headline : '', card.what, ...(Array.isArray(card.details) ? card.details : [])].join(' ');
     const banned = findBannedWords(text);
     if (banned.length) errors.push(`${where}: loaded words in fact text: ${banned.join(', ')}`);
   }
