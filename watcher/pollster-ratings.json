@@ -1,23 +1,135 @@
 {
   "source": "Silver Bulletin pollster ratings",
   "url": "https://www.natesilver.net/p/pollster-ratings-silver-bulletin",
-  "checked": "2026-12-22",
-  "note": "Highest rated first. Re-check this order against the Silver Bulletin page when it updates (about once a year) and edit the list here. Only pollsters on this list can count toward the approval average. 'names' are the ways the pollster is written in news and on its own site.",
+  "checked": "2026-12-24",
+  "note": "Highest rated first. Positions 1-3 are confirmed from the January 2026 Silver Bulletin update (Washington Post, Marquette, NYT/Siena). The full table is for paid subscribers, so positions 4 and below follow the earlier ratings and still need checking by someone with access. Only pollsters on this list can count toward the approval average. 'names' are the ways the pollster is written in news and on its own site.",
   "pollsters": [
-    { "id": "nyt-siena", "name": "NYT/Siena", "names": ["New York Times/Siena", "NYT/Siena", "Siena College", "The New York Times"] },
-    { "id": "atlasintel", "name": "AtlasIntel", "names": ["AtlasIntel", "Atlas Intel"] },
-    { "id": "marquette", "name": "Marquette Law School", "names": ["Marquette Law School", "Marquette"] },
-    { "id": "washington-post", "name": "Washington Post", "names": ["Washington Post", "Washington Post-ABC-Ipsos", "ABC/Washington Post/Ipsos", "Washington Post-Ipsos"] },
-    { "id": "emerson", "name": "Emerson College", "names": ["Emerson College", "Emerson"] },
-    { "id": "yougov", "name": "YouGov", "names": ["YouGov", "Economist/YouGov", "CBS News/YouGov", "Yahoo News/YouGov"] },
-    { "id": "marist", "name": "Marist College", "names": ["Marist", "NPR/PBS News/Marist", "Marist College"] },
-    { "id": "pew", "name": "Pew Research Center", "names": ["Pew Research Center", "Pew"] },
-    { "id": "quinnipiac", "name": "Quinnipiac University", "names": ["Quinnipiac", "Quinnipiac University"] },
-    { "id": "cnn-ssrs", "name": "CNN/SSRS", "names": ["CNN/SSRS", "SSRS", "CNN"] },
-    { "id": "fox-news", "name": "Fox News", "names": ["Fox News", "Beacon Research/Shaw & Company"] },
-    { "id": "ipsos", "name": "Ipsos", "names": ["Ipsos", "Reuters/Ipsos"] },
-    { "id": "echelon", "name": "Echelon Insights", "names": ["Echelon Insights", "Echelon"] },
-    { "id": "gallup", "name": "Gallup", "names": ["Gallup"] },
-    { "id": "ap-norc", "name": "AP-NORC", "names": ["AP-NORC", "Associated Press-NORC"] }
+    {
+      "id": "washington-post",
+      "name": "Washington Post",
+      "names": [
+        "Washington Post",
+        "Washington Post-ABC-Ipsos",
+        "ABC/Washington Post/Ipsos",
+        "Washington Post-Ipsos"
+      ]
+    },
+    {
+      "id": "marquette",
+      "name": "Marquette Law School",
+      "names": [
+        "Marquette Law School",
+        "Marquette"
+      ]
+    },
+    {
+      "id": "nyt-siena",
+      "name": "NYT/Siena",
+      "names": [
+        "New York Times/Siena",
+        "NYT/Siena",
+        "Siena College",
+        "The New York Times"
+      ]
+    },
+    {
+      "id": "atlasintel",
+      "name": "AtlasIntel",
+      "names": [
+        "AtlasIntel",
+        "Atlas Intel"
+      ]
+    },
+    {
+      "id": "emerson",
+      "name": "Emerson College",
+      "names": [
+        "Emerson College",
+        "Emerson"
+      ]
+    },
+    {
+      "id": "yougov",
+      "name": "YouGov",
+      "names": [
+        "YouGov",
+        "Economist/YouGov",
+        "CBS News/YouGov",
+        "Yahoo News/YouGov"
+      ]
+    },
+    {
+      "id": "marist",
+      "name": "Marist College",
+      "names": [
+        "Marist",
+        "NPR/PBS News/Marist",
+        "Marist College"
+      ]
+    },
+    {
+      "id": "pew",
+      "name": "Pew Research Center",
+      "names": [
+        "Pew Research Center",
+        "Pew"
+      ]
+    },
+    {
+      "id": "quinnipiac",
+      "name": "Quinnipiac University",
+      "names": [
+        "Quinnipiac",
+        "Quinnipiac University"
+      ]
+    },
+    {
+      "id": "cnn-ssrs",
+      "name": "CNN/SSRS",
+      "names": [
+        "CNN/SSRS",
+        "SSRS",
+        "CNN"
+      ]
+    },
+    {
+      "id": "fox-news",
+      "name": "Fox News",
+      "names": [
+        "Fox News",
+        "Beacon Research/Shaw & Company"
+      ]
+    },
+    {
+      "id": "ipsos",
+      "name": "Ipsos",
+      "names": [
+        "Ipsos",
+        "Reuters/Ipsos"
+      ]
+    },
+    {
+      "id": "echelon",
+      "name": "Echelon Insights",
+      "names": [
+        "Echelon Insights",
+        "Echelon"
+      ]
+    },
+    {
+      "id": "gallup",
+      "name": "Gallup",
+      "names": [
+        "Gallup"
+      ]
+    },
+    {
+      "id": "ap-norc",
+      "name": "AP-NORC",
+      "names": [
+        "AP-NORC",
+        "Associated Press-NORC"
+      ]
+    }
   ]
 }

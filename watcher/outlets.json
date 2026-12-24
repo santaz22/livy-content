@@ -63,9 +63,9 @@
       "domains": [
         "thehill.com"
       ],
-      "rating": "Lean Left",
-      "lean": "left",
-      "checked": "2026-12-20"
+      "rating": "Center",
+      "lean": "center",
+      "checked": "2026-12-24"
     },
     {
       "name": "Reason",
@@ -92,7 +92,7 @@
       ],
       "rating": "Center",
       "lean": "center",
-      "checked": null
+      "checked": "2026-12-24"
     },
     {
       "name": "The Wall Street Journal",
@@ -101,16 +101,16 @@
       ],
       "rating": "Center",
       "lean": "center",
-      "checked": null
+      "checked": "2026-12-24"
     },
     {
       "name": "New York Post",
       "domains": [
         "nypost.com"
       ],
-      "rating": "Lean Right",
+      "rating": "Right",
       "lean": "right",
-      "checked": null
+      "checked": "2026-12-24"
     },
     {
       "name": "Washington Examiner",
@@ -119,7 +119,7 @@
       ],
       "rating": "Lean Right",
       "lean": "right",
-      "checked": null
+      "checked": "2026-12-24"
     },
     {
       "name": "The Washington Times",
@@ -128,7 +128,7 @@
       ],
       "rating": "Lean Right",
       "lean": "right",
-      "checked": null
+      "checked": "2026-12-24"
     }
   ]
 }
