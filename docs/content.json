@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T21:05:29.305Z",
+  "updatedAt": "2026-12-24T21:19:31.600Z",
   "leaders": [
     {
       "id": "fr",
@@ -85,6 +85,11 @@
           "e-2027-02-07-offshoring-report",
           "e-2027-03-24-offshoring-procurement"
         ]
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -127,6 +132,11 @@
           "e-2027-04-22-snap-corrections",
           "e-2027-06-21-snap-verification"
         ]
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -172,6 +182,11 @@
         "events": [
           "e-2027-01-11-anthracite"
         ]
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -347,6 +362,11 @@
       "milestone": {
         "title": "First veto override of his second term",
         "comparison": "vetoes-same-day"
+      },
+      "image": {
+        "url": "https://www.merkley.senate.gov/wp-content/uploads/2026_Press-Release-Photo_2.png",
+        "credit": "U.S. Senate",
+        "alt": "Merkley, Luján Successfully Lead Override of Trump’s Veto of Their Bipartisan Epstein Files Transparency Bill"
       }
     },
     {
@@ -458,7 +478,12 @@
           "speaker": "Sen. Tom Cotton (R-Ark.)",
           "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://womack.house.gov/images/facebook-meta.jpg",
+        "credit": "U.S. House",
+        "alt": "Womack Votes to Override Veto on Epstein Files Transparency Act"
+      }
     },
     {
       "id": "2026-12-16-veto-quote",
@@ -516,7 +541,12 @@
       "terms": [
         "treaty"
       ],
-      "headline": "Signs the Trump Route Accords with five countries."
+      "headline": "Signs the Trump Route Accords with five countries.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
+        "credit": "The White House",
+        "alt": "G20 Summit 2026"
+      }
     },
     {
       "id": "2026-12-15-doral-declaration",
@@ -546,6 +576,11 @@
       "headlineTerm": {
         "text": "G20",
         "id": "g20"
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -598,6 +633,11 @@
       "headlineTerm": {
         "text": "stopgap",
         "id": "continuing-resolution"
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -629,7 +669,12 @@
           "e-2026-12-24-closed"
         ]
       },
-      "headline": "Orders federal agencies closed on Christmas Eve."
+      "headline": "Orders federal agencies closed on Christmas Eve.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-12-10-eo-14443",
@@ -676,7 +721,12 @@
           "e-2027-01-24-crime-model-laws"
         ]
       },
-      "headline": "Launches a crime compact for states that opt in."
+      "headline": "Launches a crime compact for states that opt in.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-12-10-hr4624-boxing",
@@ -702,7 +752,12 @@
       "terms": [
         "bill"
       ],
-      "headline": "Signs the Muhammad Ali boxing law."
+      "headline": "Signs the Muhammad Ali boxing law.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-12-10-china-truce-promise",
@@ -778,6 +833,11 @@
       "headlineTerm": {
         "text": "visa",
         "id": "visa"
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -806,7 +866,12 @@
       "related": {
         "stat": "eos"
       },
-      "headline": "Sets who would act as Attorney General."
+      "headline": "Sets who would act as Attorney General.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-12-04-eo-14440",
@@ -834,7 +899,12 @@
       "related": {
         "stat": "eos"
       },
-      "headline": "Renames a California forest for John Wayne."
+      "headline": "Renames a California forest for John Wayne.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-12-03-clemency-63",
@@ -877,6 +947,11 @@
       "headlineTerm": {
         "text": "Pardons",
         "id": "pardon"
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -908,7 +983,12 @@
       "terms": [
         "bill"
       ],
-      "headline": "Signs a law to speed up federal permits."
+      "headline": "Signs a law to speed up federal permits.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261203MR-0843.jpg",
+        "credit": "The White House",
+        "alt": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again"
+      }
     },
     {
       "id": "2026-10-20-lower-elwha-lands-law",
@@ -943,7 +1023,12 @@
         "veto",
         "veto-override"
       ],
-      "related": {}
+      "related": {},
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-09-11-paducah-land-law",
@@ -974,7 +1059,12 @@
         "senate",
         "veto"
       ],
-      "related": {}
+      "related": {},
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-01-14-whole-milk-law",
@@ -1006,7 +1096,12 @@
         "veto-override",
         "congress"
       ],
-      "related": {}
+      "related": {},
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2025-12-26-great-lakes-fishery-law",
@@ -1042,6 +1137,11 @@
       ],
       "related": {
         "events": []
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     }
   ],

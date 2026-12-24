@@ -1,3 +1,51 @@
+## Dec 24, 2026, 4:19 PM ET
+
+- Photo for **2026-12-24-white-collar-offshoring**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-23-snap-state-errors**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-21-anthracite-tariff**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-17-hr185-override**: [U.S. Senate](https://www.merkley.senate.gov/wp-content/uploads/2026_Press-Release-Photo_2.png) (found by search, check it shows this event).
+
+- Photo for **2026-12-16-hr185-veto**: [U.S. House](https://womack.house.gov/images/facebook-meta.jpg).
+
+- Photo for **2026-12-15-trump-route-accords**: [The White House](https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg) (found by search, check it shows this event).
+
+- Photo for **2026-12-15-doral-declaration**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-12-hr1520-funding**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-11-eo-14444**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-10-eo-14443**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-10-hr4624-boxing**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-09-eo-14442**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-09-eo-14441**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-04-eo-14440**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-03-clemency-63**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-03-permitting-law**: [The White House](https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261203MR-0843.jpg).
+
+- Photo for **2026-10-20-lower-elwha-lands-law**: no event photo found, using the official portrait.
+
+- Photo for **2026-09-11-paducah-land-law**: no event photo found, using the official portrait.
+
+- Photo for **2026-01-14-whole-milk-law**: no event photo found, using the official portrait.
+
+- Photo for **2025-12-26-great-lakes-fishery-law**: no event photo found, using the official portrait.
+
+
+
+<sub>Federal Register could not be read: Error: 400 for https://www.federalregister.gov/api/v1/documents.json?conditions[type][]=PRESDOCU&conditions[president]=donald-trump&order=newest&per_page=20&fields[]=document_number&fields[]=title&fields[]=presidential_document_type&fields[]=executive_order_number&fields[]=signing_date&fields[]=publication_date&fields[]=html_url&fields[]=raw_text_url · Extras for 2026-12-23-snap-state-errors: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMFQA74bBCiKmzScbDnS"} · Extras for 2026-01-14-whole-milk-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMFQAkG1Cg31bfcgZYhH"} · Extras for 2026-10-20-lower-elwha-lands-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMFQBJzRTUSr6GHFV5rq"} · Extras for 2026-09-11-paducah-land-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMFQBsUg9GXXw9JV6qhe"} · Extras for 2025-12-26-great-lakes-fishery-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMFQCSTd6zJZ88UD3v3e"}</sub>
+
+---
+
 ## Dec 24, 2026, 4:05 PM ET
 
 ### Memorandum: Orders a study of white-collar job offshoring.
