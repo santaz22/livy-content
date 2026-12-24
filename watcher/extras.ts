@@ -19,22 +19,69 @@ const OFFICIAL = ['whitehouse.gov', 'house.gov', 'senate.gov', 'congress.gov'];
 const UA = { 'User-Agent': 'LivyWatcher/1.0 (+https://github.com/santaz22/livy-content)' };
 
 const decode = (s: string) => s.replace(/&amp;/g, '&').replace(/&#8217;|&rsquo;/g, '’').replace(/&#8216;|&lsquo;/g, '‘').replace(/&quot;/g, '"').replace(/&#039;|&#39;/g, "'");
-const isGenericShareCard = (url: string) => /WH47-Social-Share|social-share|share-card|default-og|og-default/i.test(url);
+const isGenericShareCard = (url: string) => /WH47-Social-Share|social-share|share-card|default-og|og-default|logo|seal|favicon|placeholder|default[-_]image/i.test(url);
 
-/** og:image from the action's White House page, if it is a real photo of this event. */
+const OFFICIAL_HOST = (host: string) => /(^|\.)(gov|mil)$/.test(host);
+const CREDITS: Record<string, string> = {
+  'whitehouse.gov': 'The White House', 'usda.gov': 'USDA', 'state.gov': 'State Department', 'defense.gov': 'Department of Defense',
+  'war.gov': 'Department of War', 'treasury.gov': 'U.S. Treasury', 'commerce.gov': 'Department of Commerce', 'energy.gov': 'Department of Energy',
+  'dhs.gov': 'Homeland Security', 'justice.gov': 'Department of Justice', 'hhs.gov': 'HHS', 'ed.gov': 'Department of Education',
+  'transportation.gov': 'Department of Transportation', 'doi.gov': 'Department of the Interior', 'epa.gov': 'EPA', 'va.gov': 'Veterans Affairs',
+  'dol.gov': 'Department of Labor', 'hud.gov': 'HUD', 'ustr.gov': 'USTR', 'house.gov': 'U.S. House', 'senate.gov': 'U.S. Senate',
+};
+const creditFor = (host: string) => CREDITS[Object.keys(CREDITS).find((d) => host === d || host.endsWith(`.${d}`)) ?? ''] ?? host;
+
+/** og:image from an official page, if it is a real photo (not a logo or generic share card). */
 export function photoFromHtml(html: string, pageUrl: string): Picture | undefined {
   const meta = (prop: string) => html.match(new RegExp(`<meta[^>]+(?:property|name)=["']${prop}["'][^>]+content=["']([^"']+)["']`, 'i'))?.[1] ?? html.match(new RegExp(`<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["']${prop}["']`, 'i'))?.[1];
   const url = meta('og:image');
-  if (!url || !url.startsWith('https://') || isGenericShareCard(url) || !hostOf(url).endsWith('whitehouse.gov') || !hostOf(pageUrl).endsWith('whitehouse.gov')) return undefined;
+  if (!url || !url.startsWith('https://') || isGenericShareCard(url) || !OFFICIAL_HOST(hostOf(url)) || !OFFICIAL_HOST(hostOf(pageUrl))) return undefined;
   const alt = decode(meta('og:image:alt') ?? '').trim();
-  return { url, credit: 'The White House', alt: alt || decode(meta('og:title') ?? 'Photo from the White House').replace(/\s*[–|-]\s*The White House$/, '') };
+  return { url, credit: creditFor(hostOf(pageUrl)), alt: alt || decode(meta('og:title') ?? 'Official photo').replace(/\s*[–|-]\s*[^–|-]+$/, '') };
 }
 
-export async function whiteHousePhoto(pageUrl: string): Promise<Picture | undefined> {
-  if (!hostOf(pageUrl).endsWith('whitehouse.gov')) return undefined;
-  const res = await fetch(pageUrl, { headers: UA });
-  if (!res.ok) return undefined;
-  return photoFromHtml(await res.text(), pageUrl);
+export async function officialPhoto(pageUrl: string): Promise<Picture | undefined> {
+  if (!OFFICIAL_HOST(hostOf(pageUrl))) return undefined;
+  try {
+    const res = await fetch(pageUrl, { headers: UA });
+    if (!res.ok) return undefined;
+    return photoFromHtml(await res.text(), pageUrl);
+  } catch {
+    return undefined;
+  }
+}
+
+const PHOTO_PROMPT = `You find official photos for a neutral civics app.
+Use web search to find up to 4 pages on official U.S. government websites (.gov or .mil) that have a photo of THIS action or the event where it was signed or announced: White House articles, fact sheets and photo galleries, or the press release of the agency in charge.
+Only pages about this specific action. Give each page URL you opened.
+Return only JSON: [{"url": "https://..."}]`;
+const PHOTO_DOMAINS = ['whitehouse.gov', ...Object.keys(CREDITS).filter((d) => d !== 'whitehouse.gov')];
+
+/**
+ * A photo for an action card, best first:
+ *   1. the photo on the action's own official page (or its other official sources)
+ *   2. a photo from another official page about the same action, found by web search
+ *   3. the official portrait
+ * Returns how it was found, so the pull request can say what to check.
+ */
+export async function findPhoto(card: FactCard, portrait: Picture, opts: { search: boolean }): Promise<{ image: Picture; how: 'own page' | 'search' | 'portrait' }> {
+  for (const s of [card.source, ...(card.moreSources ?? [])]) {
+    const pic = await officialPhoto(s.url);
+    if (pic) return { image: pic, how: 'own page' };
+  }
+  if (opts.search) {
+    try {
+      const { data, searchedUrls } = await askClaudeJson<{ url: string }[]>(PHOTO_PROMPT, `Action: ${card.headline}\n${card.what}\nDate: ${card.when}\nOfficial source: ${card.source.url}`, { webSearch: { maxUses: 4, allowedDomains: PHOTO_DOMAINS }, maxTokens: 800 });
+      for (const p of Array.isArray(data) ? data : []) {
+        if (!p?.url || !searchedUrls.some((u) => sameUrl(u, p.url))) continue;
+        const pic = await officialPhoto(p.url);
+        if (pic) return { image: pic, how: 'search' };
+      }
+    } catch {
+      // fall through to the portrait
+    }
+  }
+  return { image: portrait, how: 'portrait' };
 }
 
 const EXTRAS_PROMPT = `You collect news coverage and on-the-record reactions for a neutral civics app.
@@ -87,7 +134,7 @@ export async function coverageAndSides(card: FactCard) {
 /** Notes for the pull request so the editor knows what to check. */
 export function extrasNote(card: FactCard, dropped: string[]) {
   const lines: string[] = [];
-  if (card.image) lines.push(`**Photo:** [White House photo](${card.image.url}), alt text "${card.image.alt}". Check it shows this event.`);
+  if (card.image) lines.push(`**Photo:** [${card.image.credit}](${card.image.url}), alt text "${card.image.alt}". Check it shows this event.`);
   if (card.coverage?.length) lines.push('**Coverage** (lean from outlets.json): ' + card.coverage.map((c) => `[${c.outlet}](${c.url}) (${c.lean}) "${c.headline}"`).join(' · '));
   if (card.sides?.length) lines.push('**Each side** ⚠️ open each link and check the words are exact: ' + card.sides.map((s) => `${s.label}: “${s.quote}” ${s.speaker} [source](${s.url})`).join(' · '));
   if (dropped.length) lines.push('<details><summary>Left out by the checks</summary>\n\n' + dropped.map((d) => `- ${d}`).join('\n') + '\n</details>');

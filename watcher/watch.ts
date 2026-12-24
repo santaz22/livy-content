@@ -15,7 +15,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 import { draftWithClaude, type Draft } from './draft';
-import { coverageAndSides, extrasNote, whiteHousePhoto } from './extras';
+import { coverageAndSides, extrasNote, findPhoto } from './extras';
 import type { CalendarEvent, Content, FactCard, Source } from './schema';
 import { attachText, congress, executiveOrderCount, federalRegister, linkWorks, normTitle, whiteHouse, type Item } from './sources';
 import { validateContent } from './validate';
@@ -93,6 +93,9 @@ function normalizeCard(card: FactCard): FactCard {
   return out as FactCard;
 }
 
+const OFFICIAL_PORTRAIT = { url: 'https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg', credit: 'Official portrait, The White House', alt: 'Official portrait of President Donald J. Trump' };
+const portraitOf = (c: Content) => c.profile?.portrait ?? OFFICIAL_PORTRAIT;
+
 function fakeExtras() {
   return {
     coverage: [{ outlet: 'Reason', lean: 'center' as const, headline: 'Example headline (dry run)', url: 'https://reason.com/example' }],
@@ -169,7 +172,8 @@ async function main() {
     return;
   }
   const extrasDue = Object.entries(state.extras ?? {}).some(([, x]) => hoursSince(x.first) >= EXTRAS_AFTER_HOURS);
-  if (fresh.length === 0 && !extrasDue && !DRY) {
+  const photosDue = readJson<Content>(join(ROOT, 'docs/content.json'), { cards: [] } as unknown as Content).cards.some((c) => c.tag === 'action' && !c.image);
+  if (fresh.length === 0 && !extrasDue && !photosDue && !DRY) {
     if (errors.length) console.warn(errors.join('\n'));
     return;
   }
@@ -182,6 +186,21 @@ async function main() {
   let changed = false;
 
   const byTitle = (t: string) => state.titles[normTitle(t)];
+
+  // Photos for action cards that don't have one yet (older cards). A few searches per run.
+  let photoSearches = 0;
+  for (const card of content.cards) {
+    if (card.tag !== 'action' || card.image) continue;
+    // Every action card must have a photo before anything else is checked, so new drafts aren't blocked.
+    // The first few get a web search; the rest use their own page's photo or the portrait (swap later if you like).
+    const search = !DRY && photoSearches < 6;
+    if (search) photoSearches++;
+    const found = DRY ? { image: portraitOf(content), how: 'portrait' as const } : await findPhoto(card, portraitOf(content), { search });
+    card.image = found.image;
+    notes.push(`- Photo for **${card.id}**: ${found.how === 'portrait' ? 'no event photo found, using the official portrait' : `[${found.image.credit}](${found.image.url})${found.how === 'search' ? ' (found by search, check it shows this event)' : ''}`}.`);
+    changed = true;
+  }
+
 
   for (const item of fresh.slice(0, MAX_ITEMS_PER_RUN)) {
     seen.add(item.key);
@@ -237,6 +256,12 @@ async function main() {
     // Try the package on a copy; only keep it if the whole file still passes the rulebook checks.
     const trial: Content = JSON.parse(JSON.stringify(content));
     const card = normalizeCard({ ...draft.card, leader: 'us' });
+    let photoHow = '';
+    if (card.tag === 'action' && !card.image) {
+      const found = DRY ? { image: portraitOf(content), how: 'portrait' as const } : await findPhoto({ ...card, moreSources: [{ name: 'White House', url: item.url, tier: 1 }, ...(card.moreSources ?? [])] }, portraitOf(content), { search: true });
+      card.image = found.image;
+      photoHow = found.how;
+    }
     const uniq = <T extends { id: string }>(list: T[]) => list.filter((x, i) => list.findIndex((y) => y.id === x.id) === i);
     const events = uniq(draft.events ?? []).filter((e) => !trial.calendar.some((x) => x.id === e.id));
     const newWords = uniq(draft.words ?? []).filter((w) => !trial.words.some((x) => x.id === w.id));
@@ -251,27 +276,16 @@ async function main() {
     }
     if (/vetoed by president|pocket vetoed/i.test(item.type)) bumpVetoes(trial);
 
-    const problems = validateContent(trial);
+    const problems = validateContent(trial, { strict: true });
     if (problems.length) {
       attention.push(`- **${item.title}** ([source](${item.url})) was NOT added. Problems:\n${problems.map((p) => `  - ${p}`).join('\n')}\n\n  <details><summary>Draft</summary>\n\n  \`\`\`json\n${JSON.stringify(draft, null, 2)}\n  \`\`\`\n  </details>`);
       continue;
     }
     const linkOk = DRY || (await linkWorks(card.source.url));
-    if (!DRY && item.source === 'white-house') {
-      try {
-        const photo = await whiteHousePhoto(item.url);
-        if (photo) {
-          card.image = photo;
-          if (validateContent(trial).length) delete card.image;
-        }
-      } catch {
-        // no photo; the card works without one
-      }
-    }
     state.extras = { ...(state.extras ?? {}), [card.id]: { first: new Date().toISOString(), tries: 0 } };
     Object.assign(content, trial);
     state.titles[normTitle(item.title)] = card.id;
-    notes.push(renderCard(card, events) + (card.image ? `\n\n${extrasNote({ ...card, coverage: undefined, sides: undefined }, [])}` : '') + (newWords.length ? `\n\n**New Decode words:** ${newWords.map((w) => w.term).join(', ')}` : '') + (linkOk ? '' : '\n\n⚠️ The source link did not open from the watcher. Check it before merging.'));
+    notes.push(renderCard(card, events) + (card.image ? `\n\n${extrasNote({ ...card, coverage: undefined, sides: undefined }, [])}${photoHow === 'portrait' ? ' (No event photo found, so it uses the official portrait. Swap in a better one if you have it.)' : photoHow === 'search' ? ' (Found by search on an official site.)' : ''}` : '') + (newWords.length ? `\n\n**New Decode words:** ${newWords.map((w) => w.term).join(', ')}` : '') + (linkOk ? '' : '\n\n⚠️ The source link did not open from the watcher. Check it before merging.'));
     changed = true;
   }
 
@@ -290,7 +304,7 @@ async function main() {
       const t = trial.cards.find((c) => c.id === id)!;
       if (found.coverage.length) t.coverage = found.coverage;
       if (found.sides.length) t.sides = found.sides;
-      const problems = validateContent(trial);
+      const problems = validateContent(trial, { strict: true });
       if (problems.length) {
         attention.push(`- Coverage for **${id}** was not added: ${problems.join('; ')}`);
         continue;

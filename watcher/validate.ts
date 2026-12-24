@@ -34,7 +34,11 @@ export function findBannedWords(text: string): string[] {
   return BANNED_WORDS.filter((w) => new RegExp(`\\b${w}\\b`).test(t));
 }
 
-export function validateContent(data: any): string[] {
+/**
+ * strict: editorial rules for new content (the watcher and the Check content workflow).
+ * The app checks without strict, so an older file that misses an editorial rule still loads.
+ */
+export function validateContent(data: any, opts: { strict?: boolean } = {}): string[] {
   const errors: string[] = [];
   if (!data || typeof data !== 'object') return ['not a JSON object'];
   if (data.schemaVersion !== SCHEMA_VERSION) errors.push(`schemaVersion must be ${SCHEMA_VERSION}`);
@@ -76,6 +80,7 @@ export function validateContent(data: any): string[] {
     }
     if (card.coverage !== undefined && !Array.isArray(card.coverage)) errors.push(`${where}: coverage must be a list`);
     if (card.sides !== undefined && !Array.isArray(card.sides)) errors.push(`${where}: sides must be a list`);
+    if (opts.strict && card.tag === 'action' && !card.image) errors.push(`${where}: action cards need a photo (image)`);
     if (card.image && (!isUrl(card.image.url) || !isStr(card.image.credit))) errors.push(`${where}: image needs an https url and a credit`);
     if (!isDate(card.when)) errors.push(`${where}: when must be a date`);
     checkSource(card.source, where, errors);
