@@ -32,7 +32,8 @@
     "congress:119-HR-1276:2026-09-11:became public law no 119 105",
     "congress:119-HR-3187:2026-12-22:presented to president",
     "congress:119-S-2878:2025-12-26:became public law no 119 67",
-    "wh:https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/"
+    "wh:https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+    "congress:119-S-1744:2026-12-18:presented to president"
   ],
   "titles": {
     "protecting the integrity of the supplemental nutrition assistance program": "2026-12-23-snap-state-errors",
@@ -43,30 +44,14 @@
     "protecting american workers from the corporate offshoring of white collar jobs": "2026-12-24-white-collar-offshoring"
   },
   "extras": {
-    "2026-12-23-snap-state-errors": {
-      "first": "2026-12-24T09:17:26.169Z",
-      "tries": 3
-    },
-    "2026-01-14-whole-milk-law": {
-      "first": "2026-12-24T09:17:37.295Z",
-      "tries": 3
-    },
-    "2026-10-20-lower-elwha-lands-law": {
-      "first": "2026-12-24T09:17:47.343Z",
-      "tries": 3
-    },
-    "2026-09-11-paducah-land-law": {
-      "first": "2026-12-24T09:17:55.580Z",
-      "tries": 3
-    },
     "2025-12-26-great-lakes-fishery-law": {
       "first": "2026-12-24T15:51:41.969Z",
-      "tries": 2
+      "tries": 3
     },
     "2026-12-24-white-collar-offshoring": {
       "first": "2026-12-24T21:05:28.283Z",
-      "tries": 0
+      "tries": 1
     }
   },
-  "lastRun": "2026-12-24T21:19:34.940Z"
+  "lastRun": "2026-12-25T01:21:24.724Z"
 }
