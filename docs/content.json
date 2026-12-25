@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T09:17:55.823Z",
+  "updatedAt": "2026-12-25T20:43:58.776Z",
   "leaders": [
     {
       "id": "fr",
@@ -3064,7 +3064,7 @@
     }
   ],
   "stats": {
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-25",
     "tiles": [
       {
         "id": "eos",
@@ -3100,25 +3100,25 @@
           {
             "id": "trump-2",
             "name": "Trump (2nd)",
-            "years": "Day 704",
+            "years": "Day 705",
             "value": 299
           },
           {
             "id": "biden",
             "name": "Biden",
-            "years": "Day 704",
+            "years": "Day 705",
             "value": 106
           },
           {
             "id": "trump-1",
             "name": "Trump (1st)",
-            "years": "Day 704",
+            "years": "Day 705",
             "value": 91
           },
           {
             "id": "obama",
             "name": "Obama",
-            "years": "Day 704",
+            "years": "Day 705",
             "value": 74
           }
         ],
@@ -3135,7 +3135,7 @@
                 225
               ],
               [
-                704,
+                705,
                 299
               ]
             ]
@@ -3152,7 +3152,7 @@
                 77
               ],
               [
-                704,
+                705,
                 106
               ]
             ]
@@ -3169,7 +3169,7 @@
                 55
               ],
               [
-                704,
+                705,
                 91
               ]
             ]
@@ -3186,13 +3186,13 @@
                 40
               ],
               [
-                704,
+                705,
                 74
               ]
             ]
           }
         ],
-        "note": "Counted by signing date, through day 704 of each term (Dec 24 of the second year). Day 346 is December 31 of the first year.",
+        "note": "Counted by signing date, through day 705 of each term (Dec 25 of the second year). Day 346 is December 31 of the first year.",
         "source": {
           "name": "Federal Register",
           "url": "https://www.federalregister.gov/presidential-documents/executive-orders",
@@ -3249,29 +3249,29 @@
           {
             "id": "trump-1",
             "name": "Trump (1st)",
-            "years": "Day 704",
+            "years": "Day 705",
             "value": 396
           },
           {
             "id": "obama",
             "name": "Obama",
-            "years": "Day 704",
+            "years": "Day 705",
             "value": 341
           },
           {
             "id": "biden",
             "name": "Biden",
-            "years": "Day 704",
+            "years": "Day 705",
             "value": 264
           },
           {
             "id": "trump-2",
             "name": "Trump (2nd)",
-            "years": "Day 704",
+            "years": "Day 705",
             "value": 163
           }
         ],
-        "note": "Bills and joint resolutions that became public law, through day 704 of each term. Laws passed over a veto are not counted, because the President did not sign them.",
+        "note": "Bills and joint resolutions that became public law, through day 705 of each term. Laws passed over a veto are not counted, because the President did not sign them.",
         "source": {
           "name": "Congress.gov",
           "url": "https://www.congress.gov/public-laws/119th-congress",
@@ -3359,7 +3359,7 @@
       }
     ],
     "comingSoon": [],
-    "day": 704
+    "day": 705
   },
   "calendar": [
     {
