@@ -1,3 +1,111 @@
+## Dec 24, 2026, 8:21 PM ET
+
+- Calendar: **S. 1744: PORCUPINE Act** reached the President. Deadline to act: **2026-12-30**.
+
+
+
+<sub>Federal Register could not be read: Error: 400 for https://www.federalregister.gov/api/v1/documents.json?conditions[type][]=PRESDOCU&conditions[president]=donald-trump&order=newest&per_page=20&fields[]=document_number&fields[]=title&fields[]=presidential_document_type&fields[]=executive_order_number&fields[]=signing_date&fields[]=publication_date&fields[]=html_url&fields[]=raw_text_url · Extras for 2025-12-26-great-lakes-fishery-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMZqjUJghRFzjftPCqyb"} · Extras for 2026-12-24-white-collar-offshoring: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMZqkJuWQW4voZyJ1Uvy"}</sub>
+
+---
+
+## Dec 24, 2026, 4:19 PM ET
+
+- Photo for **2026-12-24-white-collar-offshoring**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-23-snap-state-errors**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-21-anthracite-tariff**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-17-hr185-override**: [U.S. Senate](https://www.merkley.senate.gov/wp-content/uploads/2026_Press-Release-Photo_2.png) (found by search, check it shows this event).
+
+- Photo for **2026-12-16-hr185-veto**: [U.S. House](https://womack.house.gov/images/facebook-meta.jpg).
+
+- Photo for **2026-12-15-trump-route-accords**: [The White House](https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg) (found by search, check it shows this event).
+
+- Photo for **2026-12-15-doral-declaration**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-12-hr1520-funding**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-11-eo-14444**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-10-eo-14443**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-10-hr4624-boxing**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-09-eo-14442**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-09-eo-14441**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-04-eo-14440**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-03-clemency-63**: no event photo found, using the official portrait.
+
+- Photo for **2026-12-03-permitting-law**: [The White House](https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261203MR-0843.jpg).
+
+- Photo for **2026-10-20-lower-elwha-lands-law**: no event photo found, using the official portrait.
+
+- Photo for **2026-09-11-paducah-land-law**: no event photo found, using the official portrait.
+
+- Photo for **2026-01-14-whole-milk-law**: no event photo found, using the official portrait.
+
+- Photo for **2025-12-26-great-lakes-fishery-law**: no event photo found, using the official portrait.
+
+
+
+<sub>Federal Register could not be read: Error: 400 for https://www.federalregister.gov/api/v1/documents.json?conditions[type][]=PRESDOCU&conditions[president]=donald-trump&order=newest&per_page=20&fields[]=document_number&fields[]=title&fields[]=presidential_document_type&fields[]=executive_order_number&fields[]=signing_date&fields[]=publication_date&fields[]=html_url&fields[]=raw_text_url · Extras for 2026-12-23-snap-state-errors: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMFQA74bBCiKmzScbDnS"} · Extras for 2026-01-14-whole-milk-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMFQAkG1Cg31bfcgZYhH"} · Extras for 2026-10-20-lower-elwha-lands-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMFQBJzRTUSr6GHFV5rq"} · Extras for 2026-09-11-paducah-land-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMFQBsUg9GXXw9JV6qhe"} · Extras for 2025-12-26-great-lakes-fishery-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMFQCSTd6zJZ88UD3v3e"}</sub>
+
+---
+
+## Dec 24, 2026, 4:05 PM ET
+
+### Memorandum: Orders a study of white-collar job offshoring.
+Directs officials to study white-collar offshoring and whether federal contracting powers can limit it.
+*President · 2026-12-24* · [White House](https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/)
+- The Council of Economic Advisers chairman has 45 days to report on the extent, causes and economic effects of white-collar offshoring.
+- Within 90 days, the domestic policy adviser must assess effects on federal procurement and presidential power to discourage or ban contractor offshoring, then recommend action.
+- The memorandum says U.S. companies run nearly 1,800 Global Capability Centers, a type of overseas office, employing an estimated 2 million people.
+
+**Why it matters**
+- A presidential memorandum is a written instruction to federal officials, and this one orders assessments and recommendations without itself banning or limiting offshoring.
+- The Federal Property and Administrative Services Act of 1949 gives the President certain powers over federal purchasing, and courts have differed over how far those powers reach.
+- The economic report is due by February 7, 2027, and the contracting assessment by March 24, 2027; any recommended executive order would be a separate step.
+
+**Decode:** offshoring, procurement, presidential-memorandum, executive-order
+
+**Calendar:** 2027-02-07 Report on white-collar job offshoring due to the President; 2027-03-24 Assessment of offshoring and federal contracting due
+
+**New Decode words:** Offshoring, Procurement
+
+
+
+<sub>Federal Register could not be read: Error: 400 for https://www.federalregister.gov/api/v1/documents.json?conditions[type][]=PRESDOCU&conditions[president]=donald-trump&order=newest&per_page=20&fields[]=document_number&fields[]=title&fields[]=presidential_document_type&fields[]=executive_order_number&fields[]=signing_date&fields[]=publication_date&fields[]=html_url&fields[]=raw_text_url · Extras for 2026-12-23-snap-state-errors: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMEL3f8xuVqUMT5gPHnS"} · Extras for 2026-01-14-whole-milk-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMEL4NZGBHMCEbKV51Ag"} · Extras for 2026-10-20-lower-elwha-lands-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMEL4vYCohHWJqQDFtfL"} · Extras for 2026-09-11-paducah-land-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMEL5TYL2SbcjzpcsrJg"} · Extras for 2025-12-26-great-lakes-fishery-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMEL62mPWC1dvA9dw2WL"}</sub>
+
+---
+
+## Dec 24, 2026, 10:51 AM ET
+
+### New law: Reauthorizes Great Lakes fishery research.
+Reauthorizes Great Lakes fishery research as S. 2878 becomes law.
+*Congress · 2025-12-26* · [Congress.gov](https://www.congress.gov/bill/119th-congress/senate-bill/2878)
+- S. 2878, the Great Lakes Fishery Research Reauthorization Act, became Public Law 119-67.
+
+**Why it matters**
+- A reauthorization is a law that renews or extends the legal authority for a program or activity.
+- Authorizing a program is generally separate from funding it, which Congress usually does through appropriations bills.
+- A bill passed by Congress usually becomes law when the President signs it, but it can also become law without a signature or through a veto override.
+
+**Decode:** reauthorization, bill, congress, appropriations
+
+**New Decode words:** Reauthorization
+
+⚠️ The source link did not open from the watcher. Check it before merging.
+
+
+
+<sub>Federal Register could not be read: Error: 400 for https://www.federalregister.gov/api/v1/documents.json?conditions[type][]=PRESDOCU&conditions[president]=donald-trump&order=newest&per_page=20&fields[]=document_number&fields[]=title&fields[]=presidential_document_type&fields[]=executive_order_number&fields[]=signing_date&fields[]=publication_date&fields[]=html_url&fields[]=raw_text_url · Extras for 2026-12-23-snap-state-errors: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiLpQH9KjuK9YqLbNwY6t"} · Extras for 2026-01-14-whole-milk-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiLpQHuTZxUNHkRshhasW"} · Extras for 2026-10-20-lower-elwha-lands-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiLpQJb8yrEsJvSu5xsnR"} · Extras for 2026-09-11-paducah-land-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiLpQKHJdYZZv8pXfEPNL"}</sub>
+
+---
+
 ## Dec 24, 2026, 4:17 AM ET
 
 ### Executive order: Orders new rules for how states run SNAP food aid.

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T09:17:55.823Z",
+  "updatedAt": "2026-12-25T01:21:21.044Z",
   "leaders": [
     {
       "id": "fr",
@@ -45,6 +45,54 @@
   ],
   "cards": [
     {
+      "id": "2026-12-24-white-collar-offshoring",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Memorandum",
+      "who": "President",
+      "headline": "Orders a study of white-collar job offshoring.",
+      "headlineTerm": {
+        "text": "offshoring",
+        "id": "offshoring"
+      },
+      "what": "Directs officials to study white-collar offshoring and whether federal contracting powers can limit it.",
+      "details": [
+        "The Council of Economic Advisers chairman has 45 days to report on the extent, causes and economic effects of white-collar offshoring.",
+        "Within 90 days, the domestic policy adviser must assess effects on federal procurement and presidential power to discourage or ban contractor offshoring, then recommend action.",
+        "The memorandum says U.S. companies run nearly 1,800 Global Capability Centers, a type of overseas office, employing an estimated 2 million people."
+      ],
+      "when": "2026-12-24",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+        "tier": 1
+      },
+      "whyItMatters": [
+        "A presidential memorandum is a written instruction to federal officials, and this one orders assessments and recommendations without itself banning or limiting offshoring.",
+        "The Federal Property and Administrative Services Act of 1949 gives the President certain powers over federal purchasing, and courts have differed over how far those powers reach.",
+        "The economic report is due by February 7, 2027, and the contracting assessment by March 24, 2027; any recommended executive order would be a separate step."
+      ],
+      "terms": [
+        "offshoring",
+        "procurement",
+        "presidential-memorandum",
+        "executive-order"
+      ],
+      "related": {
+        "events": [
+          "e-2027-02-07-offshoring-report",
+          "e-2027-03-24-offshoring-procurement",
+          "e-2027-02-07-offshoring-report",
+          "e-2027-03-24-offshoring-procurement"
+        ]
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
+    },
+    {
       "id": "2026-12-23-snap-state-errors",
       "leader": "us",
       "tag": "action",
@@ -84,6 +132,11 @@
           "e-2027-04-22-snap-corrections",
           "e-2027-06-21-snap-verification"
         ]
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -129,6 +182,11 @@
         "events": [
           "e-2027-01-11-anthracite"
         ]
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -304,6 +362,11 @@
       "milestone": {
         "title": "First veto override of his second term",
         "comparison": "vetoes-same-day"
+      },
+      "image": {
+        "url": "https://www.merkley.senate.gov/wp-content/uploads/2026_Press-Release-Photo_2.png",
+        "credit": "U.S. Senate",
+        "alt": "Merkley, Luján Successfully Lead Override of Trump’s Veto of Their Bipartisan Epstein Files Transparency Bill"
       }
     },
     {
@@ -415,7 +478,12 @@
           "speaker": "Sen. Tom Cotton (R-Ark.)",
           "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://womack.house.gov/images/facebook-meta.jpg",
+        "credit": "U.S. House",
+        "alt": "Womack Votes to Override Veto on Epstein Files Transparency Act"
+      }
     },
     {
       "id": "2026-12-16-veto-quote",
@@ -473,7 +541,12 @@
       "terms": [
         "treaty"
       ],
-      "headline": "Signs the Trump Route Accords with five countries."
+      "headline": "Signs the Trump Route Accords with five countries.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
+        "credit": "The White House",
+        "alt": "G20 Summit 2026"
+      }
     },
     {
       "id": "2026-12-15-doral-declaration",
@@ -503,6 +576,11 @@
       "headlineTerm": {
         "text": "G20",
         "id": "g20"
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -555,6 +633,11 @@
       "headlineTerm": {
         "text": "stopgap",
         "id": "continuing-resolution"
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -586,7 +669,12 @@
           "e-2026-12-24-closed"
         ]
       },
-      "headline": "Orders federal agencies closed on Christmas Eve."
+      "headline": "Orders federal agencies closed on Christmas Eve.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-12-10-eo-14443",
@@ -633,7 +721,12 @@
           "e-2027-01-24-crime-model-laws"
         ]
       },
-      "headline": "Launches a crime compact for states that opt in."
+      "headline": "Launches a crime compact for states that opt in.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-12-10-hr4624-boxing",
@@ -659,7 +752,12 @@
       "terms": [
         "bill"
       ],
-      "headline": "Signs the Muhammad Ali boxing law."
+      "headline": "Signs the Muhammad Ali boxing law.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-12-10-china-truce-promise",
@@ -735,6 +833,11 @@
       "headlineTerm": {
         "text": "visa",
         "id": "visa"
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -763,7 +866,12 @@
       "related": {
         "stat": "eos"
       },
-      "headline": "Sets who would act as Attorney General."
+      "headline": "Sets who would act as Attorney General.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-12-04-eo-14440",
@@ -791,7 +899,12 @@
       "related": {
         "stat": "eos"
       },
-      "headline": "Renames a California forest for John Wayne."
+      "headline": "Renames a California forest for John Wayne.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-12-03-clemency-63",
@@ -834,6 +947,11 @@
       "headlineTerm": {
         "text": "Pardons",
         "id": "pardon"
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -865,7 +983,12 @@
       "terms": [
         "bill"
       ],
-      "headline": "Signs a law to speed up federal permits."
+      "headline": "Signs a law to speed up federal permits.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261203MR-0843.jpg",
+        "credit": "The White House",
+        "alt": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again"
+      }
     },
     {
       "id": "2026-10-20-lower-elwha-lands-law",
@@ -900,7 +1023,12 @@
         "veto",
         "veto-override"
       ],
-      "related": {}
+      "related": {},
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-09-11-paducah-land-law",
@@ -931,7 +1059,12 @@
         "senate",
         "veto"
       ],
-      "related": {}
+      "related": {},
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-01-14-whole-milk-law",
@@ -963,7 +1096,53 @@
         "veto-override",
         "congress"
       ],
-      "related": {}
+      "related": {},
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
+    },
+    {
+      "id": "2025-12-26-great-lakes-fishery-law",
+      "leader": "us",
+      "tag": "action",
+      "kind": "New law",
+      "who": "Congress",
+      "headline": "Reauthorizes Great Lakes fishery research.",
+      "headlineTerm": {
+        "text": "Reauthorizes",
+        "id": "reauthorization"
+      },
+      "what": "Reauthorizes Great Lakes fishery research as S. 2878 becomes law.",
+      "details": [
+        "S. 2878, the Great Lakes Fishery Research Reauthorization Act, became Public Law 119-67."
+      ],
+      "when": "2025-12-26",
+      "source": {
+        "name": "Congress.gov",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2878",
+        "tier": 1
+      },
+      "whyItMatters": [
+        "A reauthorization is a law that renews or extends the legal authority for a program or activity.",
+        "Authorizing a program is generally separate from funding it, which Congress usually does through appropriations bills.",
+        "A bill passed by Congress usually becomes law when the President signs it, but it can also become law without a signature or through a veto override."
+      ],
+      "terms": [
+        "reauthorization",
+        "bill",
+        "congress",
+        "appropriations"
+      ],
+      "related": {
+        "events": []
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     }
   ],
   "words": [
@@ -3061,6 +3240,62 @@
       },
       "unit": "government",
       "level": 2
+    },
+    {
+      "id": "reauthorization",
+      "term": "Reauthorization",
+      "definition": "A law that renews or extends permission for a government program or activity that Congress approved before.",
+      "definitionSource": "U.S. Senate glossary (authorization)",
+      "whyItExists": "Congress often sets time or spending limits on programs so that lawmakers can review them and decide whether to continue or change them.",
+      "check": {
+        "question": "What does a reauthorization do?",
+        "options": [
+          "Renews or extends the legal authority for a program",
+          "Cancels a program immediately",
+          "Appoints a new agency leader"
+        ],
+        "answer": 0,
+        "explain": "A reauthorization renews or extends a program's legal authority, while money is usually provided separately."
+      },
+      "unit": "government",
+      "level": 3
+    },
+    {
+      "id": "offshoring",
+      "term": "Offshoring",
+      "definition": "When a company moves work from its home country to another country, either to its own offices there or to an outside business.",
+      "definitionSource": "U.S. Government Accountability Office reports on offshoring",
+      "whyItExists": "The term gives a name to a business practice that governments track because it can affect jobs, wages and trade.",
+      "check": {
+        "question": "Which is an example of offshoring?",
+        "options": [
+          "A U.S. company moves its accounting work to an office in another country",
+          "A U.S. company sells its products to customers in another country",
+          "A U.S. company opens a second store in the same state"
+        ],
+        "answer": 0,
+        "explain": "Offshoring means moving the work itself abroad, not just selling abroad."
+      },
+      "unit": "economy",
+      "level": 2
+    },
+    {
+      "id": "procurement",
+      "term": "Procurement",
+      "definition": "The process the government uses to buy goods and services, usually through contracts with businesses.",
+      "definitionSource": "Federal Acquisition Regulation, Part 2",
+      "whyItExists": "Rules for government buying set how public money is spent and what companies must do to get contracts.",
+      "check": {
+        "question": "Which is an example of federal procurement?",
+        "options": [
+          "An agency signs a contract with a company for computer services",
+          "A person pays federal income tax"
+        ],
+        "answer": 0,
+        "explain": "Procurement is the government buying goods or services."
+      },
+      "unit": "government",
+      "level": 3
     }
   ],
   "stats": {
@@ -3472,6 +3707,21 @@
       }
     },
     {
+      "id": "e-2026-12-30-s-1744-porcupine-act",
+      "leader": "us",
+      "date": "2026-12-30",
+      "title": "Deadline to sign or veto S. 1744",
+      "detail": "S. 1744: PORCUPINE Act. Reached the President on 2026-12-18; 10 days, not counting Sundays.",
+      "kind": "deadline",
+      "certainty": "deadline",
+      "source": {
+        "name": "Congress.gov",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1744",
+        "tier": 1
+      },
+      "alert": true
+    },
+    {
       "id": "e-2027-01-02-h-r-2290-world-war-ii-women-s-memorial-l",
       "leader": "us",
       "date": "2027-01-02",
@@ -3656,6 +3906,20 @@
       }
     },
     {
+      "id": "e-2027-02-07-offshoring-report",
+      "leader": "us",
+      "date": "2027-02-07",
+      "title": "Report on white-collar job offshoring due to the President",
+      "kind": "deadline",
+      "certainty": "deadline",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+        "tier": 1
+      },
+      "alert": false
+    },
+    {
       "id": "e-2027-02-11-cpi",
       "leader": "us",
       "date": "2027-02-11T08:30:00-05:00",
@@ -3711,6 +3975,20 @@
       "source": {
         "name": "White House",
         "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+        "tier": 1
+      },
+      "alert": false
+    },
+    {
+      "id": "e-2027-03-24-offshoring-procurement",
+      "leader": "us",
+      "date": "2027-03-24",
+      "title": "Assessment of offshoring and federal contracting due",
+      "kind": "deadline",
+      "certainty": "deadline",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
         "tier": 1
       },
       "alert": false
