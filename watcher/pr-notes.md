@@ -1,3 +1,13 @@
+## Dec 24, 2026, 8:21 PM ET
+
+- Calendar: **S. 1744: PORCUPINE Act** reached the President. Deadline to act: **2026-12-30**.
+
+
+
+<sub>Federal Register could not be read: Error: 400 for https://www.federalregister.gov/api/v1/documents.json?conditions[type][]=PRESDOCU&conditions[president]=donald-trump&order=newest&per_page=20&fields[]=document_number&fields[]=title&fields[]=presidential_document_type&fields[]=executive_order_number&fields[]=signing_date&fields[]=publication_date&fields[]=html_url&fields[]=raw_text_url · Extras for 2025-12-26-great-lakes-fishery-law: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMZqjUJghRFzjftPCqyb"} · Extras for 2026-12-24-white-collar-offshoring: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011CiMZqkJuWQW4voZyJ1Uvy"}</sub>
+
+---
+
 ## Dec 24, 2026, 4:19 PM ET
 
 - Photo for **2026-12-24-white-collar-offshoring**: no event photo found, using the official portrait.
