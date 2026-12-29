@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T19:55:13.244Z",
+  "updatedAt": "2026-12-29T00:17:48.474Z",
   "leaders": [
     {
       "id": "fr",
@@ -3064,7 +3064,7 @@
     }
   ],
   "stats": {
-    "asOf": "2026-12-27",
+    "asOf": "2026-12-28",
     "tiles": [
       {
         "id": "eos",
@@ -3100,25 +3100,25 @@
           {
             "id": "trump-2",
             "name": "Trump (2nd)",
-            "years": "Day 707",
+            "years": "Day 708",
             "value": 299
           },
           {
             "id": "biden",
             "name": "Biden",
-            "years": "Day 707",
+            "years": "Day 708",
             "value": 106
           },
           {
             "id": "trump-1",
             "name": "Trump (1st)",
-            "years": "Day 707",
-            "value": 91
+            "years": "Day 708",
+            "value": 92
           },
           {
             "id": "obama",
             "name": "Obama",
-            "years": "Day 707",
+            "years": "Day 708",
             "value": 75
           }
         ],
@@ -3135,7 +3135,7 @@
                 225
               ],
               [
-                707,
+                708,
                 299
               ]
             ]
@@ -3152,7 +3152,7 @@
                 77
               ],
               [
-                707,
+                708,
                 106
               ]
             ]
@@ -3169,8 +3169,8 @@
                 55
               ],
               [
-                707,
-                91
+                708,
+                92
               ]
             ]
           },
@@ -3186,13 +3186,13 @@
                 40
               ],
               [
-                707,
+                708,
                 75
               ]
             ]
           }
         ],
-        "note": "Counted by signing date, through day 707 of each term (Dec 27 of the second year). Day 346 is December 31 of the first year.",
+        "note": "Counted by signing date, through day 708 of each term (Dec 28 of the second year). Day 346 is December 31 of the first year.",
         "source": {
           "name": "Federal Register",
           "url": "https://www.federalregister.gov/presidential-documents/executive-orders",
@@ -3359,7 +3359,7 @@
       }
     ],
     "comingSoon": [],
-    "day": 707
+    "day": 708
   },
   "calendar": [
     {
