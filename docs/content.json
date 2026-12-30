@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T21:54:17.323Z",
+  "updatedAt": "2026-12-30T21:29:33.765Z",
   "leaders": [
     {
       "id": "fr",
@@ -3064,7 +3064,7 @@
     }
   ],
   "stats": {
-    "asOf": "2026-12-29",
+    "asOf": "2026-12-30",
     "tiles": [
       {
         "id": "eos",
@@ -3100,25 +3100,25 @@
           {
             "id": "trump-2",
             "name": "Trump (2nd)",
-            "years": "Day 709",
+            "years": "Day 710",
             "value": 299
           },
           {
             "id": "biden",
             "name": "Biden",
-            "years": "Day 709",
+            "years": "Day 710",
             "value": 106
           },
           {
             "id": "trump-1",
             "name": "Trump (1st)",
-            "years": "Day 709",
+            "years": "Day 710",
             "value": 92
           },
           {
             "id": "obama",
             "name": "Obama",
-            "years": "Day 709",
+            "years": "Day 710",
             "value": 75
           }
         ],
@@ -3135,7 +3135,7 @@
                 225
               ],
               [
-                709,
+                710,
                 299
               ]
             ]
@@ -3152,7 +3152,7 @@
                 77
               ],
               [
-                709,
+                710,
                 106
               ]
             ]
@@ -3169,7 +3169,7 @@
                 55
               ],
               [
-                709,
+                710,
                 92
               ]
             ]
@@ -3186,13 +3186,13 @@
                 40
               ],
               [
-                709,
+                710,
                 75
               ]
             ]
           }
         ],
-        "note": "Counted by signing date, through day 709 of each term (Dec 29 of the second year). Day 346 is December 31 of the first year.",
+        "note": "Counted by signing date, through day 710 of each term (Dec 30 of the second year). Day 346 is December 31 of the first year.",
         "source": {
           "name": "Federal Register",
           "url": "https://www.federalregister.gov/presidential-documents/executive-orders",
@@ -3359,7 +3359,7 @@
       }
     ],
     "comingSoon": [],
-    "day": 709
+    "day": 710
   },
   "calendar": [
     {
