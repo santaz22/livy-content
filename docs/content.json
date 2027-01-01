@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T21:28:58.923Z",
+  "updatedAt": "2027-01-01T12:49:26.671Z",
   "leaders": [
     {
       "id": "fr",
@@ -45,6 +45,272 @@
   ],
   "cards": [
     {
+      "id": "2026-12-31-auto-investment-tariff-program",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Proclamation",
+      "who": "President",
+      "headline": "Offers lower car tariffs to firms that expand U.S. production.",
+      "headlineTerm": {
+        "text": "tariffs",
+        "id": "tariff"
+      },
+      "what": "Orders a program giving lower tariffs on some imports to companies that expand U.S. car or engine production.",
+      "details": [
+        "Approved companies may import limited numbers of comparable vehicles or engines at a 10% total duty rate.",
+        "Vehicles qualifying under the USMCA trade agreement may instead get a 20% duty on their non-U.S. content.",
+        "Companies must start construction or expansion, or commit to start it, no later than December 31, 2027."
+      ],
+      "when": "2026-12-31",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/",
+        "tier": 1
+      },
+      "whyItMatters": [
+        "A tariff is a tax on imports, paid by the business that brings the goods into the country.",
+        "Section 232 of the Trade Expansion Act of 1962 lets a President adjust imports found to threaten national security, and Proclamation 10908 used it in March 2025 to put a 25% tariff on imported cars.",
+        "The Commerce Secretary decides which expansion plans to approve and how long each company gets the lower rates."
+      ],
+      "terms": [
+        "proclamation",
+        "tariff",
+        "usmca",
+        "section-232"
+      ],
+      "related": {
+        "events": [
+          "e-2027-12-31-auto-expansion-start"
+        ]
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
+    },
+    {
+      "id": "2026-12-31-canada-auto-tariffs",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Proclamation",
+      "who": "President",
+      "headline": "Raises tariff on Canadian cars to 35%.",
+      "headlineTerm": {
+        "text": "tariff",
+        "id": "tariff"
+      },
+      "what": "Raises the tariff on Canadian passenger vehicles to 35% and puts a 35% tariff on core car parts.",
+      "details": [
+        "For vehicles that qualify under the USMCA trade agreement, importers can continue to apply the tariff only to the non-U.S. content.",
+        "Importers of core parts that qualify for USMCA preferential treatment can also apply the tariff only to the non-U.S. content.",
+        "The proclamation says Canada has imposed a 25% tariff on U.S. automobiles since April 2025."
+      ],
+      "when": "2026-12-31",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+        "tier": 1
+      },
+      "whyItMatters": [
+        "A tariff is a tax on imports, paid to the U.S. government by the business that brings the goods into the country.",
+        "Section 232 lets the President adjust imports on national security grounds after a Commerce Department investigation, without a new vote in Congress.",
+        "This proclamation changes a March 2025 order that set a 25% tariff on imported automobiles, and it relies on a national security finding made in 2019."
+      ],
+      "terms": [
+        "proclamation",
+        "tariff",
+        "section-232",
+        "usmca"
+      ],
+      "related": {
+        "events": []
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
+    },
+    {
+      "id": "2026-12-30-somalia-money-transfer-ban",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Executive order",
+      "who": "President",
+      "headline": "Bans sending money to Somalia, with some exceptions.",
+      "what": "Prohibits money transfers to Somalia from or through the U.S., or by U.S. persons, with exceptions.",
+      "details": [
+        "Exceptions include official U.S. government business, plus humanitarian aid and commercial activity authorized by the Treasury Secretary.",
+        "The ban covers U.S. citizens and permanent residents anywhere, U.S.-based entities and anyone in the U.S.",
+        "The order says money sent to Somalia in part funds al-Shabaab, which it describes as a Foreign Terrorist Organization."
+      ],
+      "when": "2026-12-30",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
+        "tier": 1
+      },
+      "whyItMatters": [
+        "The listed exceptions do not name family remittances, though the order allows the Treasury Department to authorize other transfers through rules or licenses.",
+        "The order uses the International Emergency Economic Powers Act, which lets a president restrict financial transactions during a declared national emergency over a foreign threat.",
+        "It builds on a national emergency on Somalia declared in 2010; Congress can end a national emergency by passing a joint resolution, which the President can veto."
+      ],
+      "terms": [
+        "executive-order",
+        "national-emergency",
+        "remittance",
+        "veto"
+      ],
+      "related": {
+        "stat": "eos",
+        "events": []
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
+    },
+    {
+      "id": "2026-12-30-refined-copper-tariff",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Proclamation",
+      "who": "President",
+      "headline": "Puts a 15% tariff on imported refined copper.",
+      "headlineTerm": {
+        "text": "tariff",
+        "id": "tariff"
+      },
+      "what": "Orders a 15% tariff on imported refined copper from January 1, 2027, rising to 30% in 2028.",
+      "details": [
+        "The 15% rate starts January 1, 2027, and the 30% rate starts January 1, 2028, for products listed in the proclamation's annex, with exceptions it sets out.",
+        "The new tariff is added on top of other duties and charges on these imports, unless the proclamation states otherwise.",
+        "The Trade Representative and the Commerce Secretary may negotiate agreements with other countries on copper imports."
+      ],
+      "when": "2026-12-30",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+        "tier": 1
+      },
+      "whyItMatters": [
+        "Section 232 is part of a 1962 trade law that lets the President adjust imports, including by tariff, after a Commerce Department finding of a threat to national security.",
+        "A tariff is a tax on imports, paid to the U.S. government by the importer.",
+        "A 2025 proclamation put tariffs on certain copper imports and called for a later update to help decide whether to add duties on refined copper."
+      ],
+      "terms": [
+        "proclamation",
+        "tariff",
+        "section-232"
+      ],
+      "related": {
+        "events": [
+          "e-2027-06-28-copper-talks",
+          "e-2028-01-01-copper-tariff-30"
+        ]
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
+    },
+    {
+      "id": "2026-12-30-agoa-south-africa-rwanda",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Proclamation",
+      "who": "President",
+      "headline": "Drops South Africa and Rwanda from an African trade program.",
+      "headlineTerm": {
+        "text": "African trade program",
+        "id": "agoa"
+      },
+      "what": "Ends South Africa's and Rwanda's status as beneficiaries of an African trade law, effective January 1, 2027.",
+      "details": [
+        "The proclamation says the two countries do not meet the eligibility requirements of the African Growth and Opportunity Act (AGOA) and related trade law.",
+        "It also keeps duty-free entry for set amounts of certain Israeli farm products through December 31, 2027.",
+        "It notes that a new law, Public Law 119-103, extended AGOA trade benefits for eligible countries through December 31, 2028."
+      ],
+      "when": "2026-12-30",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/",
+        "tier": 1
+      },
+      "whyItMatters": [
+        "AGOA, passed in 2000, lets eligible sub-Saharan African countries sell many goods to the U.S. without paying tariffs.",
+        "Eligibility tests cover areas such as the rule of law, barriers to U.S. trade, human rights and U.S. national security or foreign policy interests.",
+        "Congress writes the program's rules and gives the President the power to decide which listed countries qualify."
+      ],
+      "terms": [
+        "proclamation",
+        "agoa",
+        "tariff"
+      ],
+      "related": {
+        "events": [
+          "e-2027-12-31-israel-farm-duty-free",
+          "e-2028-12-31-agoa-expires"
+        ]
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
+    },
+    {
+      "id": "2026-12-24-white-collar-offshoring",
+      "leader": "us",
+      "tag": "action",
+      "kind": "Memorandum",
+      "who": "President",
+      "headline": "Orders a study of white-collar job offshoring.",
+      "headlineTerm": {
+        "text": "offshoring",
+        "id": "offshoring"
+      },
+      "what": "Directs officials to study white-collar offshoring and whether federal contracting powers can limit it.",
+      "details": [
+        "The Council of Economic Advisers chairman has 45 days to report on the extent, causes and economic effects of white-collar offshoring.",
+        "Within 90 days, the domestic policy adviser must assess effects on federal procurement and presidential power to discourage or ban contractor offshoring, then recommend action.",
+        "The memorandum says U.S. companies run nearly 1,800 Global Capability Centers, a type of overseas office, employing an estimated 2 million people."
+      ],
+      "when": "2026-12-24",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+        "tier": 1
+      },
+      "whyItMatters": [
+        "A presidential memorandum is a written instruction to federal officials, and this one orders assessments and recommendations without itself banning or limiting offshoring.",
+        "The Federal Property and Administrative Services Act of 1949 gives the President certain powers over federal purchasing, and courts have differed over how far those powers reach.",
+        "The economic report is due by February 7, 2027, and the contracting assessment by March 24, 2027; any recommended executive order would be a separate step."
+      ],
+      "terms": [
+        "offshoring",
+        "procurement",
+        "presidential-memorandum",
+        "executive-order"
+      ],
+      "related": {
+        "events": [
+          "e-2027-02-07-offshoring-report",
+          "e-2027-03-24-offshoring-procurement",
+          "e-2027-02-07-offshoring-report",
+          "e-2027-03-24-offshoring-procurement"
+        ]
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
+    },
+    {
       "id": "2026-12-23-snap-state-errors",
       "leader": "us",
       "tag": "action",
@@ -84,6 +350,11 @@
           "e-2027-04-22-snap-corrections",
           "e-2027-06-21-snap-verification"
         ]
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -129,6 +400,11 @@
         "events": [
           "e-2027-01-11-anthracite"
         ]
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -304,6 +580,11 @@
       "milestone": {
         "title": "First veto override of his second term",
         "comparison": "vetoes-same-day"
+      },
+      "image": {
+        "url": "https://www.merkley.senate.gov/wp-content/uploads/2026_Press-Release-Photo_2.png",
+        "credit": "U.S. Senate",
+        "alt": "Merkley, Luján Successfully Lead Override of Trump’s Veto of Their Bipartisan Epstein Files Transparency Bill"
       }
     },
     {
@@ -415,7 +696,12 @@
           "speaker": "Sen. Tom Cotton (R-Ark.)",
           "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://womack.house.gov/images/facebook-meta.jpg",
+        "credit": "U.S. House",
+        "alt": "Womack Votes to Override Veto on Epstein Files Transparency Act"
+      }
     },
     {
       "id": "2026-12-16-veto-quote",
@@ -473,7 +759,12 @@
       "terms": [
         "treaty"
       ],
-      "headline": "Signs the Trump Route Accords with five countries."
+      "headline": "Signs the Trump Route Accords with five countries.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
+        "credit": "The White House",
+        "alt": "G20 Summit 2026"
+      }
     },
     {
       "id": "2026-12-15-doral-declaration",
@@ -503,6 +794,11 @@
       "headlineTerm": {
         "text": "G20",
         "id": "g20"
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -555,6 +851,11 @@
       "headlineTerm": {
         "text": "stopgap",
         "id": "continuing-resolution"
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -586,7 +887,12 @@
           "e-2026-12-24-closed"
         ]
       },
-      "headline": "Orders federal agencies closed on Christmas Eve."
+      "headline": "Orders federal agencies closed on Christmas Eve.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-12-10-eo-14443",
@@ -633,7 +939,12 @@
           "e-2027-01-24-crime-model-laws"
         ]
       },
-      "headline": "Launches a crime compact for states that opt in."
+      "headline": "Launches a crime compact for states that opt in.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-12-10-hr4624-boxing",
@@ -659,7 +970,12 @@
       "terms": [
         "bill"
       ],
-      "headline": "Signs the Muhammad Ali boxing law."
+      "headline": "Signs the Muhammad Ali boxing law.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-12-10-china-truce-promise",
@@ -735,6 +1051,11 @@
       "headlineTerm": {
         "text": "visa",
         "id": "visa"
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -763,7 +1084,12 @@
       "related": {
         "stat": "eos"
       },
-      "headline": "Sets who would act as Attorney General."
+      "headline": "Sets who would act as Attorney General.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-12-04-eo-14440",
@@ -791,7 +1117,12 @@
       "related": {
         "stat": "eos"
       },
-      "headline": "Renames a California forest for John Wayne."
+      "headline": "Renames a California forest for John Wayne.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-12-03-clemency-63",
@@ -834,6 +1165,11 @@
       "headlineTerm": {
         "text": "Pardons",
         "id": "pardon"
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
       }
     },
     {
@@ -865,7 +1201,12 @@
       "terms": [
         "bill"
       ],
-      "headline": "Signs a law to speed up federal permits."
+      "headline": "Signs a law to speed up federal permits.",
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261203MR-0843.jpg",
+        "credit": "The White House",
+        "alt": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again"
+      }
     },
     {
       "id": "2026-10-20-lower-elwha-lands-law",
@@ -900,7 +1241,12 @@
         "veto",
         "veto-override"
       ],
-      "related": {}
+      "related": {},
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-09-11-paducah-land-law",
@@ -931,7 +1277,12 @@
         "senate",
         "veto"
       ],
-      "related": {}
+      "related": {},
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     },
     {
       "id": "2026-01-14-whole-milk-law",
@@ -963,7 +1314,53 @@
         "veto-override",
         "congress"
       ],
-      "related": {}
+      "related": {},
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
+    },
+    {
+      "id": "2025-12-26-great-lakes-fishery-law",
+      "leader": "us",
+      "tag": "action",
+      "kind": "New law",
+      "who": "Congress",
+      "headline": "Reauthorizes Great Lakes fishery research.",
+      "headlineTerm": {
+        "text": "Reauthorizes",
+        "id": "reauthorization"
+      },
+      "what": "Reauthorizes Great Lakes fishery research as S. 2878 becomes law.",
+      "details": [
+        "S. 2878, the Great Lakes Fishery Research Reauthorization Act, became Public Law 119-67."
+      ],
+      "when": "2025-12-26",
+      "source": {
+        "name": "Congress.gov",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2878",
+        "tier": 1
+      },
+      "whyItMatters": [
+        "A reauthorization is a law that renews or extends the legal authority for a program or activity.",
+        "Authorizing a program is generally separate from funding it, which Congress usually does through appropriations bills.",
+        "A bill passed by Congress usually becomes law when the President signs it, but it can also become law without a signature or through a veto override."
+      ],
+      "terms": [
+        "reauthorization",
+        "bill",
+        "congress",
+        "appropriations"
+      ],
+      "related": {
+        "events": []
+      },
+      "image": {
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+        "credit": "Official portrait, The White House",
+        "alt": "Official portrait of President Donald J. Trump"
+      }
     }
   ],
   "words": [
@@ -3061,6 +3458,156 @@
       },
       "unit": "government",
       "level": 2
+    },
+    {
+      "id": "reauthorization",
+      "term": "Reauthorization",
+      "definition": "A law that renews or extends permission for a government program or activity that Congress approved before.",
+      "definitionSource": "U.S. Senate glossary (authorization)",
+      "whyItExists": "Congress often sets time or spending limits on programs so that lawmakers can review them and decide whether to continue or change them.",
+      "check": {
+        "question": "What does a reauthorization do?",
+        "options": [
+          "Renews or extends the legal authority for a program",
+          "Cancels a program immediately",
+          "Appoints a new agency leader"
+        ],
+        "answer": 0,
+        "explain": "A reauthorization renews or extends a program's legal authority, while money is usually provided separately."
+      },
+      "unit": "government",
+      "level": 3
+    },
+    {
+      "id": "offshoring",
+      "term": "Offshoring",
+      "definition": "When a company moves work from its home country to another country, either to its own offices there or to an outside business.",
+      "definitionSource": "U.S. Government Accountability Office reports on offshoring",
+      "whyItExists": "The term gives a name to a business practice that governments track because it can affect jobs, wages and trade.",
+      "check": {
+        "question": "Which is an example of offshoring?",
+        "options": [
+          "A U.S. company moves its accounting work to an office in another country",
+          "A U.S. company sells its products to customers in another country",
+          "A U.S. company opens a second store in the same state"
+        ],
+        "answer": 0,
+        "explain": "Offshoring means moving the work itself abroad, not just selling abroad."
+      },
+      "unit": "economy",
+      "level": 2
+    },
+    {
+      "id": "procurement",
+      "term": "Procurement",
+      "definition": "The process the government uses to buy goods and services, usually through contracts with businesses.",
+      "definitionSource": "Federal Acquisition Regulation, Part 2",
+      "whyItExists": "Rules for government buying set how public money is spent and what companies must do to get contracts.",
+      "check": {
+        "question": "Which is an example of federal procurement?",
+        "options": [
+          "An agency signs a contract with a company for computer services",
+          "A person pays federal income tax"
+        ],
+        "answer": 0,
+        "explain": "Procurement is the government buying goods or services."
+      },
+      "unit": "government",
+      "level": 3
+    },
+    {
+      "id": "section-232",
+      "term": "Section 232",
+      "definition": "A part of a 1962 law that lets the President limit or tax imports found to threaten national security.",
+      "definitionSource": "Trade Expansion Act of 1962, Section 232 (19 U.S.C. 1862)",
+      "whyItExists": "Congress has the constitutional power to set tariffs, and this law hands part of that power to the President for national security cases.",
+      "check": {
+        "question": "What must a threat relate to for the President to act under Section 232?",
+        "options": [
+          "National security",
+          "Election rules",
+          "Interest rates"
+        ],
+        "answer": 0,
+        "explain": "Section 232 covers imports that threaten to impair national security."
+      },
+      "unit": "economy",
+      "level": 3
+    },
+    {
+      "id": "usmca",
+      "term": "USMCA",
+      "definition": "A trade agreement among the United States, Mexico and Canada that sets rules for buying and selling across their borders.",
+      "definitionSource": "Office of the United States Trade Representative",
+      "whyItExists": "It replaced the North American Free Trade Agreement (NAFTA) in 2020 to set updated trade rules for the three countries.",
+      "check": {
+        "question": "Which three countries are in the USMCA?",
+        "options": [
+          "United States, Mexico and Canada",
+          "United States, Mexico and China",
+          "United States, United Kingdom and Canada"
+        ],
+        "answer": 0,
+        "explain": "The letters stand for United States-Mexico-Canada Agreement."
+      },
+      "unit": "world",
+      "level": 2
+    },
+    {
+      "id": "agoa",
+      "term": "African Growth and Opportunity Act (AGOA)",
+      "definition": "A U.S. law that lets qualifying countries in sub-Saharan Africa sell many products to the United States without import taxes.",
+      "definitionSource": "Office of the U.S. Trade Representative",
+      "whyItExists": "Congress passed it in 2000 to expand trade with sub-Saharan Africa and to encourage economic and political reforms there.",
+      "check": {
+        "question": "What does a country get if it qualifies under AGOA?",
+        "options": [
+          "Tariff-free entry to the U.S. for many of its goods",
+          "U.S. citizenship for its workers",
+          "A seat in Congress"
+        ],
+        "answer": 0,
+        "explain": "AGOA is a trade law that removes U.S. import taxes on many goods from qualifying countries."
+      },
+      "unit": "economy",
+      "level": 3
+    },
+    {
+      "id": "national-emergency",
+      "term": "National emergency",
+      "definition": "An official declaration by the President that unlocks special powers written into certain laws.",
+      "definitionSource": "National Emergencies Act (50 U.S.C. 1601 et seq.)",
+      "whyItExists": "It lets the government act quickly in a crisis, while the law sets rules for renewing and ending those powers.",
+      "check": {
+        "question": "What does declaring a national emergency do?",
+        "options": [
+          "Unlocks special powers written into certain laws",
+          "Suspends the Constitution",
+          "Dissolves Congress"
+        ],
+        "answer": 0,
+        "explain": "A declaration lets the President use specific powers that laws provide, while the Constitution and Congress remain in place."
+      },
+      "unit": "government",
+      "level": 2
+    },
+    {
+      "id": "remittance",
+      "term": "Remittance",
+      "definition": "Money that someone living in one country sends to a person or business in another, often to support family.",
+      "definitionSource": "Consumer Financial Protection Bureau, remittance transfer rules",
+      "whyItExists": "People who work or live abroad need a way to send money to relatives and others in another country.",
+      "check": {
+        "question": "Which of these is a remittance?",
+        "options": [
+          "A worker in the U.S. sending money to a parent abroad",
+          "A shopper paying sales tax at a local store"
+        ],
+        "answer": 0,
+        "explain": "A remittance is money sent from one country to someone in another."
+      },
+      "unit": "economy",
+      "level": 2
     }
   ],
   "stats": {
@@ -3472,6 +4019,21 @@
       }
     },
     {
+      "id": "e-2026-12-30-s-1744-porcupine-act",
+      "leader": "us",
+      "date": "2026-12-30",
+      "title": "Deadline to sign or veto S. 1744",
+      "detail": "S. 1744: PORCUPINE Act. Reached the President on 2026-12-18; 10 days, not counting Sundays.",
+      "kind": "deadline",
+      "certainty": "deadline",
+      "source": {
+        "name": "Congress.gov",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1744",
+        "tier": 1
+      },
+      "alert": true
+    },
+    {
       "id": "e-2027-01-02-h-r-2290-world-war-ii-women-s-memorial-l",
       "leader": "us",
       "date": "2027-01-02",
@@ -3656,6 +4218,20 @@
       }
     },
     {
+      "id": "e-2027-02-07-offshoring-report",
+      "leader": "us",
+      "date": "2027-02-07",
+      "title": "Report on white-collar job offshoring due to the President",
+      "kind": "deadline",
+      "certainty": "deadline",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+        "tier": 1
+      },
+      "alert": false
+    },
+    {
       "id": "e-2027-02-11-cpi",
       "leader": "us",
       "date": "2027-02-11T08:30:00-05:00",
@@ -3716,6 +4292,20 @@
       "alert": false
     },
     {
+      "id": "e-2027-03-24-offshoring-procurement",
+      "leader": "us",
+      "date": "2027-03-24",
+      "title": "Assessment of offshoring and federal contracting due",
+      "kind": "deadline",
+      "certainty": "deadline",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+        "tier": 1
+      },
+      "alert": false
+    },
+    {
       "id": "e-2027-04-22-snap-corrections",
       "leader": "us",
       "title": "Steps due to make states correct improper SNAP payments",
@@ -3739,6 +4329,76 @@
       "source": {
         "name": "White House",
         "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+        "tier": 1
+      },
+      "alert": false
+    },
+    {
+      "id": "e-2027-06-28-copper-talks",
+      "leader": "us",
+      "date": "2027-06-28",
+      "title": "180-day mark for copper import agreements",
+      "kind": "deadline",
+      "certainty": "deadline",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+        "tier": 1
+      },
+      "alert": false
+    },
+    {
+      "id": "e-2027-12-31-auto-expansion-start",
+      "leader": "us",
+      "date": "2027-12-31",
+      "title": "Last day to start projects under the auto tariff program",
+      "kind": "deadline",
+      "certainty": "deadline",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/",
+        "tier": 1
+      },
+      "alert": false
+    },
+    {
+      "id": "e-2027-12-31-israel-farm-duty-free",
+      "leader": "us",
+      "date": "2027-12-31",
+      "title": "Duty-free entry for some Israeli farm goods runs through today",
+      "kind": "economy",
+      "certainty": "deadline",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/",
+        "tier": 1
+      },
+      "alert": false
+    },
+    {
+      "id": "e-2028-01-01-copper-tariff-30",
+      "leader": "us",
+      "date": "2028-01-01T00:01:00-05:00",
+      "title": "Tariff on refined copper rises to 30%",
+      "kind": "economy",
+      "certainty": "confirmed",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+        "tier": 1
+      },
+      "alert": true
+    },
+    {
+      "id": "e-2028-12-31-agoa-expires",
+      "leader": "us",
+      "date": "2028-12-31",
+      "title": "AGOA trade benefits run through today",
+      "kind": "economy",
+      "certainty": "deadline",
+      "source": {
+        "name": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/",
         "tier": 1
       },
       "alert": false
