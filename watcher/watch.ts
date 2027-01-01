@@ -16,6 +16,7 @@ import { join } from 'node:path';
 
 import { draftWithClaude, type Draft } from './draft';
 import { coverageAndSides, extrasNote, findPhoto } from './extras';
+import { carryOver } from './merge';
 import type { CalendarEvent, Content, FactCard, Source } from './schema';
 import { attachText, congress, executiveOrderCount, federalRegister, linkWorks, normTitle, whiteHouse, type Item } from './sources';
 import { validateContent } from './validate';
@@ -132,6 +133,11 @@ function renderCard(c: FactCard, events: CalendarEvent[]) {
   return lines.join('\n');
 }
 
+/**
+ * The drafts branch = today's main + everything still waiting for review.
+ * Rebuilt from main on every run (main changes daily: numbers, your edits), so a git merge can never
+ * get stuck. Waiting cards, words and dates are carried over from the old drafts branch by id.
+ */
 function ensureDraftsWorktree(): string {
   if (DRY) {
     mkdirSync(join(DRAFTS_DIR, 'docs'), { recursive: true });
@@ -140,18 +146,29 @@ function ensureDraftsWorktree(): string {
   }
   sh('git fetch origin --prune');
   const remoteHasBranch = sh(`git ls-remote --heads origin ${BRANCH}`).length > 0;
-  if (existsSync(DRAFTS_DIR)) sh(`git worktree remove --force ${DRAFTS_DIR}`);
+  let waiting: Content | undefined;
+  let notes = '';
   if (remoteHasBranch) {
-    sh(`git worktree add -B ${BRANCH} ${DRAFTS_DIR} origin/${BRANCH}`);
     try {
-      sh('git merge --no-edit origin/main', DRAFTS_DIR);
+      waiting = JSON.parse(sh(`git show origin/${BRANCH}:docs/content.json`));
     } catch {
-      // Someone edited the same lines on main; start the drafts fresh from main.
-      sh('git merge --abort', DRAFTS_DIR);
-      sh(`git reset --hard origin/main`, DRAFTS_DIR);
+      waiting = undefined;
     }
-  } else {
-    sh(`git worktree add -B ${BRANCH} ${DRAFTS_DIR} origin/main`);
+    try {
+      notes = sh(`git show origin/${BRANCH}:watcher/pr-notes.md`);
+    } catch {
+      notes = '';
+    }
+  }
+  if (existsSync(DRAFTS_DIR)) sh(`git worktree remove --force ${DRAFTS_DIR}`);
+  sh(`git worktree add -B ${BRANCH} ${DRAFTS_DIR} origin/main`);
+  // If the last drafts pull request was merged, everything in it is already on main: start the notes fresh.
+  const prOpen = remoteHasBranch && sh(`gh pr list --head ${BRANCH} --state open --json number --jq ".[0].number"`).length > 0;
+  if (waiting && prOpen) {
+    const mainPath = join(DRAFTS_DIR, 'docs/content.json');
+    writeJson(mainPath, carryOver(readJson<Content>(mainPath, null as unknown as Content), waiting));
+    mkdirSync(join(DRAFTS_DIR, 'watcher'), { recursive: true });
+    writeFileSync(join(DRAFTS_DIR, 'watcher/pr-notes.md'), notes.trim() + '\n');
   }
   return DRAFTS_DIR;
 }
@@ -378,7 +395,7 @@ function publishDrafts(dir: string, notes: string[], attention: string[], errors
   } catch {
     return; // nothing changed
   }
-  sh(`git push origin ${BRANCH}`, dir);
+  sh(`git push --force origin ${BRANCH}`, dir); // the branch is rebuilt from main each run
   writeFileSync(join(dir, '..', 'pr-body.md'), body);
   const open = sh(`gh pr list --head ${BRANCH} --state open --json number --jq ".[0].number"`);
   if (open) sh(`gh pr edit ${open} --body-file ../pr-body.md`, dir);
@@ -395,9 +412,18 @@ function saveState(state: State, seen: Set<string>) {
   try {
     sh('git add watcher/state.json');
     sh('git commit -m "Watcher: remember seen items [skip ci]"');
-    sh('git push origin HEAD:main');
   } catch {
-    // no change, or main moved on; next run will catch up
+    return; // nothing to commit
+  }
+  // main often moves on during a run (numbers job, your edits): replay this commit on top, then push.
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      sh('git pull --rebase origin main');
+      sh('git push origin HEAD:main');
+      return;
+    } catch (e) {
+      if (attempt === 2) throw new Error(`Could not save watcher/state.json: ${String(e)}`);
+    }
   }
 }
 
