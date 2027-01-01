@@ -39,7 +39,9 @@
     "wh:https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/",
     "wh:https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/",
     "wh:https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
-    "wh:https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/"
+    "wh:https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
+    "wh:https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/",
+    "congress:119-S-2887:2026-12-30:signed by president"
   ],
   "titles": {
     "protecting the integrity of the supplemental nutrition assistance program": "2026-12-23-snap-state-errors",
@@ -57,24 +59,24 @@
   "extras": {
     "2026-12-31-canada-auto-tariffs": {
       "first": "2027-01-01T12:47:42.652Z",
-      "tries": 0
+      "tries": 1
     },
     "2026-12-31-auto-investment-tariff-program": {
       "first": "2027-01-01T12:48:05.758Z",
-      "tries": 0
+      "tries": 1
     },
     "2026-12-30-agoa-south-africa-rwanda": {
       "first": "2027-01-01T12:48:34.363Z",
-      "tries": 0
+      "tries": 1
     },
     "2026-12-30-refined-copper-tariff": {
       "first": "2027-01-01T12:48:59.266Z",
-      "tries": 0
+      "tries": 1
     },
     "2026-12-30-somalia-money-transfer-ban": {
       "first": "2027-01-01T12:49:26.509Z",
-      "tries": 0
+      "tries": 1
     }
   },
-  "lastRun": "2027-01-01T12:49:30.084Z"
+  "lastRun": "2027-01-01T15:54:00.587Z"
 }
