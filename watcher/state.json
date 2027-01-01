@@ -33,7 +33,13 @@
     "congress:119-HR-3187:2026-12-22:presented to president",
     "congress:119-S-2878:2025-12-26:became public law no 119 67",
     "wh:https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
-    "congress:119-S-1744:2026-12-18:presented to president"
+    "congress:119-S-1744:2026-12-18:presented to president",
+    "wh:https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/",
+    "wh:https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+    "wh:https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/",
+    "wh:https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/",
+    "wh:https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+    "wh:https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/"
   ],
   "titles": {
     "protecting the integrity of the supplemental nutrition assistance program": "2026-12-23-snap-state-errors",
@@ -41,13 +47,34 @@
     "h r 2388 lower elwha klallam tribe project lands restoration act": "2026-10-20-lower-elwha-lands-law",
     "h r 1276 to remove restrictions from a parcel of land in paducah kentucky": "2026-09-11-paducah-land-law",
     "s 2878 great lakes fishery research reauthorization act": "2025-12-26-great-lakes-fishery-law",
-    "protecting american workers from the corporate offshoring of white collar jobs": "2026-12-24-white-collar-offshoring"
+    "protecting american workers from the corporate offshoring of white collar jobs": "2026-12-24-white-collar-offshoring",
+    "strengthening actions taken to adjust imports of automobiles and their parts into the united states": "2026-12-31-canada-auto-tariffs",
+    "further strengthening american automotive manufacturing and adjusting imports of automobiles and automobile parts into the united states": "2026-12-31-auto-investment-tariff-program",
+    "to take certain actions under the african growth and opportunity act and for other purposes": "2026-12-30-agoa-south-africa-rwanda",
+    "further strengthening actions taken to adjust imports of copper into the united states": "2026-12-30-refined-copper-tariff",
+    "addressing threats to the united states posed by the situation in somalia": "2026-12-30-somalia-money-transfer-ban"
   },
   "extras": {
-    "2026-12-24-white-collar-offshoring": {
-      "first": "2026-12-24T21:05:28.283Z",
-      "tries": 3
+    "2026-12-31-canada-auto-tariffs": {
+      "first": "2027-01-01T12:47:42.652Z",
+      "tries": 0
+    },
+    "2026-12-31-auto-investment-tariff-program": {
+      "first": "2027-01-01T12:48:05.758Z",
+      "tries": 0
+    },
+    "2026-12-30-agoa-south-africa-rwanda": {
+      "first": "2027-01-01T12:48:34.363Z",
+      "tries": 0
+    },
+    "2026-12-30-refined-copper-tariff": {
+      "first": "2027-01-01T12:48:59.266Z",
+      "tries": 0
+    },
+    "2026-12-30-somalia-money-transfer-ban": {
+      "first": "2027-01-01T12:49:26.509Z",
+      "tries": 0
     }
   },
-  "lastRun": "2026-12-25T15:33:36.146Z"
+  "lastRun": "2027-01-01T12:49:30.084Z"
 }
