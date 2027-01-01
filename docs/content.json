@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T12:49:26.671Z",
+  "updatedAt": "2027-01-01T21:46:08.594Z",
   "leaders": [
     {
       "id": "fr",
@@ -3611,13 +3611,13 @@
     }
   ],
   "stats": {
-    "asOf": "2026-12-31",
+    "asOf": "2027-01-01",
     "tiles": [
       {
         "id": "eos",
         "label": "Executive orders",
         "value": "299",
-        "sub": "This term: EO 14147 (Jan 20, 2025) to EO 14444 (Dec 11, 2026). 225 in 2025, 74 in 2026.",
+        "sub": "This term: EO 14147 (Jan 20, 2025) to EO 14444 (Dec 11, 2026). 225 in 2025, 74 in 2026, 0 in 2027.",
         "source": {
           "name": "Federal Register",
           "url": "https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump/2026",
@@ -3647,25 +3647,25 @@
           {
             "id": "trump-2",
             "name": "Trump (2nd)",
-            "years": "Day 711",
+            "years": "Day 712",
             "value": 299
           },
           {
             "id": "biden",
             "name": "Biden",
-            "years": "Day 711",
+            "years": "Day 712",
             "value": 106
           },
           {
             "id": "trump-1",
             "name": "Trump (1st)",
-            "years": "Day 711",
+            "years": "Day 712",
             "value": 92
           },
           {
             "id": "obama",
             "name": "Obama",
-            "years": "Day 711",
+            "years": "Day 712",
             "value": 75
           }
         ],
@@ -3682,7 +3682,7 @@
                 225
               ],
               [
-                711,
+                712,
                 299
               ]
             ]
@@ -3699,7 +3699,7 @@
                 77
               ],
               [
-                711,
+                712,
                 106
               ]
             ]
@@ -3716,7 +3716,7 @@
                 55
               ],
               [
-                711,
+                712,
                 92
               ]
             ]
@@ -3733,13 +3733,13 @@
                 40
               ],
               [
-                711,
+                712,
                 75
               ]
             ]
           }
         ],
-        "note": "Counted by signing date, through day 711 of each term (Dec 31 of the second year). Day 346 is December 31 of the first year.",
+        "note": "Counted by signing date, through day 712 of each term (Jan 1 of the second year). Day 346 is December 31 of the first year.",
         "source": {
           "name": "Federal Register",
           "url": "https://www.federalregister.gov/presidential-documents/executive-orders",
@@ -3906,7 +3906,7 @@
       }
     ],
     "comingSoon": [],
-    "day": 711
+    "day": 712
   },
   "calendar": [
     {
