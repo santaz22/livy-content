@@ -1,3 +1,131 @@
+## Jan 1, 2027, 10:53 AM ET
+
+
+
+**Needs your attention**
+
+- **Joint Declaration by the Shield of the Americas on Cuba** ([source](https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/)) was NOT added. Problems:
+  - card 2026-12-30-shield-americas-cuba: loaded words in fact text: regime
+
+  <details><summary>Draft</summary>
+
+  ```json
+{
+  "action": "new",
+  "reason": "Editor note: the page's related links list a Dec. 29 release referring to a U.S. strike on Cuba. No existing card covers a strike, and this text does not mention one, so it is left out of the card and should be checked separately.",
+  "card": {
+    "id": "2026-12-30-shield-americas-cuba",
+    "leader": "us",
+    "tag": "action",
+    "kind": "Declaration",
+    "who": "President",
+    "headline": "Signs a joint declaration on Cuba.",
+    "what": "Joins Shield of the Americas governments in a declaration on security concerns and violence involving Cuba.",
+    "details": [
+      "The declaration recognizes U.S. security concerns about the “reported development of drone and missile capabilities in Cuba.”",
+      "It calls on “the Cuban regime” to refrain from escalating violence against its people or any member nation or its citizens.",
+      "The signer list names the United States and 13 other countries; a footnote says Chile did not sign because of time constraints."
+    ],
+    "when": "2026-12-30",
+    "source": {
+      "name": "White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/",
+      "tier": 1
+    },
+    "whyItMatters": [
+      "The Shield of the Americas is a group of Western Hemisphere governments launched at a March 2026 summit in Florida, with a focus on fighting drug cartels.",
+      "A joint declaration like this states shared positions and is not a treaty, which would need approval by a two-thirds majority of the Senate to be ratified.",
+      "The text does not order military action, sanctions or other specific measures."
+    ],
+    "terms": [
+      "treaty",
+      "two-thirds-majority",
+      "senate",
+      "sanctions"
+    ],
+    "related": {}
+  },
+  "words": [],
+  "events": [],
+  "eventOutcomes": []
+}
+  ```
+  </details>
+
+- **S. 2887: Route 66 National Historic Trail Designation Act** ([source](https://www.congress.gov/bill/119th-congress/senate-bill/2887)) was NOT added. Problems:
+  - card 2026-12-30-route-66-historic-trail: loaded words in fact text: historic
+
+  <details><summary>Draft</summary>
+
+  ```json
+{
+  "action": "new",
+  "reason": "Official text not available; card drafted from the title, action type and date, with general background on trail designations and Route 66.",
+  "card": {
+    "id": "2026-12-30-route-66-historic-trail",
+    "leader": "us",
+    "tag": "action",
+    "kind": "Bill signed",
+    "who": "President",
+    "headline": "Signs the Route 66 National Historic Trail bill.",
+    "headlineTerm": {
+      "text": "National Historic Trail",
+      "id": "national-historic-trail"
+    },
+    "what": "Signs the Route 66 National Historic Trail Designation Act.",
+    "details": [
+      "The bill is S. 2887 of the 119th Congress."
+    ],
+    "when": "2026-12-30",
+    "source": {
+      "name": "Congress.gov",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2887",
+      "tier": 1
+    },
+    "whyItMatters": [
+      "A bill passed by both chambers of Congress becomes law when the President signs it.",
+      "National historic trails are part of the National Trails System, set up under a 1968 law, and Congress designates them by law.",
+      "U.S. Route 66 was established in 1926 and linked Chicago with Southern California; it was removed from the U.S. highway system in 1985."
+    ],
+    "terms": [
+      "bill",
+      "congress",
+      "national-historic-trail"
+    ]
+  },
+  "words": [
+    {
+      "id": "national-historic-trail",
+      "term": "National Historic Trail",
+      "definition": "A route that Congress officially recognizes because it follows a path important in U.S. history.",
+      "definitionSource": "National Trails System Act (16 U.S.C. 1242)",
+      "whyItExists": "It gives the federal government a way to mark, interpret and help protect historic routes and the sites along them.",
+      "check": {
+        "question": "Who designates a National Historic Trail?",
+        "options": [
+          "Congress, by passing a law",
+          "A city council",
+          "The Supreme Court"
+        ],
+        "answer": 0,
+        "explain": "National historic trails are designated by an act of Congress."
+      },
+      "unit": "government",
+      "level": 2
+    }
+  ],
+  "events": [],
+  "eventOutcomes": []
+}
+  ```
+  </details>
+
+
+
+<sub>Federal Register could not be read: Error: 400 for https://www.federalregister.gov/api/v1/documents.json?conditions[type][]=PRESDOCU&conditions[president]=donald-trump&order=newest&per_page=20&fields[]=document_number&fields[]=title&fields[]=presidential_document_type&fields[]=executive_order_number&fields[]=signing_date&fields[]=publication_date&fields[]=html_url&fields[]=raw_text_url · Extras for 2026-12-31-canada-auto-tariffs: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011Ciby3XWnRNoqM56M48Pqt"} · Extras for 2026-12-31-auto-investment-tariff-program: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011Ciby3Y4mm4yNLGJFYnCEx"} · Extras for 2026-12-30-agoa-south-africa-rwanda: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011Ciby3YZHq5qkDcm8s1NhT"} · Extras for 2026-12-30-refined-copper-tariff: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011Ciby3Z7n4PvxJzQhZWBf1"} · Extras for 2026-12-30-somalia-money-transfer-ban: Error: Claude API 400: {"type":"error","error":{"type":"invalid_request_error","message":"The following domains are not accessible to our user agent: ['nypost.com', 'reuters.com', 'wsj.com']. Read more: https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"},"request_id":"req_011Ciby3ZiF9a464FyG6RceR"}</sub>
+
+---
+
 ## Jan 1, 2027, 7:49 AM ET
 
 ### Proclamation: Raises tariff on Canadian cars to 35%.
