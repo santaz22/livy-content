@@ -59,24 +59,24 @@
   "extras": {
     "2026-12-31-canada-auto-tariffs": {
       "first": "2027-01-01T12:47:42.652Z",
-      "tries": 1
+      "tries": 2
     },
     "2026-12-31-auto-investment-tariff-program": {
       "first": "2027-01-01T12:48:05.758Z",
-      "tries": 1
+      "tries": 2
     },
     "2026-12-30-agoa-south-africa-rwanda": {
       "first": "2027-01-01T12:48:34.363Z",
-      "tries": 1
+      "tries": 2
     },
     "2026-12-30-refined-copper-tariff": {
       "first": "2027-01-01T12:48:59.266Z",
-      "tries": 1
+      "tries": 2
     },
     "2026-12-30-somalia-money-transfer-ban": {
       "first": "2027-01-01T12:49:26.509Z",
-      "tries": 1
+      "tries": 2
     }
   },
-  "lastRun": "2027-01-01T15:54:00.587Z"
+  "lastRun": "2027-01-01T21:59:19.955Z"
 }
